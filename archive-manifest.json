@@ -201,8 +201,9 @@
       "bytes": 2258
     },
     "moondream_benchmark_20261105/report.html": {
-      "sha256": "c974620291e5a756c6941c8d9085c65a63ebd74e0ea0cd413cfe82779157171a",
-      "bytes": 237393
+      "sha256": "272309607084a4f3883522d037cea7ad76e54279eb4b3b455ff1715a7bc5191f",
+      "bytes": 237441,
+      "transformed": "public report: annotate unavailable media and resolve archived links"
     },
     "moondream_benchmark_20261105/results/legacy_tag_2025-01-09.json": {
       "sha256": "3f2e96f5df88c9f6e993266ecc2793c227cb6247f437374aa3ecbccbbecb6af3",
@@ -1669,9 +1670,9 @@
       "bytes": 6741
     },
     "moondream_round2_20261106/report.html": {
-      "sha256": "16c1686cf90016b9c05e6f2140eedea87d31a4d5953090891d0f0fb0bc1d4cbc",
-      "bytes": 130920,
-      "transformed": "removed absolute HTML base so archived relative links work"
+      "sha256": "a2b7350c3ce43b7c54270912adeae0b8614b094d3356be4e6e03f983ca77f38c",
+      "bytes": 130492,
+      "transformed": "public report: annotate unavailable media and resolve archived links"
     }
   },
   "held_candidates": []

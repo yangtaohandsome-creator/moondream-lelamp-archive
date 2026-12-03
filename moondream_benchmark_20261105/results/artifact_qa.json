@@ -1,0 +1,11 @@
+{
+  "at": 1793908107.176139,
+  "html_local_references": 24,
+  "missing_local_files": [],
+  "main_configurations": 24,
+  "runnable_configurations": 20,
+  "main_unique_tasks": 1340,
+  "supplemental_tasks": 68,
+  "full_adapter_timings_present_for_all_successful_auxiliary_calls": true,
+  "png_visual_review": "All4 final PNGs visually reviewed: Chinese glyphs, labels, outside legends and no clipped bars."
+}

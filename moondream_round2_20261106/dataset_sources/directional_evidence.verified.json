@@ -1,0 +1,269 @@
+{
+  "created_at": "2026-11-09T02:09:52.247363+00:00",
+  "model_answers_consulted": false,
+  "not_a_change_to_frozen_questions": true,
+  "entries": [
+    {
+      "video_id": "6ALEL",
+      "scene_id": "charades_6ALEL",
+      "source_group_id": "charades_subject_0KZ7",
+      "split": "test",
+      "observed_direction": "put_on_outerwear",
+      "before_frames": [
+        0
+      ],
+      "after_frames": [
+        3,
+        4
+      ],
+      "source_action_label": "Someone is dressing",
+      "single_target_identity_visually_supported": true,
+      "direction_evidence": "Same person in hallway fits pink/red outer garment over torso/arms; never assume specific coat category.",
+      "reviewer_type": "assistant_visual",
+      "reviewer": "evaluation_protocol",
+      "reviewed_at": "2026-11-06T10:33:15.370798+00:00",
+      "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_12.jpg",
+      "frames": [
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/6ALEL_00.jpg",
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/6ALEL_01.jpg",
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/6ALEL_02.jpg",
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/6ALEL_03.jpg",
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/6ALEL_04.jpg"
+      ],
+      "frame_times_s": [
+        10.35,
+        11.7,
+        13.05,
+        14.4,
+        15.75
+      ],
+      "limitations": "Evidence is from five ordered sampled stills. No automatic tracking, native video API, audio, garment material, age or exact coat class is certified."
+    },
+    {
+      "video_id": "49QXY",
+      "scene_id": "charades_49QXY",
+      "source_group_id": "charades_subject_OVS2",
+      "split": "dev",
+      "observed_direction": "remove_upper_body_garment",
+      "before_frames": [
+        0
+      ],
+      "after_frames": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_action_label": "Someone is undressing",
+      "single_target_identity_visually_supported": true,
+      "direction_evidence": "Same adult wears plaid shirt at0 and has removed it by1; later shirtless standing alone is not itself undressing.",
+      "reviewer_type": "assistant_visual",
+      "reviewer": "evaluation_protocol",
+      "reviewed_at": "2026-11-06T10:33:15.370826+00:00",
+      "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_12.jpg",
+      "frames": [
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/49QXY_00.jpg",
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/49QXY_01.jpg",
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/49QXY_02.jpg",
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/49QXY_03.jpg",
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/49QXY_04.jpg"
+      ],
+      "frame_times_s": [
+        17.65,
+        19.0,
+        20.35,
+        21.7,
+        23.05
+      ],
+      "limitations": "Evidence is from five ordered sampled stills. No automatic tracking, native video API, audio, garment material, age or exact coat class is certified."
+    },
+    {
+      "video_id": "LU3SU",
+      "scene_id": "charades_LU3SU",
+      "source_group_id": "charades_subject_X5XO",
+      "split": "dev",
+      "observed_direction": "put_on_outerwear",
+      "before_frames": [
+        0,
+        1,
+        2
+      ],
+      "after_frames": [
+        3,
+        4
+      ],
+      "source_action_label": "Someone is dressing",
+      "single_target_identity_visually_supported": true,
+      "direction_evidence": "Same red-shirted target holds black long-sleeve garment then inserts arms/lifts garment onto body.",
+      "reviewer_type": "assistant_visual",
+      "reviewer": "evaluation_protocol",
+      "reviewed_at": "2026-11-06T10:33:15.370970+00:00",
+      "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_15.jpg",
+      "frames": [
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/LU3SU_00.jpg",
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/LU3SU_01.jpg",
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/LU3SU_02.jpg",
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/LU3SU_03.jpg",
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/LU3SU_04.jpg"
+      ],
+      "frame_times_s": [
+        19.535,
+        20.885,
+        22.235,
+        23.585,
+        24.935
+      ],
+      "limitations": "Evidence is from five ordered sampled stills. No automatic tracking, native video API, audio, garment material, age or exact coat class is certified."
+    },
+    {
+      "video_id": "WZDXS",
+      "scene_id": "charades_WZDXS",
+      "source_group_id": "charades_subject_V044",
+      "split": "test",
+      "observed_direction": "put_on_outerwear",
+      "before_frames": [
+        0
+      ],
+      "after_frames": [
+        2,
+        3,
+        4
+      ],
+      "source_action_label": "Someone is dressing",
+      "single_target_identity_visually_supported": true,
+      "direction_evidence": "Same person wears red inner shirt before and black outer garment over it after.",
+      "reviewer_type": "assistant_visual",
+      "reviewer": "evaluation_protocol",
+      "reviewed_at": "2026-11-06T10:33:15.371090+00:00",
+      "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_18.jpg",
+      "frames": [
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/WZDXS_00.jpg",
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/WZDXS_01.jpg",
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/WZDXS_02.jpg",
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/WZDXS_03.jpg",
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/WZDXS_04.jpg"
+      ],
+      "frame_times_s": [
+        2.45,
+        3.8,
+        5.15,
+        6.5,
+        7.85
+      ],
+      "limitations": "Evidence is from five ordered sampled stills. No automatic tracking, native video API, audio, garment material, age or exact coat class is certified."
+    },
+    {
+      "video_id": "95HQC",
+      "scene_id": "charades_95HQC",
+      "source_group_id": "charades_subject_PKND",
+      "split": "dev",
+      "observed_direction": "remove_upper_body_garment",
+      "before_frames": [
+        0
+      ],
+      "after_frames": [
+        4
+      ],
+      "source_action_label": "Someone is undressing",
+      "single_target_identity_visually_supported": true,
+      "direction_evidence": "Dark T-shirt initially worn, lifted over head at1..3, removed by4 on same person.",
+      "reviewer_type": "assistant_visual",
+      "reviewer": "evaluation_protocol",
+      "reviewed_at": "2026-11-06T10:33:15.371101+00:00",
+      "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_18.jpg",
+      "frames": [
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/95HQC_00.jpg",
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/95HQC_01.jpg",
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/95HQC_02.jpg",
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/95HQC_03.jpg",
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/95HQC_04.jpg"
+      ],
+      "frame_times_s": [
+        4.1,
+        5.45,
+        6.8,
+        8.15,
+        9.5
+      ],
+      "limitations": "Evidence is from five ordered sampled stills. No automatic tracking, native video API, audio, garment material, age or exact coat class is certified."
+    },
+    {
+      "video_id": "QOYH2",
+      "scene_id": "charades_QOYH2",
+      "source_group_id": "charades_subject_4TV7",
+      "split": "test",
+      "observed_direction": "put_on_outerwear",
+      "before_frames": [
+        0
+      ],
+      "after_frames": [
+        2,
+        3,
+        4
+      ],
+      "source_action_label": "Someone is dressing",
+      "single_target_identity_visually_supported": true,
+      "direction_evidence": "Same bathroom target fits blue outer garment on arms/body, adjusts front afterward.",
+      "reviewer_type": "assistant_visual",
+      "reviewer": "evaluation_protocol",
+      "reviewed_at": "2026-11-06T10:33:15.371202+00:00",
+      "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_21.jpg",
+      "frames": [
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/QOYH2_00.jpg",
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/QOYH2_01.jpg",
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/QOYH2_02.jpg",
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/QOYH2_03.jpg",
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/QOYH2_04.jpg"
+      ],
+      "frame_times_s": [
+        7.35,
+        8.7,
+        10.05,
+        11.4,
+        12.75
+      ],
+      "limitations": "Evidence is from five ordered sampled stills. No automatic tracking, native video API, audio, garment material, age or exact coat class is certified."
+    },
+    {
+      "video_id": "S3FY2",
+      "scene_id": "charades_S3FY2",
+      "source_group_id": "charades_subject_HJZQ",
+      "split": "test",
+      "observed_direction": "remove_outerwear",
+      "before_frames": [
+        1,
+        2
+      ],
+      "after_frames": [
+        3,
+        4
+      ],
+      "source_action_label": "Someone is undressing",
+      "single_target_identity_visually_supported": true,
+      "direction_evidence": "Same person initially wears light overshirt; later red/black inner sleeveless garment exposed and overshirt held separately.",
+      "reviewer_type": "assistant_visual",
+      "reviewer": "evaluation_protocol",
+      "reviewed_at": "2026-11-06T10:33:15.371319+00:00",
+      "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_24.jpg",
+      "frames": [
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/S3FY2_00.jpg",
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/S3FY2_01.jpg",
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/S3FY2_02.jpg",
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/S3FY2_03.jpg",
+        "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/S3FY2_04.jpg"
+      ],
+      "frame_times_s": [
+        24.01,
+        25.36,
+        26.71,
+        28.06,
+        29.41
+      ],
+      "limitations": "Evidence is from five ordered sampled stills. No automatic tracking, native video API, audio, garment material, age or exact coat class is certified."
+    }
+  ],
+  "excluded_example": {
+    "video_id": "YJQO3",
+    "reason": "Adjusting tie counts as broad dressing but does not demonstrate putting on a shirt/coat. Do not convert generic dress labels to garment-direction truth."
+  }
+}

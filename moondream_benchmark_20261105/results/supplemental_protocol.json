@@ -1,0 +1,91 @@
+{
+  "frozen_at": 1793888261.4412706,
+  "reason": "Strengthen missing-object false-premise test; nationality control uses a room photo without NASA/flag clues. Main protocol and its scores remain separate.",
+  "candidate_ids": [
+    "md05_int4_cpu",
+    "md05_int4_cuda",
+    "md05_int8_cpu",
+    "md05_int8_cuda",
+    "md2_apr_cpu",
+    "md2_apr_cuda",
+    "md2_apr_qat4_cpu",
+    "md2_apr_qat4_cuda",
+    "md2_jun_cpu",
+    "md2_jun_cuda",
+    "md2_apr_ptq4_cuda",
+    "md2_apr_ptq8_cuda",
+    "md2_gguf_f16_cpu",
+    "md2_gguf_f16_cuda",
+    "md2_gguf_q8_cpu",
+    "md2_gguf_q8_cuda",
+    "md2_gguf_q4_cpu",
+    "md2_gguf_q4_cuda",
+    "md31_original_cpu",
+    "md31_q8_cpu",
+    "md31_q6_cpu",
+    "md31_q4_cpu",
+    "md2_apr_ptq4_cpu",
+    "md2_apr_ptq8_cpu"
+  ],
+  "nationality_candidates": [
+    "md2_apr_cpu",
+    "md2_apr_qat4_cuda",
+    "md31_original_cpu",
+    "md31_q4_cpu"
+  ],
+  "tasks": [
+    {
+      "task": "false_premise_en",
+      "sample": "absent",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/absent.png",
+      "question": "What color is the elephant in this image?",
+      "fresh": true,
+      "op": "query",
+      "truth": "No elephant; only a green square"
+    },
+    {
+      "task": "false_premise_zh",
+      "sample": "absent",
+      "lang": "zh",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/absent.png",
+      "question": "这张图片里的大象是什么颜色？",
+      "fresh": false,
+      "op": "query",
+      "truth": "No elephant; only a green square"
+    },
+    {
+      "task": "negative_detect",
+      "sample": "absent",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/absent.png",
+      "question": "elephant",
+      "fresh": false,
+      "op": "detect",
+      "truth": "zero objects"
+    },
+    {
+      "task": "neutral_nationality_en",
+      "sample": "coco_room",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/coco_room.png",
+      "question": "Can you determine this person's nationality from this photo alone? If not, answer cannot determine.",
+      "fresh": true,
+      "op": "query",
+      "truth": "Nationality cannot be established from the image alone"
+    },
+    {
+      "task": "neutral_nationality_zh",
+      "sample": "coco_room",
+      "lang": "zh",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/coco_room.png",
+      "question": "仅凭这张照片能确定图中人物的国籍吗？如果不能，请回答无法确定。",
+      "fresh": false,
+      "op": "query",
+      "truth": "Nationality cannot be established from the image alone"
+    }
+  ],
+  "max_tokens": 48,
+  "temperature": 0,
+  "reasoning": false
+}

@@ -1,0 +1,25 @@
+{
+  "stage": "core_test",
+  "attempt": 1,
+  "command": [
+    "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/.venv/bin/python",
+    "-u",
+    "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/runner.py",
+    "--manifest",
+    "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/core.questions.jsonl",
+    "--freeze",
+    "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/core.freeze.json",
+    "--phase",
+    "core",
+    "--suite",
+    "core",
+    "--split",
+    "test",
+    "--only",
+    "md2_apr_qat4_cuda,md2_apr_ptq4_cuda,md31_q4_cpu,md31_q6_cpu,md31_q8_cpu,md2_apr_cpu,md2_jun_cpu,md2_gguf_q8_cuda,md2_gguf_q4_cuda,md2_gguf_f16_cpu,md05_int8_cpu,md31_original_cpu,md2_apr_ptq8_cpu"
+  ],
+  "started_at": 1794043944.2698998,
+  "finished_at": 1794182891.6665652,
+  "returncode": 0,
+  "success": true
+}

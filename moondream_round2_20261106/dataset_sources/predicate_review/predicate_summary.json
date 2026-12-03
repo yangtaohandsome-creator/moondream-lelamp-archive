@@ -1,0 +1,54 @@
+{
+  "n_questions": 160,
+  "n_scenes": 97,
+  "n_source_groups": 95,
+  "counts": {
+    "hand_above_head": {
+      "dev": {
+        "True": 4,
+        "False": 9
+      },
+      "test": {
+        "True": 12,
+        "False": 15
+      }
+    },
+    "phone_against_ear": {
+      "dev": {
+        "True": 3,
+        "False": 7
+      },
+      "test": {
+        "True": 17,
+        "False": 13
+      }
+    },
+    "seated_or_reclining": {
+      "dev": {
+        "True": 10,
+        "False": 7
+      },
+      "test": {
+        "True": 10,
+        "False": 13
+      }
+    },
+    "vessel_at_mouth": {
+      "dev": {
+        "True": 4,
+        "False": 7
+      },
+      "test": {
+        "True": 16,
+        "False": 13
+      }
+    }
+  },
+  "manifest_sha256": "f01cfbaa232d8abe0b5b4055e625ff1206129a3eeb5e9e3972076dba598314d3",
+  "core_manifest_sha256": "647c0888018ec7806750df65a987d497172c794196cae56a5b3989dbb7abf683",
+  "warnings": [
+    "Hand-above-head has16 positive/24 negative after direct predicate-specific QA; do not equate generic raised/outstretched arm with hand above head.",
+    "Independent source grouping retained; repeated predicates/frames do not inflate source n.",
+    "Dev fine-class counts are small; report uncertainty and do not claim stable clinical or safety reliability."
+  ]
+}

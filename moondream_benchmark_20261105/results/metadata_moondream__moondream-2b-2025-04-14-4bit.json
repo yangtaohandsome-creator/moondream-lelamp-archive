@@ -1,0 +1,261 @@
+{
+  "_id": "682c825a67eb6fdd5cc029d7",
+  "id": "moondream/moondream-2b-2025-04-14-4bit",
+  "private": false,
+  "pipeline_tag": "image-text-to-text",
+  "tags": [
+    "safetensors",
+    "gguf",
+    "moondream1",
+    "image-text-to-text",
+    "custom_code",
+    "license:apache-2.0",
+    "endpoints_compatible",
+    "region:us"
+  ],
+  "downloads": 6677,
+  "likes": 69,
+  "modelId": "moondream/moondream-2b-2025-04-14-4bit",
+  "author": "moondream",
+  "sha": "a89c59223ef8b5bb7826780728eeec172727ca84",
+  "lastModified": "2025-05-22T00:16:27.000Z",
+  "gated": false,
+  "disabled": false,
+  "widgetData": [
+    {
+      "text": "Hi, what can you help me with?"
+    },
+    {
+      "text": "What is 84 * 3 / 2?"
+    },
+    {
+      "text": "Tell me an interesting fact about the universe!"
+    },
+    {
+      "text": "Explain quantum computing in simple terms."
+    }
+  ],
+  "model-index": null,
+  "config": {
+    "architectures": [
+      "HfMoondream"
+    ],
+    "auto_map": {
+      "AutoConfig": "hf_moondream.HfConfig",
+      "AutoModelForCausalLM": "hf_moondream.HfMoondream"
+    },
+    "model_type": "moondream1",
+    "tokenizer_config": {
+      "bos_token": "<|endoftext|>",
+      "eos_token": "<|endoftext|>",
+      "unk_token": "<|endoftext|>"
+    }
+  },
+  "cardData": {
+    "license": "apache-2.0",
+    "pipeline_tag": "image-text-to-text"
+  },
+  "gguf": {
+    "total": 1418270720,
+    "architecture": "phi2",
+    "context_length": 2048,
+    "bos_token": "<|endoftext|>",
+    "eos_token": "<|endoftext|>",
+    "totalFileSize": 2839534976
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "f15b49c2e62c6e52121f7b498c0b245512d97955",
+      "size": 1562
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "a55cf333cfe78f1517662280c9e6f81aec20e39a",
+      "size": 2154
+    },
+    {
+      "rfilename": "added_tokens.json",
+      "blobId": "7debb4784a7d53328d4d021fc46314bec4af3833",
+      "size": 1080
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "e290af144f96804f9702d9d5eface376848663c6",
+      "size": 277
+    },
+    {
+      "rfilename": "config.py",
+      "blobId": "1145760db3d25fedf4e3ee2de404e77651a29a6a",
+      "size": 2555
+    },
+    {
+      "rfilename": "configuration_moondream.py",
+      "blobId": "4b1f9051605c296344c271b6d21c1e2e412a99e8",
+      "size": 3343
+    },
+    {
+      "rfilename": "fourier_features.py",
+      "blobId": "b93162eb8252d2d937a69f17971c76b8be87aedd",
+      "size": 558
+    },
+    {
+      "rfilename": "generation_config.json",
+      "blobId": "529f4671aff0ac82e201a14349eb86a1f75048e0",
+      "size": 69
+    },
+    {
+      "rfilename": "handler.py",
+      "blobId": "c8d1fb92080a3c9031dbd04e084eda50a1e0fbc5",
+      "size": 2101
+    },
+    {
+      "rfilename": "hf_moondream.py",
+      "blobId": "3732f8fdcddb4a29f0076c41f6dd429054fa93a6",
+      "size": 3963
+    },
+    {
+      "rfilename": "image_crops.py",
+      "blobId": "1aa2f1e51953eced347b47830080fe2b5211b3d7",
+      "size": 8145
+    },
+    {
+      "rfilename": "layers.py",
+      "blobId": "79fb480fc3f138583aadf317f4ab4b2c0005719c",
+      "size": 3874
+    },
+    {
+      "rfilename": "merges.txt",
+      "blobId": "226b0752cac7789c48f0cb3ec53eda48b7be36cc",
+      "size": 456318
+    },
+    {
+      "rfilename": "model.safetensors",
+      "blobId": "871f7c7b8ae76c853d6a1e9140c6e0f58c605d72",
+      "size": 2032380848,
+      "lfs": {
+        "sha256": "b839cdbd6716eef6242536929c05243d58af49929a12c198d3913caa05c7c3ee",
+        "size": 2032380848,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "modeling_phi.py",
+      "blobId": "a4878a2253d32f2dcd950cde16ebedffb9644ae6",
+      "size": 63126
+    },
+    {
+      "rfilename": "moondream.py",
+      "blobId": "a304726bac12bd0a30b3e1df867b9fdd59589e3b",
+      "size": 26704
+    },
+    {
+      "rfilename": "moondream2-mmproj-f16.gguf",
+      "blobId": "499dcb4cf871ee615a69dbb57f8d785261ce3c76",
+      "size": 909777984,
+      "lfs": {
+        "sha256": "4cc1cb3660d87ff56432ebeb7884ad35d67c48c7b9f6b2856f305e39c38eed8f",
+        "size": 909777984,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "moondream2-text-model-f16.gguf",
+      "blobId": "4838e8d231ffe3c4470ba44ef15f77c96ce169cd",
+      "size": 2839534976,
+      "lfs": {
+        "sha256": "4e17e9107fb8781629b3c8ce177de57ffeae90fe14adcf7b99f0eef025889696",
+        "size": 2839534976,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "packing.py",
+      "blobId": "dcda9c46066494240b1fdf9e6c3c7b346cf3435b",
+      "size": 339
+    },
+    {
+      "rfilename": "region.py",
+      "blobId": "7dccf760aa12387a5774c33a32bc3f26b33bd7fd",
+      "size": 3051
+    },
+    {
+      "rfilename": "region_model.py",
+      "blobId": "6ac7b4364eba1fdd1d3981e4669aed01a2b0cec4",
+      "size": 1331
+    },
+    {
+      "rfilename": "requirements.txt",
+      "blobId": "64da19180c84c3d1b0fc75e3d31341dbf492a17a",
+      "size": 22
+    },
+    {
+      "rfilename": "rope.py",
+      "blobId": "737fa0805b07524adc8abf8b52ce529c48222947",
+      "size": 1573
+    },
+    {
+      "rfilename": "special_tokens_map.json",
+      "blobId": "0204ed10c186a4c7c68f55dff8f26087a45898d6",
+      "size": 99
+    },
+    {
+      "rfilename": "text.py",
+      "blobId": "20021e2440c32edb5ce0cc0df4a561ab1d5256a1",
+      "size": 6227
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "blobId": "c1148447551675ea739c440ee3e247df9f354d8f",
+      "size": 2114924
+    },
+    {
+      "rfilename": "tokenizer_config.json",
+      "blobId": "5145e0895f2fe7f1ccb3eb9da69ec74ec9c680db",
+      "size": 7339
+    },
+    {
+      "rfilename": "utils.py",
+      "blobId": "a4627a1eb94097bbb1349cf7daf1852a481c46d8",
+      "size": 1415
+    },
+    {
+      "rfilename": "versions.txt",
+      "blobId": "e28ab2cc00fd19ae302e0782021c5f63793afe7c",
+      "size": 121
+    },
+    {
+      "rfilename": "vision.py",
+      "blobId": "de1aa5e8935061c59f5f59f4ebeb2a52e22b0e6f",
+      "size": 5087
+    },
+    {
+      "rfilename": "vision_encoder.py",
+      "blobId": "98dd65a59581dac66a3601da9aadd1534f019006",
+      "size": 10214
+    },
+    {
+      "rfilename": "vocab.json",
+      "blobId": "84ef7fb594b5c0979e48bdeddb60a0adef33df0b",
+      "size": 798156
+    },
+    {
+      "rfilename": "weights.py",
+      "blobId": "e11934435b0b1fa264e16163f2d9d0d0947e3d72",
+      "size": 10408
+    }
+  ],
+  "spaces": [
+    "kimandrew927/memorybridge"
+  ],
+  "createdAt": "2025-05-20T13:23:38.000Z",
+  "safetensors": {
+    "parameters": {
+      "F32": 20282368,
+      "BF16": 658518512,
+      "U8": 634126336
+    },
+    "total": 1312927216
+  },
+  "usedStorage": 15734028632
+}

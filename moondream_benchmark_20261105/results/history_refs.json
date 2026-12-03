@@ -1,0 +1,92 @@
+{
+  "tags": [
+    {
+      "name": "2025-06-21",
+      "ref": "refs/tags/2025-06-21",
+      "targetCommit": "9a7d4024050840e001defacec2b00727e89149e6"
+    },
+    {
+      "name": "2025-04-14",
+      "ref": "refs/tags/2025-04-14",
+      "targetCommit": "797e1e4728e49ce676920e72e42cd0cb3948f504"
+    },
+    {
+      "name": "2025-03-27",
+      "ref": "refs/tags/2025-03-27",
+      "targetCommit": "8ef2caddfdead307fe7f3a4ed596baca7eab8a2f"
+    },
+    {
+      "name": "2025-01-09",
+      "ref": "refs/tags/2025-01-09",
+      "targetCommit": "adcbcd1a6d27fc19974b18dc128eb51ef6837879"
+    },
+    {
+      "name": "2024-08-26",
+      "ref": "refs/tags/2024-08-26",
+      "targetCommit": "92d3d73b6fd61ab84d9fe093a9c7fd8c04bf2c0d"
+    },
+    {
+      "name": "2024-07-23",
+      "ref": "refs/tags/2024-07-23",
+      "targetCommit": "79671eae7b5340017e91065d09c1ce1a352c0e8d"
+    },
+    {
+      "name": "2024-05-20",
+      "ref": "refs/tags/2024-05-20",
+      "targetCommit": "af5f98991c2661d0c4448ff6c2fb3c19e74f1c02"
+    },
+    {
+      "name": "2024-05-08",
+      "ref": "refs/tags/2024-05-08",
+      "targetCommit": "6275e4316f99adc1f8fd7f63301327f1ac4bfe5e"
+    },
+    {
+      "name": "2024-04-02",
+      "ref": "refs/tags/2024-04-02",
+      "targetCommit": "9ba2958f5a886de83fa18a235d651295a05b4d13"
+    },
+    {
+      "name": "2024-03-13",
+      "ref": "refs/tags/2024-03-13",
+      "targetCommit": "2b705eea63f9bff6dae9b52c2daeb26bc10e4aeb"
+    },
+    {
+      "name": "2024-03-06",
+      "ref": "refs/tags/2024-03-06",
+      "targetCommit": "c064b4c517bbdbbad6351b1959c90b79858822be"
+    },
+    {
+      "name": "2024-03-05",
+      "ref": "refs/tags/2024-03-05",
+      "targetCommit": "4a8fa31450e8def597abae38a8fa915d18e90b9f"
+    },
+    {
+      "name": "2023-03-04",
+      "ref": "refs/tags/2023-03-04",
+      "targetCommit": "b3d72d14957e9965facc14f53dc01c7e3bbe0eec"
+    },
+    {
+      "name": "2024-03-04",
+      "ref": "refs/tags/2024-03-04",
+      "targetCommit": "b3d72d14957e9965facc14f53dc01c7e3bbe0eec"
+    }
+  ],
+  "branches": [
+    {
+      "name": "main",
+      "ref": "refs/heads/main",
+      "targetCommit": "5d6c926f44e26b07957b0dd315bbedcb4c17a5fe"
+    },
+    {
+      "name": "onnx",
+      "ref": "refs/heads/onnx",
+      "targetCommit": "9dddae84d54db4ac56fe37817aeaeb502ed083e2"
+    },
+    {
+      "name": "client",
+      "ref": "refs/heads/client",
+      "targetCommit": "6a6a45052cecd3dd00464c0e0ab8de4655d41228"
+    }
+  ],
+  "converts": []
+}

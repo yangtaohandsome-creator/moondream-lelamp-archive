@@ -1,0 +1,8 @@
+{
+  "at": 1794384107.1499417,
+  "status": "hardware_smoke_blocked_by_cuda_oom",
+  "source": "synthetic red frame only; no camera inference",
+  "model": "md2_apr_ptq4_cuda",
+  "detail": "Load failed with CUDA out of memory while unrelated3D viewer held754MiB. No automatic CPU fallback, no unrelated processes stopped. Client and model processes cleaned up.",
+  "ui_checks": "12 existing/targeted tests passed, including latest frame + edited prompt, graceful stop, error stop and real owned-process cancellation."
+}

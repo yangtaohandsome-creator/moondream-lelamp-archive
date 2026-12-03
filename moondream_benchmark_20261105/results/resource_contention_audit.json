@@ -1,0 +1,126 @@
+{
+  "potential_other_cpu_load": [],
+  "outside_experiment_gpu_memory": {
+    "md2_apr_cpu": {
+      "min_bytes": 1317928960,
+      "max_bytes": 1351483392,
+      "samples": 594
+    },
+    "md2_apr_cuda": {
+      "min_bytes": 1325858816,
+      "max_bytes": 1354956800,
+      "samples": 15
+    },
+    "md2_apr_qat4_cpu": {
+      "min_bytes": 1313865728,
+      "max_bytes": 1372520448,
+      "samples": 1939
+    },
+    "md2_apr_qat4_cuda": {
+      "min_bytes": 1248722944,
+      "max_bytes": 1412366336,
+      "samples": 194
+    },
+    "md31_original_cpu": {
+      "min_bytes": 1310720000,
+      "max_bytes": 1361575936,
+      "samples": 1967
+    },
+    "md31_q6_cpu": {
+      "min_bytes": 1310392320,
+      "max_bytes": 1348272128,
+      "samples": 799
+    },
+    "md31_q4_cpu": {
+      "min_bytes": 1316290560,
+      "max_bytes": 1349582848,
+      "samples": 876
+    },
+    "md2_jun_cpu": {
+      "min_bytes": 1309671424,
+      "max_bytes": 1351614464,
+      "samples": 598
+    },
+    "md2_jun_cuda": {
+      "min_bytes": 1317863424,
+      "max_bytes": 1352007680,
+      "samples": 17
+    },
+    "md31_q8_cpu": {
+      "min_bytes": 1313931264,
+      "max_bytes": 1349255168,
+      "samples": 921
+    },
+    "md05_int4_cpu": {
+      "min_bytes": 1317011456,
+      "max_bytes": 1349124096,
+      "samples": 484
+    },
+    "md05_int4_cuda": {
+      "min_bytes": 1319370752,
+      "max_bytes": 1356922880,
+      "samples": 129
+    },
+    "md05_int8_cpu": {
+      "min_bytes": 1318584320,
+      "max_bytes": 1351155712,
+      "samples": 236
+    },
+    "md05_int8_cuda": {
+      "min_bytes": 1328939008,
+      "max_bytes": 1359282176,
+      "samples": 180
+    },
+    "md2_apr_ptq4_cpu": {
+      "min_bytes": 1311965184,
+      "max_bytes": 1354301440,
+      "samples": 15267
+    },
+    "md2_apr_ptq4_cuda": {
+      "min_bytes": 1311309824,
+      "max_bytes": 1357053952,
+      "samples": 164
+    },
+    "md2_apr_ptq8_cpu": {
+      "min_bytes": 1312227328,
+      "max_bytes": 1355546624,
+      "samples": 5759
+    },
+    "md2_apr_ptq8_cuda": {
+      "min_bytes": 1326317568,
+      "max_bytes": 1355481088,
+      "samples": 32
+    },
+    "md2_gguf_f16_cpu": {
+      "min_bytes": 1313538048,
+      "max_bytes": 1346699264,
+      "samples": 350
+    },
+    "md2_gguf_f16_cuda": {
+      "min_bytes": 1329201152,
+      "max_bytes": 1355546624,
+      "samples": 20
+    },
+    "md2_gguf_q8_cpu": {
+      "min_bytes": 1313538048,
+      "max_bytes": 1348599808,
+      "samples": 404
+    },
+    "md2_gguf_q8_cuda": {
+      "min_bytes": 1313734656,
+      "max_bytes": 1356136448,
+      "samples": 91
+    },
+    "md2_gguf_q4_cpu": {
+      "min_bytes": 1319501824,
+      "max_bytes": 1365114880,
+      "samples": 346
+    },
+    "md2_gguf_q4_cuda": {
+      "min_bytes": 1319501824,
+      "max_bytes": 1354956800,
+      "samples": 74
+    }
+  },
+  "method": "For measured speed cases with at least10 samples: system CPU mean minus process-tree CPU mean divided by12 logical cores; flag gap>15 percentage points. Approximate, not a per-process attribution. GPU outside includes desktop/driver and unrelated jobs; no unrelated process stopped."
+}

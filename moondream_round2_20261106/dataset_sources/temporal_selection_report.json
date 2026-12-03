@@ -1,0 +1,26 @@
+{
+  "clips": 100,
+  "unique_subjects": 100,
+  "selection_action_counts": {
+    "Someone is dressing": 9,
+    "Someone is undressing": 9,
+    "Someone is going from standing to sitting": 9,
+    "Someone is standing up from somewhere": 9,
+    "Fixing their hair": 8,
+    "Talking on a phone/camera": 8,
+    "Drinking from a cup/glass/bottle": 8,
+    "Working/Playing on a laptop": 8,
+    "Someone is running somewhere": 8,
+    "Washing their hands": 8,
+    "Someone is awakening somewhere": 8,
+    "Someone is sneezing": 8
+  },
+  "source_pool_clips": 9377,
+  "source_pool_subjects": 262,
+  "limitations": [
+    "No explicit stretching, arm-raise, or eye-rubbing class in Charades ontology",
+    "Dressing/undressing is generic, not necessarily coat-specific",
+    "Source temporal actions can overlap or contradict; image/frame review required",
+    "Each selected subject appears once to avoid subject leakage"
+  ]
+}

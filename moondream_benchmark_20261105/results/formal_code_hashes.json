@@ -1,0 +1,26 @@
+[
+  {
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/benchmark.py",
+    "sha256": "71694244a81907814ff9c04aa04bbdca4549c8bc906e0bab373bae4bdf4a570d",
+    "mtime": 1793883955.9657025,
+    "unchanged_since_freeze": true
+  },
+  {
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/adapters.py",
+    "sha256": "2de4d2279fe24e98306551726911e58a97b81b74ea97b40647b7642cf61923f0",
+    "mtime": 1793884173.4005272,
+    "unchanged_since_freeze": true
+  },
+  {
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/native_worker.py",
+    "sha256": "1212492ab84927a0fad40a515eb31c94e813148ef07d3c7de775c259860d453f",
+    "mtime": 1793883955.9657025,
+    "unchanged_since_freeze": true
+  },
+  {
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/dataset.json",
+    "sha256": "03ce78a29d8b7575f7abab28f150bbe879094984d055ac39768848a6ae8f8d48",
+    "mtime": 1793882258.0182545,
+    "unchanged_since_freeze": true
+  }
+]

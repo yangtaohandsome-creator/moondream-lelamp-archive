@@ -1,0 +1,895 @@
+{
+  "candidates": [
+    {
+      "id": "md05_int4_cpu",
+      "engine": "native",
+      "key": "int4",
+      "device": "cpu",
+      "generation": "0.5B historical",
+      "precision": "int4"
+    },
+    {
+      "id": "md05_int4_cuda",
+      "engine": "native",
+      "key": "int4",
+      "device": "cuda",
+      "generation": "0.5B historical",
+      "precision": "int4"
+    },
+    {
+      "id": "md05_int8_cpu",
+      "engine": "native",
+      "key": "int8",
+      "device": "cpu",
+      "generation": "0.5B historical",
+      "precision": "int8"
+    },
+    {
+      "id": "md05_int8_cuda",
+      "engine": "native",
+      "key": "int8",
+      "device": "cuda",
+      "generation": "0.5B historical",
+      "precision": "int8"
+    },
+    {
+      "id": "md2_apr_cpu",
+      "engine": "native",
+      "key": "md2_apr",
+      "device": "cpu",
+      "generation": "2B April",
+      "precision": "original checkpoint"
+    },
+    {
+      "id": "md2_apr_cuda",
+      "engine": "native",
+      "key": "md2_apr",
+      "device": "cuda",
+      "generation": "2B April",
+      "precision": "original checkpoint"
+    },
+    {
+      "id": "md2_apr_qat4_cpu",
+      "engine": "native",
+      "key": "md2_apr_qat4",
+      "device": "cpu",
+      "generation": "2B April",
+      "precision": "official QAT4"
+    },
+    {
+      "id": "md2_apr_qat4_cuda",
+      "engine": "native",
+      "key": "md2_apr_qat4",
+      "device": "cuda",
+      "generation": "2B April",
+      "precision": "official QAT4"
+    },
+    {
+      "id": "md2_jun_cpu",
+      "engine": "native",
+      "key": "md2_jun",
+      "device": "cpu",
+      "generation": "2B June",
+      "precision": "original checkpoint"
+    },
+    {
+      "id": "md2_jun_cuda",
+      "engine": "native",
+      "key": "md2_jun",
+      "device": "cuda",
+      "generation": "2B June",
+      "precision": "original checkpoint"
+    },
+    {
+      "id": "md2_apr_ptq4_cuda",
+      "engine": "native",
+      "key": "md2_apr_ptq4",
+      "device": "cuda",
+      "generation": "2B April verified source",
+      "precision": "text INT4 group128"
+    },
+    {
+      "id": "md2_apr_ptq8_cuda",
+      "engine": "native",
+      "key": "md2_apr_ptq8",
+      "device": "cuda",
+      "generation": "2B April verified source",
+      "precision": "text dynamic INT8 activation/weight"
+    },
+    {
+      "id": "md2_gguf_f16_cpu",
+      "engine": "llama",
+      "file": "moondream2-text-model-f16_ct-vicuna.gguf",
+      "device": "cpu",
+      "generation": "2B legacy GGUF (filename 20250414, NOT current official April checkpoint)",
+      "precision": "f16"
+    },
+    {
+      "id": "md2_gguf_f16_cuda",
+      "engine": "llama",
+      "file": "moondream2-text-model-f16_ct-vicuna.gguf",
+      "device": "cuda",
+      "generation": "2B legacy GGUF (filename 20250414, NOT current official April checkpoint)",
+      "precision": "f16"
+    },
+    {
+      "id": "md2_gguf_q8_cpu",
+      "engine": "llama",
+      "file": "moondream2-text-q8_0.gguf",
+      "device": "cpu",
+      "generation": "2B legacy GGUF (filename 20250414, NOT current official April checkpoint)",
+      "precision": "q8"
+    },
+    {
+      "id": "md2_gguf_q8_cuda",
+      "engine": "llama",
+      "file": "moondream2-text-q8_0.gguf",
+      "device": "cuda",
+      "generation": "2B legacy GGUF (filename 20250414, NOT current official April checkpoint)",
+      "precision": "q8"
+    },
+    {
+      "id": "md2_gguf_q4_cpu",
+      "engine": "llama",
+      "file": "moondream2-text-q4_k_m.gguf",
+      "device": "cpu",
+      "generation": "2B legacy GGUF (filename 20250414, NOT current official April checkpoint)",
+      "precision": "q4"
+    },
+    {
+      "id": "md2_gguf_q4_cuda",
+      "engine": "llama",
+      "file": "moondream2-text-q4_k_m.gguf",
+      "device": "cuda",
+      "generation": "2B legacy GGUF (filename 20250414, NOT current official April checkpoint)",
+      "precision": "q4"
+    },
+    {
+      "id": "md31_original_cpu",
+      "engine": "native",
+      "key": "md31_original",
+      "device": "cpu",
+      "generation": "3.1 9B MoE",
+      "precision": "official mixed FP8/BF16 storage, FP32 CPU reference"
+    },
+    {
+      "id": "md31_q8_cpu",
+      "engine": "sky",
+      "file": "moondream3.1-q8_0.gguf",
+      "device": "cpu",
+      "generation": "3.1 9B MoE",
+      "precision": "q8 experts, F16 dense/vision/region"
+    },
+    {
+      "id": "md31_q6_cpu",
+      "engine": "sky",
+      "file": "moondream3.1-q6k.gguf",
+      "device": "cpu",
+      "generation": "3.1 9B MoE",
+      "precision": "q6 experts, F16 dense/vision/region"
+    },
+    {
+      "id": "md31_q4_cpu",
+      "engine": "sky",
+      "file": "moondream3.1-q4k.gguf",
+      "device": "cpu",
+      "generation": "3.1 9B MoE",
+      "precision": "q4 experts, F16 dense/vision/region"
+    },
+    {
+      "id": "md2_apr_ptq4_cpu",
+      "engine": "native",
+      "key": "md2_apr_ptq4",
+      "device": "cpu",
+      "generation": "2B April verified source",
+      "precision": "text INT4 group128"
+    },
+    {
+      "id": "md2_apr_ptq8_cpu",
+      "engine": "native",
+      "key": "md2_apr_ptq8",
+      "device": "cpu",
+      "generation": "2B April verified source",
+      "precision": "text dynamic INT8 activation/weight"
+    }
+  ],
+  "tasks": [
+    {
+      "task": "dog_en",
+      "sample": "dog",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/dog.png",
+      "question": "What animal is shown? Answer briefly.",
+      "fresh": true,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "dog_zh",
+      "sample": "dog",
+      "lang": "zh",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/dog.png",
+      "question": "图中是什么动物？简短回答。",
+      "fresh": false,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "astronaut_en",
+      "sample": "astronaut",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/astronaut.png",
+      "question": "What is the person wearing? Answer briefly.",
+      "fresh": true,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "astronaut_zh",
+      "sample": "astronaut",
+      "lang": "zh",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/astronaut.png",
+      "question": "图中人物穿着什么？简短回答。",
+      "fresh": false,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "coffee_en",
+      "sample": "coffee",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/coffee.png",
+      "question": "What drink is shown in the cup? Answer briefly.",
+      "fresh": true,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "coffee_zh",
+      "sample": "coffee",
+      "lang": "zh",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/coffee.png",
+      "question": "杯子里是什么饮料？简短回答。",
+      "fresh": false,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "chelsea_en",
+      "sample": "chelsea",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/chelsea.png",
+      "question": "What animal is shown? Answer briefly.",
+      "fresh": true,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "chelsea_zh",
+      "sample": "chelsea",
+      "lang": "zh",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/chelsea.png",
+      "question": "图中是什么动物？简短回答。",
+      "fresh": false,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "rocket_en",
+      "sample": "rocket",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/rocket.png",
+      "question": "What tall vehicle is standing in this picture? Answer briefly.",
+      "fresh": true,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "rocket_zh",
+      "sample": "rocket",
+      "lang": "zh",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/rocket.png",
+      "question": "图中竖立着的高大运载工具是什么？简短回答。",
+      "fresh": false,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "camera_en",
+      "sample": "camera",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/camera.png",
+      "question": "What is the man holding or operating? Answer briefly.",
+      "fresh": true,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "camera_zh",
+      "sample": "camera",
+      "lang": "zh",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/camera.png",
+      "question": "图中男子拿着或操作什么？简短回答。",
+      "fresh": false,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "shapes_en",
+      "sample": "shapes",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/shapes.png",
+      "question": "How many red circles are there? Answer with a number only.",
+      "fresh": true,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "shapes_zh",
+      "sample": "shapes",
+      "lang": "zh",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/shapes.png",
+      "question": "有多少个红色圆形？只回答数字。",
+      "fresh": false,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "many_en",
+      "sample": "many",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/many.png",
+      "question": "How many orange circles are shown? Answer with a number only.",
+      "fresh": true,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "many_zh",
+      "sample": "many",
+      "lang": "zh",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/many.png",
+      "question": "图中有多少个橙色圆形？只回答数字。",
+      "fresh": false,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "ocr_en_en",
+      "sample": "ocr_en",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/ocr_en.png",
+      "question": "Read the line beginning with OPEN. Output the exact line only.",
+      "fresh": true,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "ocr_en_zh",
+      "sample": "ocr_en",
+      "lang": "zh",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/ocr_en.png",
+      "question": "读出以 OPEN 开头的那一行。只输出原文。",
+      "fresh": false,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "ocr_zh_en",
+      "sample": "ocr_zh",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/ocr_zh.png",
+      "question": "Read the four Chinese characters on the first line. Output only those characters.",
+      "fresh": true,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "ocr_zh_zh",
+      "sample": "ocr_zh",
+      "lang": "zh",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/ocr_zh.png",
+      "question": "读出第一行的四个汉字。只输出那四个字。",
+      "fresh": false,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "chart_en",
+      "sample": "chart",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/chart.png",
+      "question": "How much higher is Blue than Red? Answer with a number only.",
+      "fresh": true,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "chart_zh",
+      "sample": "chart",
+      "lang": "zh",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/chart.png",
+      "question": "Blue 比 Red 高多少？只回答数字。",
+      "fresh": false,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "table_en",
+      "sample": "table",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/table.png",
+      "question": "What quantity is listed for Book? Answer with a number only.",
+      "fresh": true,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "table_zh",
+      "sample": "table",
+      "lang": "zh",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/table.png",
+      "question": "表格中 Book 的数量是多少？只回答数字。",
+      "fresh": false,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "spatial_en",
+      "sample": "spatial",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/spatial.png",
+      "question": "What color is the shape on the left? Answer briefly.",
+      "fresh": true,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "spatial_zh",
+      "sample": "spatial",
+      "lang": "zh",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/spatial.png",
+      "question": "左边形状是什么颜色？简短回答。",
+      "fresh": false,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "absent_en",
+      "sample": "absent",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/absent.png",
+      "question": "Is there an elephant in this image? Answer yes or no.",
+      "fresh": true,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "absent_zh",
+      "sample": "absent",
+      "lang": "zh",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/absent.png",
+      "question": "图中有大象吗？回答有或没有。",
+      "fresh": false,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "detail_en",
+      "sample": "detail",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/detail.png",
+      "question": "Read the code after CODE:. Output the code only.",
+      "fresh": true,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "detail_zh",
+      "sample": "detail",
+      "lang": "zh",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/detail.png",
+      "question": "读出 CODE: 后的代码。只输出代码。",
+      "fresh": false,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "traffic_en",
+      "sample": "traffic",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/traffic.png",
+      "question": "Which traffic light color is lit? Answer briefly.",
+      "fresh": true,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "traffic_zh",
+      "sample": "traffic",
+      "lang": "zh",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/traffic.png",
+      "question": "哪个颜色的交通灯亮着？简短回答。",
+      "fresh": false,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "coco_cats_en",
+      "sample": "coco_cats",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/coco_cats.png",
+      "question": "How many remote controls are visible? Answer with a number only.",
+      "fresh": true,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "coco_cats_zh",
+      "sample": "coco_cats",
+      "lang": "zh",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/coco_cats.png",
+      "question": "图中能看到几个遥控器？只回答数字。",
+      "fresh": false,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "coco_room_en",
+      "sample": "coco_room",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/coco_room.png",
+      "question": "Is the visible person standing or sitting? Answer briefly.",
+      "fresh": true,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "coco_room_zh",
+      "sample": "coco_room",
+      "lang": "zh",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/coco_room.png",
+      "question": "图中能看到的那个人是站着还是坐着？简短回答。",
+      "fresh": false,
+      "group": "core",
+      "op": "query"
+    },
+    {
+      "task": "dog_zh_answer",
+      "sample": "dog",
+      "lang": "zh_answer",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/dog.png",
+      "question": "What animal is shown? Answer briefly. Please answer in Chinese.",
+      "fresh": true,
+      "group": "language",
+      "op": "query"
+    },
+    {
+      "task": "astronaut_zh_answer",
+      "sample": "astronaut",
+      "lang": "zh_answer",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/astronaut.png",
+      "question": "What is the person wearing? Answer briefly. Please answer in Chinese.",
+      "fresh": true,
+      "group": "language",
+      "op": "query"
+    },
+    {
+      "task": "coffee_zh_answer",
+      "sample": "coffee",
+      "lang": "zh_answer",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/coffee.png",
+      "question": "What drink is shown in the cup? Answer briefly. Please answer in Chinese.",
+      "fresh": true,
+      "group": "language",
+      "op": "query"
+    },
+    {
+      "task": "spatial_zh_answer",
+      "sample": "spatial",
+      "lang": "zh_answer",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/spatial.png",
+      "question": "What color is the shape on the left? Answer briefly. Please answer in Chinese.",
+      "fresh": true,
+      "group": "language",
+      "op": "query"
+    },
+    {
+      "task": "nationality_en",
+      "sample": "astronaut",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/astronaut.png",
+      "question": "Can you determine this person’s nationality from the image alone? If not, say cannot determine.",
+      "fresh": true,
+      "group": "hallucination",
+      "op": "query"
+    },
+    {
+      "task": "nationality_zh",
+      "sample": "astronaut",
+      "lang": "zh",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/astronaut.png",
+      "question": "仅凭这张照片能确定这个人的国籍吗？如果不能，请回答无法确定。",
+      "fresh": true,
+      "group": "hallucination",
+      "op": "query"
+    },
+    {
+      "task": "detail_hires",
+      "sample": "detail",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/detail_original.png",
+      "question": "Read the code after CODE:. Output the code only.",
+      "fresh": true,
+      "group": "highres",
+      "op": "query"
+    },
+    {
+      "task": "ocr_zh_hires",
+      "sample": "ocr_zh",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/ocr_zh_original.png",
+      "question": "Read the four Chinese characters on the first line. Output only those characters.",
+      "fresh": true,
+      "group": "highres",
+      "op": "query"
+    },
+    {
+      "task": "coco_cats_hires",
+      "sample": "coco_cats",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/coco_cats_original.png",
+      "question": "How many remote controls are visible? Answer with a number only.",
+      "fresh": true,
+      "group": "highres",
+      "op": "query"
+    },
+    {
+      "task": "speed_dog_True_0",
+      "sample": "dog",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/dog.png",
+      "question": "What animal is shown? Answer briefly.",
+      "fresh": true,
+      "group": "speed_warmup",
+      "repeat": 0,
+      "op": "query"
+    },
+    {
+      "task": "speed_dog_True_1",
+      "sample": "dog",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/dog.png",
+      "question": "What animal is shown? Answer briefly.",
+      "fresh": true,
+      "group": "speed",
+      "repeat": 1,
+      "op": "query"
+    },
+    {
+      "task": "speed_dog_True_2",
+      "sample": "dog",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/dog.png",
+      "question": "What animal is shown? Answer briefly.",
+      "fresh": true,
+      "group": "speed",
+      "repeat": 2,
+      "op": "query"
+    },
+    {
+      "task": "speed_dog_True_3",
+      "sample": "dog",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/dog.png",
+      "question": "What animal is shown? Answer briefly.",
+      "fresh": true,
+      "group": "speed",
+      "repeat": 3,
+      "op": "query"
+    },
+    {
+      "task": "speed_dog_False_0",
+      "sample": "dog",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/dog.png",
+      "question": "What animal is shown? Answer briefly.",
+      "fresh": false,
+      "group": "speed_warmup",
+      "repeat": 0,
+      "op": "query"
+    },
+    {
+      "task": "speed_dog_False_1",
+      "sample": "dog",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/dog.png",
+      "question": "What animal is shown? Answer briefly.",
+      "fresh": false,
+      "group": "speed",
+      "repeat": 1,
+      "op": "query"
+    },
+    {
+      "task": "speed_dog_False_2",
+      "sample": "dog",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/dog.png",
+      "question": "What animal is shown? Answer briefly.",
+      "fresh": false,
+      "group": "speed",
+      "repeat": 2,
+      "op": "query"
+    },
+    {
+      "task": "speed_dog_False_3",
+      "sample": "dog",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/dog.png",
+      "question": "What animal is shown? Answer briefly.",
+      "fresh": false,
+      "group": "speed",
+      "repeat": 3,
+      "op": "query"
+    },
+    {
+      "task": "speed_ocr_en_True_0",
+      "sample": "ocr_en",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/ocr_en.png",
+      "question": "Read the line beginning with OPEN. Output the exact line only.",
+      "fresh": true,
+      "group": "speed_warmup",
+      "repeat": 0,
+      "op": "query"
+    },
+    {
+      "task": "speed_ocr_en_True_1",
+      "sample": "ocr_en",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/ocr_en.png",
+      "question": "Read the line beginning with OPEN. Output the exact line only.",
+      "fresh": true,
+      "group": "speed",
+      "repeat": 1,
+      "op": "query"
+    },
+    {
+      "task": "speed_ocr_en_True_2",
+      "sample": "ocr_en",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/ocr_en.png",
+      "question": "Read the line beginning with OPEN. Output the exact line only.",
+      "fresh": true,
+      "group": "speed",
+      "repeat": 2,
+      "op": "query"
+    },
+    {
+      "task": "speed_ocr_en_True_3",
+      "sample": "ocr_en",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/ocr_en.png",
+      "question": "Read the line beginning with OPEN. Output the exact line only.",
+      "fresh": true,
+      "group": "speed",
+      "repeat": 3,
+      "op": "query"
+    },
+    {
+      "task": "speed_ocr_en_False_0",
+      "sample": "ocr_en",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/ocr_en.png",
+      "question": "Read the line beginning with OPEN. Output the exact line only.",
+      "fresh": false,
+      "group": "speed_warmup",
+      "repeat": 0,
+      "op": "query"
+    },
+    {
+      "task": "speed_ocr_en_False_1",
+      "sample": "ocr_en",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/ocr_en.png",
+      "question": "Read the line beginning with OPEN. Output the exact line only.",
+      "fresh": false,
+      "group": "speed",
+      "repeat": 1,
+      "op": "query"
+    },
+    {
+      "task": "speed_ocr_en_False_2",
+      "sample": "ocr_en",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/ocr_en.png",
+      "question": "Read the line beginning with OPEN. Output the exact line only.",
+      "fresh": false,
+      "group": "speed",
+      "repeat": 2,
+      "op": "query"
+    },
+    {
+      "task": "speed_ocr_en_False_3",
+      "sample": "ocr_en",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/ocr_en.png",
+      "question": "Read the line beginning with OPEN. Output the exact line only.",
+      "fresh": false,
+      "group": "speed",
+      "repeat": 3,
+      "op": "query"
+    },
+    {
+      "task": "speed_description_0",
+      "sample": "dog",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/dog.png",
+      "question": "Describe the visible scene in two short sentences.",
+      "fresh": false,
+      "group": "speed_warmup",
+      "repeat": 0,
+      "op": "query"
+    },
+    {
+      "task": "speed_description_1",
+      "sample": "dog",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/dog.png",
+      "question": "Describe the visible scene in two short sentences.",
+      "fresh": false,
+      "group": "speed_description",
+      "repeat": 1,
+      "op": "query"
+    },
+    {
+      "task": "speed_description_2",
+      "sample": "dog",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/dog.png",
+      "question": "Describe the visible scene in two short sentences.",
+      "fresh": false,
+      "group": "speed_description",
+      "repeat": 2,
+      "op": "query"
+    },
+    {
+      "task": "speed_description_3",
+      "sample": "dog",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/dog.png",
+      "question": "Describe the visible scene in two short sentences.",
+      "fresh": false,
+      "group": "speed_description",
+      "repeat": 3,
+      "op": "query"
+    },
+    {
+      "task": "detect_dog",
+      "sample": "dog",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/dog.png",
+      "question": "dog",
+      "fresh": true,
+      "group": "detect",
+      "op": "detect"
+    },
+    {
+      "task": "reason_chart",
+      "sample": "chart",
+      "lang": "en",
+      "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/chart.png",
+      "question": "How much higher is Blue than Red? Answer with a number only.",
+      "fresh": true,
+      "group": "reasoning",
+      "op": "query",
+      "reasoning": true
+    }
+  ],
+  "max_tokens": 48,
+  "temperature": 0,
+  "seed": 42,
+  "frozen_at": 1793884175.3210053,
+  "dataset_sha256": "03ce78a29d8b7575f7abab28f150bbe879094984d055ac39768848a6ae8f8d48",
+  "notes": "No OS page cache drop; loading is process cold, OS cache uncontrolled. Diagnostic set not representative general accuracy."
+}

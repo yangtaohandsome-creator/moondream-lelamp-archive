@@ -1,0 +1,16 @@
+{
+  "pid": 53788,
+  "state": "phase_exited",
+  "ids": [
+    "md2_apr_qat4_cuda",
+    "md2_apr_ptq4_cuda",
+    "md2_gguf_q4_cuda",
+    "md2_gguf_q8_cuda",
+    "md2_apr_cpu",
+    "md2_jun_cpu",
+    "md31_q4_cpu"
+  ],
+  "phase": "temporal_pilot",
+  "failed_configs": 0,
+  "at": 1794380052.9487348
+}

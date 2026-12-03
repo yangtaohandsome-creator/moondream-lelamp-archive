@@ -1,0 +1,137 @@
+{
+  "created_at": "2026-11-06T10:22:06.247627+00:00",
+  "no_model_loaded": true,
+  "uname": [
+    "Linux",
+    "yangyue-Redmi-G-2022",
+    "7.0.0-42-generic",
+    "#42~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Mon Oct 19 14:43:01 UTC 2",
+    "x86_64"
+  ],
+  "lscpu": {
+    "command": [
+      "lscpu",
+      "-J"
+    ],
+    "returncode": 0,
+    "stdout": "{\n   \"lscpu\": [\n      {\n         \"field\": \"架构：\",\n         \"data\": \"x86_64\"\n      },{\n         \"field\": \"CPU 运行模式：\",\n         \"data\": \"32-bit, 64-bit\"\n      },{\n         \"field\": \"Address sizes:\",\n         \"data\": \"48 bits physical, 48 bits virtual\"\n      },{\n         \"field\": \"字节序：\",\n         \"data\": \"Little Endian\"\n      },{\n         \"field\": \"CPU:\",\n         \"data\": \"12\"\n      },{\n         \"field\": \"在线 CPU 列表：\",\n         \"data\": \"0-11\"\n      },{\n         \"field\": \"厂商 ID：\",\n         \"data\": \"AuthenticAMD\"\n      },{\n         \"field\": \"型号名称：\",\n         \"data\": \"AMD Ryzen 5 6600H with Radeon Graphics\"\n      },{\n         \"field\": \"CPU 系列：\",\n         \"data\": \"25\"\n      },{\n         \"field\": \"型号：\",\n         \"data\": \"68\"\n      },{\n         \"field\": \"每个核的线程数：\",\n         \"data\": \"2\"\n      },{\n         \"field\": \"每个座的核数：\",\n         \"data\": \"6\"\n      },{\n         \"field\": \"座：\",\n         \"data\": \"1\"\n      },{\n         \"field\": \"步进：\",\n         \"data\": \"1\"\n      },{\n         \"field\": \"Frequency boost:\",\n         \"data\": \"启用\"\n      },{\n         \"field\": \"CPU(s) scaling MHz:\",\n         \"data\": \"65%\"\n      },{\n         \"field\": \"CPU 最大 MHz：\",\n         \"data\": \"4566.3838\"\n      },{\n         \"field\": \"CPU 最小 MHz：\",\n         \"data\": \"412.6250\"\n      },{\n         \"field\": \"BogoMIPS：\",\n         \"data\": \"6587.69\"\n      },{\n         \"field\": \"标记：\",\n         \"data\": \"fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid extd_apicid aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpb cat_l3 cdp_l3 hw_pstate ssbd mba ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local user_shstk clzero irperf xsaveerptr rdpru wbnoinvd cppc arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avic v_vmsave_vmload vgif v_spec_ctrl umip pku ospke vaes vpclmulqdq rdpid overflow_recov succor smca fsrm debug_swap\"\n      },{\n         \"field\": \"虚拟化：\",\n         \"data\": \"AMD-V\"\n      },{\n         \"field\": \"L1d 缓存：\",\n         \"data\": \"192 KiB (6 instances)\"\n      },{\n         \"field\": \"L1i 缓存：\",\n         \"data\": \"192 KiB (6 instances)\"\n      },{\n         \"field\": \"L2 缓存：\",\n         \"data\": \"3 MiB (6 instances)\"\n      },{\n         \"field\": \"L3 缓存：\",\n         \"data\": \"16 MiB (1 instance)\"\n      },{\n         \"field\": \"NUMA 节点：\",\n         \"data\": \"1\"\n      },{\n         \"field\": \"NUMA 节点0 CPU：\",\n         \"data\": \"0-11\"\n      },{\n         \"field\": \"Vulnerability Gather data sampling:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Ghostwrite:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Indirect target selection:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Itlb multihit:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability L1tf:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Mds:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Meltdown:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Mmio stale data:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Old microcode:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Reg file data sampling:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Retbleed:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Spec rstack overflow:\",\n         \"data\": \"Mitigation; Safe RET\"\n      },{\n         \"field\": \"Vulnerability Spec store bypass:\",\n         \"data\": \"Mitigation; Speculative Store Bypass disabled via prctl\"\n      },{\n         \"field\": \"Vulnerability Spectre v1:\",\n         \"data\": \"Mitigation; usercopy/swapgs barriers and __user pointer sanitization\"\n      },{\n         \"field\": \"Vulnerability Spectre v2:\",\n         \"data\": \"Mitigation; Retpolines; IBPB conditional; IBRS_FW; STIBP always-on; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected\"\n      },{\n         \"field\": \"Vulnerability Srbds:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Tsa:\",\n         \"data\": \"Mitigation; Clear CPU buffers\"\n      },{\n         \"field\": \"Vulnerability Tsx async abort:\",\n         \"data\": \"Not affected\"\n      },{\n         \"field\": \"Vulnerability Vmscape:\",\n         \"data\": \"Mitigation; IBPB before exit to userspace\"\n      }\n   ]\n}\n",
+    "stderr": ""
+  },
+  "meminfo": "MemTotal:       32005932 kB\nMemFree:         6485988 kB\nMemAvailable:   24133304 kB\nBuffers:          208496 kB\nCached:         17520692 kB\nSwapCached:       338772 kB\nActive:         14420300 kB\nInactive:        9325056 kB\nActive(anon):    3625872 kB\nInactive(anon):  2337396 kB\nActive(file):   10794428 kB\nInactive(file):  6987660 kB\nUnevictable:          16 kB\nMlocked:              16 kB\nSwapTotal:       8388604 kB\nSwapFree:        5091012 kB\nZswap:                 0 kB\nZswapped:              0 kB\nDirty:              4548 kB\nWriteback:             0 kB\nAnonPages:       5899644 kB\nMapped:          1224440 kB\nShmem:             57544 kB\nKReclaimable:     317980 kB\nSlab:             663904 kB\nSReclaimable:     296496 kB\nSUnreclaim:       367408 kB\nKernelStack:       34992 kB\nPageTables:       141096 kB\nSecPageTables:      4616 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:    24391568 kB\nCommitted_AS:   24073080 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:      167428 kB\nVmallocChunk:          0 kB\nPercpu:            15072 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:         0 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:      2048 kB\nFilePmdMapped:      2048 kB\nCmaTotal:              0 kB\nCmaFree:           44820 kB\nUnaccepted:            0 kB\nBalloon:               0 kB\nGPUActive:         15856 kB\nGPUReclaim:            0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:     1539808 kB\nDirectMap2M:    20666368 kB\nDirectMap1G:    11534336 kB",
+  "self_cgroup": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/app-org.chromium.Chromium-55470.scope",
+  "controllers": "cpuset cpu io memory hugetlb pids rdma misc dmem",
+  "drm": [
+    {
+      "render_node": "/dev/dri/renderD128",
+      "pci_path": "/sys/devices/pci0000:00/0000:00:01.1/0000:01:00.0",
+      "vendor": "0x10de",
+      "device": "0x25a2",
+      "driver": "/sys/bus/pci/drivers/nvidia",
+      "accessible": true,
+      "vram_total_bytes": null,
+      "gtt_total_bytes": null,
+      "gpu_busy_percent": null
+    },
+    {
+      "render_node": "/dev/dri/renderD129",
+      "pci_path": "/sys/devices/pci0000:00/0000:00:08.1/0000:07:00.0",
+      "vendor": "0x1002",
+      "device": "0x1681",
+      "driver": "/sys/bus/pci/drivers/amdgpu",
+      "accessible": true,
+      "vram_total_bytes": "536870912",
+      "gtt_total_bytes": "16387035136",
+      "gpu_busy_percent": "0"
+    }
+  ],
+  "disk": {
+    "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/box_runtime": {
+      "total": 116834926592,
+      "used": 107333603328,
+      "free": 3519197184
+    },
+    "/media/yangyue/新加卷/moondream_round2_20261106": {
+      "total": 379654762496,
+      "used": 303827918848,
+      "free": 75826843648
+    }
+  },
+  "tools": {
+    "cmake": "/usr/bin/cmake",
+    "g++": "/usr/bin/g++",
+    "glslc": "/usr/bin/glslc",
+    "ninja": null,
+    "vulkaninfo": null,
+    "systemd-run": "/usr/bin/systemd-run"
+  },
+  "cgroup_probes": {
+    "12": {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--wait",
+        "--pipe",
+        "--collect",
+        "--unit=moondream-r2-box-preflight-12g-98572",
+        "-p",
+        "MemoryAccounting=yes",
+        "-p",
+        "MemoryMax=12G",
+        "-p",
+        "MemorySwapMax=0",
+        "-p",
+        "TasksMax=128",
+        "-p",
+        "OOMPolicy=stop",
+        "/usr/bin/python3",
+        "-c",
+        "import pathlib,json; c=pathlib.Path(\"/sys/fs/cgroup\")/pathlib.Path(\"/proc/self/cgroup\").read_text().strip().split(\"::\",1)[1].lstrip(\"/\"); d={k:(c/k).read_text().strip() for k in (\"memory.max\",\"memory.swap.max\",\"memory.current\",\"memory.peak\",\"memory.events\")}; print(json.dumps({\"cgroup\":str(c),\"limits\":d})); assert d[\"memory.max\"]==str(12*1024**3) and d[\"memory.swap.max\"]==\"0\""
+      ],
+      "returncode": 0,
+      "stdout": "{\"cgroup\": \"/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/moondream-r2-box-preflight-12g-98572.service\", \"limits\": {\"memory.max\": \"12884901888\", \"memory.swap.max\": \"0\", \"memory.current\": \"5763072\", \"memory.peak\": \"5763072\", \"memory.events\": \"low 0\\nhigh 0\\nmax 0\\noom 0\\noom_kill 0\\noom_group_kill 0\\nsock_throttled 0\"}}\n",
+      "stderr": "Running as unit: moondream-r2-box-preflight-12g-98572.service; invocation ID: 49436fc5d9d648179dd22a6a417e8a56\nFinished with result: success\nMain processes terminated with: code=exited/status=0\nService runtime: 23ms\nCPU time consumed: 23ms\nMemory peak: 256.0K\nMemory swap peak: 0B\n"
+    },
+    "10": {
+      "command": [
+        "systemd-run",
+        "--user",
+        "--wait",
+        "--pipe",
+        "--collect",
+        "--unit=moondream-r2-box-preflight-10g-98572",
+        "-p",
+        "MemoryAccounting=yes",
+        "-p",
+        "MemoryMax=10G",
+        "-p",
+        "MemorySwapMax=0",
+        "-p",
+        "TasksMax=128",
+        "-p",
+        "OOMPolicy=stop",
+        "/usr/bin/python3",
+        "-c",
+        "import pathlib,json; c=pathlib.Path(\"/sys/fs/cgroup\")/pathlib.Path(\"/proc/self/cgroup\").read_text().strip().split(\"::\",1)[1].lstrip(\"/\"); d={k:(c/k).read_text().strip() for k in (\"memory.max\",\"memory.swap.max\",\"memory.current\",\"memory.peak\",\"memory.events\")}; print(json.dumps({\"cgroup\":str(c),\"limits\":d})); assert d[\"memory.max\"]==str(10*1024**3) and d[\"memory.swap.max\"]==\"0\""
+      ],
+      "returncode": 0,
+      "stdout": "{\"cgroup\": \"/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/moondream-r2-box-preflight-10g-98572.service\", \"limits\": {\"memory.max\": \"10737418240\", \"memory.swap.max\": \"0\", \"memory.current\": \"5795840\", \"memory.peak\": \"5795840\", \"memory.events\": \"low 0\\nhigh 0\\nmax 0\\noom 0\\noom_kill 0\\noom_group_kill 0\\nsock_throttled 0\"}}\n",
+      "stderr": "Running as unit: moondream-r2-box-preflight-10g-98572.service; invocation ID: ec2e74098c9c4982abf6d2fb4ccce7a1\nFinished with result: success\nMain processes terminated with: code=exited/status=0\nService runtime: 23ms\nCPU time consumed: 23ms\nMemory peak: 288.0K\nMemory swap peak: 0B\n"
+    }
+  },
+  "amd_only_vulkan": {
+    "command": [
+      "/usr/bin/python3",
+      "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/box_runtime/vulkan_probe.py"
+    ],
+    "returncode": 0,
+    "stdout": "{\n  \"VK_DRIVER_FILES\": \"/usr/share/vulkan/icd.d/radeon_icd.json\",\n  \"VK_ICD_FILENAMES\": \"/usr/share/vulkan/icd.d/radeon_icd.json\",\n  \"logical_device_created\": false,\n  \"devices\": [\n    {\n      \"index\": 0,\n      \"api_version\": \"1.4.318\",\n      \"driver_version_raw\": 104865800,\n      \"vendor_id\": \"0x1002\",\n      \"device_id\": \"0x1681\",\n      \"device_type\": \"integrated\",\n      \"name\": \"AMD Radeon 660M (RADV REMBRANDT)\",\n      \"device_uuid\": \"00000000070000000000000000000000\",\n      \"driver_uuid\": \"414d442d4d4553412d44525600000000\",\n      \"memory_heaps\": [\n        {\n          \"size_bytes\": 5641302016,\n          \"flags\": 0\n        },\n        {\n          \"size_bytes\": 11282604032,\n          \"flags\": 1\n        }\n      ],\n      \"memory_types\": [\n        {\n          \"flags\": 1,\n          \"heap_index\": 1\n        },\n        {\n          \"flags\": 1,\n          \"heap_index\": 1\n        },\n        {\n          \"flags\": 6,\n          \"heap_index\": 0\n        },\n        {\n          \"flags\": 7,\n          \"heap_index\": 1\n        },\n        {\n          \"flags\": 7,\n          \"heap_index\": 1\n        },\n        {\n          \"flags\": 14,\n          \"heap_index\": 0\n        },\n        {\n          \"flags\": 14,\n          \"heap_index\": 0\n        },\n        {\n          \"flags\": 193,\n          \"heap_index\": 1\n        },\n        {\n          \"flags\": 198,\n          \"heap_index\": 0\n        },\n        {\n          \"flags\": 199,\n          \"heap_index\": 1\n        },\n        {\n          \"flags\": 206,\n          \"heap_index\": 0\n        }\n      ],\n      \"device_extensions\": [\n        \"VK_AMD_buffer_marker\",\n        \"VK_AMD_device_coherent_memory\",\n        \"VK_AMD_draw_indirect_count\",\n        \"VK_AMD_gcn_shader\",\n        \"VK_AMD_gpu_shader_half_float\",\n        \"VK_AMD_gpu_shader_int16\",\n        \"VK_AMD_memory_overallocation_behavior\",\n        \"VK_AMD_mixed_attachment_samples\",\n        \"VK_AMD_shader_ballot\",\n        \"VK_AMD_shader_core_properties\",\n        \"VK_AMD_shader_core_properties2\",\n        \"VK_AMD_shader_early_and_late_fragment_tests\",\n        \"VK_AMD_shader_explicit_vertex_parameter\",\n        \"VK_AMD_shader_fragment_mask\",\n        \"VK_AMD_shader_image_load_store_lod\",\n        \"VK_AMD_shader_trinary_minmax\",\n        \"VK_AMD_texture_gather_bias_lod\",\n        \"VK_EXT_4444_formats\",\n        \"VK_EXT_attachment_feedback_loop_dynamic_state\",\n        \"VK_EXT_attachment_feedback_loop_layout\",\n        \"VK_EXT_border_color_swizzle\",\n        \"VK_EXT_buffer_device_address\",\n        \"VK_EXT_calibrated_timestamps\",\n        \"VK_EXT_color_write_enable\",\n        \"VK_EXT_conditional_rendering\",\n        \"VK_EXT_conservative_rasterization\",\n        \"VK_EXT_custom_border_color\",\n        \"VK_EXT_depth_bias_control\",\n        \"VK_EXT_depth_clamp_control\",\n        \"VK_EXT_depth_clamp_zero_one\",\n        \"VK_EXT_depth_clip_control\",\n        \"VK_EXT_depth_clip_enable\",\n        \"VK_EXT_depth_range_unrestricted\",\n        \"VK_EXT_descriptor_buffer\",\n        \"VK_EXT_descriptor_indexing\",\n        \"VK_EXT_device_address_binding_report\",\n        \"VK_EXT_device_fault\",\n        \"VK_EXT_device_generated_commands\",\n        \"VK_EXT_device_memory_report\",\n        \"VK_EXT_discard_rectangles\",\n        \"VK_EXT_display_control\",\n        \"VK_EXT_dynamic_rendering_unused_attachments\",\n        \"VK_EXT_extended_dynamic_state\",\n        \"VK_EXT_extended_dynamic_state2\",\n        \"VK_EXT_extended_dynamic_state3\",\n        \"VK_EXT_external_memory_acquire_unmodified\",\n        \"VK_EXT_external_memory_dma_buf\",\n        \"VK_EXT_external_memory_host\",\n        \"VK_EXT_fragment_shader_interlock\",\n        \"VK_EXT_global_priority\",\n        \"VK_EXT_global_priority_query\",\n        \"VK_EXT_graphics_pipeline_library\",\n        \"VK_EXT_hdr_metadata\",\n        \"VK_EXT_host_query_reset\",\n        \"VK_EXT_image_2d_view_of_3d\",\n        \"VK_EXT_image_compression_control\",\n        \"VK_EXT_image_drm_format_modifier\",\n        \"VK_EXT_image_robustness\",\n        \"VK_EXT_image_sliced_view_of_3d\",\n        \"VK_EXT_image_view_min_lod\",\n        \"VK_EXT_index_type_uint8\",\n        \"VK_EXT_inline_uniform_block\",\n        \"VK_EXT_legacy_vertex_attributes\",\n        \"VK_EXT_line_rasterization\",\n        \"VK_EXT_load_store_op_none\",\n        \"VK_EXT_map_memory_placed\",\n        \"VK_EXT_memory_budget\",\n        \"VK_EXT_memory_priority\",\n        \"VK_EXT_mesh_shader\",\n        \"VK_EXT_multi_draw\",\n        \"VK_EXT_mutable_descriptor_type\",\n        \"VK_EXT_nested_command_buffer\",\n        \"VK_EXT_non_seamless_cube_map\",\n        \"VK_EXT_pci_bus_info\",\n        \"VK_EXT_physical_device_drm\",\n        \"VK_EXT_pipeline_creation_cache_control\",\n        \"VK_EXT_pipeline_creation_feedback\",\n        \"VK_EXT_pipeline_library_group_handles\",\n        \"VK_EXT_pipeline_robustness\",\n        \"VK_EXT_post_depth_coverage\",\n        \"VK_EXT_primitive_topology_list_restart\",\n        \"VK_EXT_primitives_generated_query\",\n        \"VK_EXT_private_data\",\n        \"VK_EXT_provoking_vertex\",\n        \"VK_EXT_queue_family_foreign\",\n        \"VK_EXT_robustness2\",\n        \"VK_EXT_sample_locations\",\n        \"VK_EXT_sampler_filter_minmax\",\n        \"VK_EXT_scalar_block_layout\",\n        \"VK_EXT_separate_stencil_usage\",\n        \"VK_EXT_shader_atomic_float\",\n        \"VK_EXT_shader_atomic_float2\",\n        \"VK_EXT_shader_demote_to_helper_invocation\",\n        \"VK_EXT_shader_image_atomic_int64\",\n        \"VK_EXT_shader_module_identifier\",\n        \"VK_EXT_shader_object\",\n        \"VK_EXT_shader_replicated_composites\",\n        \"VK_EXT_shader_stencil_export\",\n        \"VK_EXT_shader_subgroup_ballot\",\n        \"VK_EXT_shader_subgroup_vote\",\n        \"VK_EXT_shader_viewport_index_layer\",\n        \"VK_EXT_subgroup_size_control\",\n        \"VK_EXT_swapchain_maintenance1\",\n        \"VK_EXT_texel_buffer_alignment\",\n        \"VK_EXT_tooling_info\",\n        \"VK_EXT_transform_feedback\",\n        \"VK_EXT_vertex_attribute_divisor\",\n        \"VK_EXT_vertex_input_dynamic_state\",\n        \"VK_EXT_ycbcr_image_arrays\",\n        \"VK_EXT_zero_initialize_device_memory\",\n        \"VK_GOOGLE_decorate_string\",\n        \"VK_GOOGLE_hlsl_functionality1\",\n        \"VK_GOOGLE_user_type\",\n        \"VK_INTEL_shader_integer_functions2\",\n        \"VK_KHR_16bit_storage\",\n        \"VK_KHR_8bit_storage\",\n        \"VK_KHR_acceleration_structure\",\n        \"VK_KHR_bind_memory2\",\n        \"VK_KHR_buffer_device_address\",\n        \"VK_KHR_calibrated_timestamps\",\n        \"VK_KHR_compute_shader_derivatives\",\n        \"VK_KHR_copy_commands2\",\n        \"VK_KHR_create_renderpass2\",\n        \"VK_KHR_dedicated_allocation\",\n        \"VK_KHR_deferred_host_operations\",\n        \"VK_KHR_depth_clamp_zero_one\",\n        \"VK_KHR_depth_stencil_resolve\",\n        \"VK_KHR_descriptor_update_template\",\n        \"VK_KHR_device_group\",\n        \"VK_KHR_draw_indirect_count\",\n        \"VK_KHR_driver_properties\",\n        \"VK_KHR_dynamic_rendering\",\n        \"VK_KHR_dynamic_rendering_local_read\",\n        \"VK_KHR_external_fence\",\n        \"VK_KHR_external_fence_fd\",\n        \"VK_KHR_external_memory\",\n        \"VK_KHR_external_memory_fd\",\n        \"VK_KHR_external_semaphore\",\n        \"VK_KHR_external_semaphore_fd\",\n        \"VK_KHR_format_feature_flags2\",\n        \"VK_KHR_fragment_shader_barycentric\",\n        \"VK_KHR_fragment_shading_rate\",\n        \"VK_KHR_get_memory_requirements2\",\n        \"VK_KHR_global_priority\",\n        \"VK_KHR_image_format_list\",\n        \"VK_KHR_imageless_framebuffer\",\n        \"VK_KHR_incremental_present\",\n        \"VK_KHR_index_type_uint8\",\n        \"VK_KHR_line_rasterization\",\n        \"VK_KHR_load_store_op_none\",\n        \"VK_KHR_maintenance1\",\n        \"VK_KHR_maintenance2\",\n        \"VK_KHR_maintenance3\",\n        \"VK_KHR_maintenance4\",\n        \"VK_KHR_maintenance5\",\n        \"VK_KHR_maintenance6\",\n        \"VK_KHR_maintenance7\",\n        \"VK_KHR_maintenance8\",\n        \"VK_KHR_maintenance9\",\n        \"VK_KHR_map_memory2\",\n        \"VK_KHR_multiview\",\n        \"VK_KHR_performance_query\",\n        \"VK_KHR_pipeline_binary\",\n        \"VK_KHR_pipeline_executable_properties\",\n        \"VK_KHR_pipeline_library\",\n        \"VK_KHR_present_id\",\n        \"VK_KHR_present_id2\",\n        \"VK_KHR_present_wait\",\n        \"VK_KHR_present_wait2\",\n        \"VK_KHR_push_descriptor\",\n        \"VK_KHR_ray_query\",\n        \"VK_KHR_ray_tracing_maintenance1\",\n        \"VK_KHR_ray_tracing_pipeline\",\n        \"VK_KHR_ray_tracing_position_fetch\",\n        \"VK_KHR_relaxed_block_layout\",\n        \"VK_KHR_robustness2\",\n        \"VK_KHR_sampler_mirror_clamp_to_edge\",\n        \"VK_KHR_sampler_ycbcr_conversion\",\n        \"VK_KHR_separate_depth_stencil_layouts\",\n        \"VK_KHR_shader_atomic_int64\",\n        \"VK_KHR_shader_clock\",\n        \"VK_KHR_shader_draw_parameters\",\n        \"VK_KHR_shader_expect_assume\",\n        \"VK_KHR_shader_float16_int8\",\n        \"VK_KHR_shader_float_controls\",\n        \"VK_KHR_shader_float_controls2\",\n        \"VK_KHR_shader_integer_dot_product\",\n        \"VK_KHR_shader_maximal_reconvergence\",\n        \"VK_KHR_shader_non_semantic_info\",\n        \"VK_KHR_shader_quad_control\",\n        \"VK_KHR_shader_relaxed_extended_instruction\",\n        \"VK_KHR_shader_subgroup_extended_types\",\n        \"VK_KHR_shader_subgroup_rotate\",\n        \"VK_KHR_shader_subgroup_uniform_control_flow\",\n        \"VK_KHR_shader_terminate_invocation\",\n        \"VK_KHR_spirv_1_4\",\n        \"VK_KHR_storage_buffer_storage_class\",\n        \"VK_KHR_swapchain\",\n        \"VK_KHR_swapchain_mutable_format\",\n        \"VK_KHR_synchronization2\",\n        \"VK_KHR_timeline_semaphore\",\n        \"VK_KHR_uniform_buffer_standard_layout\",\n        \"VK_KHR_variable_pointers\",\n        \"VK_KHR_vertex_attribute_divisor\",\n        \"VK_KHR_vulkan_memory_model\",\n        \"VK_KHR_workgroup_memory_explicit_layout\",\n        \"VK_KHR_zero_initialize_workgroup_memory\",\n        \"VK_MESA_image_alignment_control\",\n        \"VK_NV_compute_shader_derivatives\",\n        \"VK_VALVE_mutable_descriptor_type\"\n      ]\n    }\n  ]\n}\n",
+    "stderr": "",
+    "validated_amd_only": true
+  },
+  "limits_of_simulation": [
+    "12/10 GiB bounds the experiment cgroup; 32 GiB physical RAM, existing cache and memory channels still differ from a 16 GiB box.",
+    "AMD VRAM/GTT are not additive to a 16 GiB UMA budget. Driver GEM page charging requires process DRM-fdinfo cross-check.",
+    "Existing host swap is not disabled globally. Only experiment cgroups set memory.swap.max=0.",
+    "No Vulkan logical device, model, or workload was created during preflight."
+  ]
+}

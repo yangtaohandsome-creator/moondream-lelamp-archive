@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "mode": "pilot_then_stop",
+  "at": 1794366829.7780828,
+  "user_instruction": "完成当前对比测试和后续连续动作少量验证后停止，等待用户要求分析；盒子部署优化暂缓。",
+  "allowed_stages": [
+    "smoke",
+    "core_dev",
+    "core_test",
+    "boundary",
+    "cue_ablation",
+    "temporal_pilot"
+  ],
+  "deferred_stages": [
+    "temporal",
+    "box",
+    "report"
+  ],
+  "stop_state": "awaiting_user_analysis",
+  "auto_analyze": false,
+  "auto_expand": false,
+  "pilot_configs": [
+    "md2_apr_qat4_cuda",
+    "md2_apr_ptq4_cuda",
+    "md2_gguf_q4_cuda",
+    "md2_gguf_q8_cuda",
+    "md2_apr_cpu",
+    "md2_jun_cpu",
+    "md31_q4_cpu"
+  ],
+  "pilot_clips": 5,
+  "pilot_questions_per_config": 30,
+  "pilot_expected_answers": 210,
+  "pilot_manifest_sha256": "b833d91684cb9038ce98498610ccbbcf9971aeb5b5c3ab70ca97d77e4d418607",
+  "note": "No training/fine-tuning; inference evaluation only. Complete current cue comparison, collect small pilot raw outputs, then stop for human-requested analysis."
+}

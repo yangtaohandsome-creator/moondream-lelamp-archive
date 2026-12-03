@@ -1,0 +1,42 @@
+{
+  "status": "frozen",
+  "manifest_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/temporal.questions.jsonl",
+  "manifest_sha256": "557883adff2372ded21ba30ca85836c1baa38deb168a78e3b220bd78bc418d44",
+  "ontology_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/temporal.ontology.json",
+  "ontology_sha256": "3f21391acd8c602d2f298febc2fa69be786a9eb1bb9987c9b5b9037efb35261d",
+  "validation": {
+    "ok": true,
+    "n_questions": 971,
+    "n_unique_scenes": 157,
+    "n_source_groups": 110,
+    "core_dev_scenes": 0,
+    "core_test_scenes": 0,
+    "audit_counts": {
+      "visual_verified": 971
+    },
+    "errors": [],
+    "warnings": []
+  },
+  "generation_script": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/build_extended_suites.py",
+  "generation_script_sha256": "9ce53a36f04acddf6bef158e1c78a7aa7bceab698efd6d3b15be6b080195816b",
+  "primary_clips": 100,
+  "primary_unique_subjects": 100,
+  "supplemental_clips": 57,
+  "n_conditions_per_clip": 3,
+  "n_primary_independent_frame_questions": 500,
+  "n_unique_source_videos_total": 155,
+  "n_unique_subject_groups_total": 110,
+  "supplemental_video_ids_also_in_primary": [
+    "1KFLX",
+    "FO035"
+  ],
+  "sequence_ground_truth_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal.sequence_ground_truth.jsonl",
+  "sequence_ground_truth_sha256": "cac186e96b1ac136d1092221b8220e60092478160cb6fb467c10af7ad887e7da",
+  "caveats": [
+    "Source frames visually reviewed; reduced-size montage visibility not independently re-certified",
+    "Sequence source_action_retention, not optimal abstention accuracy on downscaled panels",
+    "Special supplements share subject groups with primary suite and never add independent people to N",
+    "Montage is not a native video API; five-panel resolution is a shared total pixel budget",
+    "Independent-frame fusion proposals are separate, require summing five complete costs"
+  ]
+}

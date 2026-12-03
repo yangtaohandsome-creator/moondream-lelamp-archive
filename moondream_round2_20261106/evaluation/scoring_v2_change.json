@@ -1,0 +1,16 @@
+{
+  "changed_at": "2026-11-09T02:11:50.293057+00:00",
+  "model_answers_consulted": false,
+  "frozen_ontology_modified": false,
+  "pre_hierarchy_scorer_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/evaluation/score.v1_before_hierarchy.py",
+  "pre_hierarchy_sha256": "4cce1b5f9219d219873251ad0a21feca75fb56ac8192149a463a1696323f8703",
+  "legacy_core_scorer_reconstruction_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/evaluation/score.legacy_core_before_binary_helpers.py",
+  "legacy_core_scorer_reconstruction_sha256": "0c331d3e674aef5e76db18e5a4cc0455cd89ccdd71265e4b889007ca4c3fcc50",
+  "v2_scorer_sha256": "3a1e1999da894746aa893548c24d683e3d44806e92a52db61ba1955a826d3a2b",
+  "rules": [
+    "Only frozen declared child-to-parent action hierarchy edges are followed transitively.",
+    "A parent claim never receives child exact/fine credit.",
+    "Direct unknown fine claims remain in unknown_claims even when their coarse ancestor matches truth.",
+    "Binary helper uses only explicit audited boolean truth and preserves abstentions/failures; no source0 negatives promoted."
+  ]
+}

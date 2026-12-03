@@ -1,0 +1,1678 @@
+{
+  "files": {
+    "moondream31_cpu_20261105/test_camera_app.py": {
+      "sha256": "07b1f68bb3c3331349bf231dd837108e53e66588d8187f1f77e9ac065f896122",
+      "bytes": 8182
+    },
+    "moondream31_cpu_20261105/preflight.json": {
+      "sha256": "2c09de937e871acbbfb08d2909ac23c3e61ece7696eed250319349c107194850",
+      "bytes": 115
+    },
+    "moondream31_cpu_20261105/test_camera_cache_hardware.py": {
+      "sha256": "a678dafdf7b0a15a42a0dc6636be3dd5fbb6cabd3049def9f9ca7ee14fd78674",
+      "bytes": 2282
+    },
+    "moondream31_cpu_20261105/environment.json": {
+      "sha256": "686ab00f623d2e46342730915497a2dd5b038f771a1c4e0d901ed63b904cfc44",
+      "bytes": 257
+    },
+    "moondream31_cpu_20261105/test_camera_process.py": {
+      "sha256": "9ea1c23b4975e15b91ba4f2d7c2a2f4327dbe4ceabc7aa90ea76d8cb78b676ce",
+      "bytes": 2092
+    },
+    "moondream31_cpu_20261105/moe_reference_check.json": {
+      "sha256": "17936720d8794a26ca312eab9bc0aba3d68ebfeb9cdca1737b59156f11f3075f",
+      "bytes": 122
+    },
+    "moondream31_cpu_20261105/camera_app.py": {
+      "sha256": "624cf7aa920d3d34c729cd45edadb237b9f150226b0c087b171022a32a0ee4c7",
+      "bytes": 29607
+    },
+    "moondream31_cpu_20261105/camera_models.py": {
+      "sha256": "020cbd850916ebb44a346701e2f7e522d3287341ccdba67098cf5796646e794f",
+      "bytes": 2305
+    },
+    "moondream31_cpu_20261105/download_weights.py": {
+      "sha256": "abd22242d8e7d59041859343586c8bee80ee6aa5d7270d260dd6e8dd22141b45",
+      "bytes": 3026
+    },
+    "moondream31_cpu_20261105/run_demo.py": {
+      "sha256": "291ec8e82912c3553b317744a76f5d108b3b7e1ba5fc17f6525d249f70a90ca0",
+      "bytes": 4570
+    },
+    "moondream31_cpu_20261105/RUN_INFO.txt": {
+      "sha256": "e25e8dea27c4f9f93408096e952108873c4288f09f955bd12a8e166dd04a9237",
+      "bytes": 2133
+    },
+    "moondream31_cpu_20261105/CAMERA_APP.txt": {
+      "sha256": "54c3c9c04b225b7e17dbad234db5824bfa4a8fd385decd710657eaf51a1bfb31",
+      "bytes": 5939
+    },
+    "moondream31_cpu_20261105/camera_model_worker.py": {
+      "sha256": "ff7e91ab7d78841ffd615f6e703111b12cc600ed1ec01419c8f027396b2b2a7d",
+      "bytes": 5987
+    },
+    "moondream31_cpu_20261105/loaded_parameters.json": {
+      "sha256": "9696f4f969d8972eef8cef208815c5886c8673c2e281d36a2fb9d35e9dfe3497",
+      "bytes": 125714
+    },
+    "moondream31_cpu_20261105/camera_inference.py": {
+      "sha256": "5bd520adc23717cb6a99ad0ad91137f1a2eaef7ca9f3616f2b53026ce11d3984",
+      "bytes": 4411
+    },
+    "moondream31_cpu_20261105/cpu_reference.py": {
+      "sha256": "48e81a2cc204fcf821c1f69a3e23ccca4d05cd6d2f091c03c5cb8563bb4c9a0e",
+      "bytes": 7508
+    },
+    "moondream31_cpu_20261105/infer_cpu.py": {
+      "sha256": "42800e5bc781a7608234cfb6f5dad95aabc011b14a37a5de87e51f1354765dd7",
+      "bytes": 1759
+    },
+    "moondream31_cpu_20261105/test_camera_backends.py": {
+      "sha256": "48aa8a6bcda4f10b1cb8590b50219257cc887c84c4639d6e476463154c47a3d2",
+      "bytes": 2465
+    },
+    "moondream31_cpu_20261105/start_camera.sh": {
+      "sha256": "bda2750afd8b59945885f6c639eead11a154b18e2bf58c036666c03d830ab522",
+      "bytes": 169
+    },
+    "moondream31_cpu_20261105/results/demo_results.json": {
+      "sha256": "6ec29ff6781b09abef205e16b6e7e453e95767ffd45b21063d2daf8c2d4a947f",
+      "bytes": 3319
+    },
+    "moondream31_cpu_20261105/results/RESULTS.txt": {
+      "sha256": "b58ddd40efdb808a93896084c8eb639d5c2b2588a70dd5e1df604d3bca4b5c05",
+      "bytes": 2096
+    },
+    "moondream31_cpu_20261105/results/camera_multimodel_smoke.json": {
+      "sha256": "14e6b4c71b5484dc0bd332f7376f16259e9d8becaa9f7d0c4c686f8f0013c410",
+      "bytes": 14712
+    },
+    "moondream31_cpu_20261105/results/camera_verification.json": {
+      "sha256": "80f7d087db7b87cee5f07c63607081fa0a54172d67ca4aec5c646f3d302dcd82",
+      "bytes": 1007
+    },
+    "moondream31_cpu_20261105/results/camera_realtime_smoke_20261111.json": {
+      "sha256": "5a8f2c6306a4f7288cb6408c2523c66b56756b3727a599d900d22982a12ed83d",
+      "bytes": 516
+    },
+    "moondream31_cpu_20261105/results/camera_cache_hardware.json": {
+      "sha256": "429787ef29148c8de03b608844a5981999508dbce987eaf4298ef1134189210c",
+      "bytes": 4869
+    },
+    "moondream31_cpu_20261105/camera_runtime/loaded_parameters.json": {
+      "sha256": "9696f4f969d8972eef8cef208815c5886c8673c2e281d36a2fb9d35e9dfe3497",
+      "bytes": 125714
+    },
+    "moondream31_cpu_20261105/camera_runtime/native_worker.py": {
+      "sha256": "c72616cd2bded6337305d01ea8c90a747a0b3e7eb11d7e499147433e2e708385",
+      "bytes": 13356
+    },
+    "moondream31_cpu_20261105/camera_runtime/adapters.py": {
+      "sha256": "1ee3f236fbaad8325a19d29d891ab45203f263620c78db713254325a710fd29f",
+      "bytes": 10261
+    },
+    "moondream_benchmark_20261105/finalize.py": {
+      "sha256": "2eccd46ef43c6da088a18c5388da092e3140b7c933ffbd614d1486e69b135e43",
+      "bytes": 4633
+    },
+    "moondream_benchmark_20261105/manifest.py": {
+      "sha256": "5f77e9d2b36845ba00061cee8d3bd87adef972aa35bef3facaabf59dfd0a23e5",
+      "bytes": 8036
+    },
+    "moondream_benchmark_20261105/benchmark.py": {
+      "sha256": "21624a29eba4eee4465c81981289d5b5ab954c6778bba287909291dcd8c0d6d3",
+      "bytes": 10620
+    },
+    "moondream_benchmark_20261105/make_dataset.py": {
+      "sha256": "21cd8c8502639d745294c2742143fa964a094202bb4536c730afcf19544ae3f9",
+      "bytes": 6589
+    },
+    "moondream_benchmark_20261105/identify_legacy.py": {
+      "sha256": "634d17157bf35f8dcfe62dc87a09a5aafb3a20e8da5b91a724aa87869eedf6f7",
+      "bytes": 2393
+    },
+    "moondream_benchmark_20261105/EXPERIMENT_PLAN.txt": {
+      "sha256": "e09090f63ae2211edb38c0ec40036059de9e26179c9cedf3b9a59a1fc06cd264",
+      "bytes": 7431
+    },
+    "moondream_benchmark_20261105/summarize.py": {
+      "sha256": "1b7387bf8371cda6e6f7b2932487c328cfd843b218351119fb0e6f5e0cd3fa9b",
+      "bytes": 22938
+    },
+    "moondream_benchmark_20261105/loaded_parameters.json": {
+      "sha256": "9696f4f969d8972eef8cef208815c5886c8673c2e281d36a2fb9d35e9dfe3497",
+      "bytes": 125714
+    },
+    "moondream_benchmark_20261105/instrument_sky.py": {
+      "sha256": "fc4f352b1ee46bda3264608d3ebf1ea90fdcace3b1410f4c7e5992977c5a608a",
+      "bytes": 2717
+    },
+    "moondream_benchmark_20261105/prepare_components.py": {
+      "sha256": "f05a6b0eb4f5a933e177da5e3bcb7cc0cf1791f73cc9de2db0ebae6ab21aae03",
+      "bytes": 1169
+    },
+    "moondream_benchmark_20261105/post_run.py": {
+      "sha256": "ef29b6b30137baf3060855b14f610ee3d12955fb82567b081dc4c68f6470b655",
+      "bytes": 3284
+    },
+    "moondream_benchmark_20261105/supplement.py": {
+      "sha256": "c8ff2499006aaa6689019c053e3093c6feddd8745f1c1ca55df4a865bd60eb46",
+      "bytes": 3954
+    },
+    "moondream_benchmark_20261105/download_assets.py": {
+      "sha256": "06381ce29ca66cfe6bc36e218906a76d293b3410ec7892d6174de6a4c025b9d5",
+      "bytes": 5831
+    },
+    "moondream_benchmark_20261105/report_extras.py": {
+      "sha256": "f3d1b18fbc5c42469a9180d521377e5c799523b794850598f7005737741096b6",
+      "bytes": 21429
+    },
+    "moondream_benchmark_20261105/REPRODUCE.txt": {
+      "sha256": "a38a486fc0dab52078f06b8d869df9448003a4fef64e269e1037b5f0be0db172",
+      "bytes": 7234
+    },
+    "moondream_benchmark_20261105/audit_metadata.py": {
+      "sha256": "e26373b38b677f36c5cf2fcd5a1e23d6751ad041fcff137cadfe3b22e9e98357",
+      "bytes": 16399
+    },
+    "moondream_benchmark_20261105/audit_runtime_kernels.py": {
+      "sha256": "88c5b375b8e5ed56d47bc3a8974e3df6f8a29ba4a483d79f9eb7402d001bb6fa",
+      "bytes": 1808
+    },
+    "moondream_benchmark_20261105/native_worker.py": {
+      "sha256": "9d5b8f90621eebd664d67a6684ed62e6bb75aed0eb34748b3768d2dcf0875fe8",
+      "bytes": 13383
+    },
+    "moondream_benchmark_20261105/adapters.py": {
+      "sha256": "2e5c389fc9b477ca8acd972f6f923c7de4429e2cd357e58e17aa25fa98dbff0e",
+      "bytes": 10143
+    },
+    "moondream_benchmark_20261105/TASK_STATUS.txt": {
+      "sha256": "5e74fab6f696506d3528098b4d370bd909b9e4984cd803534cff6b9120408079",
+      "bytes": 13126
+    },
+    "moondream_benchmark_20261105/prove_legacy_source.py": {
+      "sha256": "e1562a1f305812d33255d92ece39a6598aa68751141f6a2b2916b529eda11b55",
+      "bytes": 3079
+    },
+    "moondream_benchmark_20261105/export_native.py": {
+      "sha256": "da532f478b6f3fc319087c379f12c75fa7392a3156c609c43fedee2d56338695",
+      "bytes": 2258
+    },
+    "moondream_benchmark_20261105/report.html": {
+      "sha256": "c974620291e5a756c6941c8d9085c65a63ebd74e0ea0cd413cfe82779157171a",
+      "bytes": 237393
+    },
+    "moondream_benchmark_20261105/results/legacy_tag_2025-01-09.json": {
+      "sha256": "3f2e96f5df88c9f6e993266ecc2793c227cb6247f437374aa3ecbccbbecb6af3",
+      "bytes": 9870
+    },
+    "moondream_benchmark_20261105/results/ort_provider_audit.json": {
+      "sha256": "96e93f82955d2f2a421154e40bf7eb296dd5fcb97bd098a4da508c2a2611e34c",
+      "bytes": 23205
+    },
+    "moondream_benchmark_20261105/results/quantization_deltas.csv": {
+      "sha256": "987249f9156d0309e32de4cf349ed46e4070933dc7d1bb652aef16aaf4400ba4",
+      "bytes": 30528
+    },
+    "moondream_benchmark_20261105/results/active_pipeline.json": {
+      "sha256": "2c9677013bc3e952a90a970db70b6682ad9f15789a3aadfaf907f067ae236c75",
+      "bytes": 212
+    },
+    "moondream_benchmark_20261105/results/summary.json": {
+      "sha256": "1165f125e0374a060047c60307db7872c0c03097f0ac19788aaa640a7b948857",
+      "bytes": 54069
+    },
+    "moondream_benchmark_20261105/results/supplemental_protocol.json": {
+      "sha256": "b89ce703706366e86073ac38f8ff9f3ad001cfc34d9c11c72b2ed055fac9bf24",
+      "bytes": 2818
+    },
+    "moondream_benchmark_20261105/results/metadata_md2_apr.json": {
+      "sha256": "25061a8b4675ef447494e09b749b1704b56a00111e3323967f560bc6035e1bd2",
+      "bytes": 3427
+    },
+    "moondream_benchmark_20261105/results/telemetry.jsonl": {
+      "sha256": "e219aba020d5336bcee868fd0c1f7376854264a8662afdb03d532956732f395c",
+      "bytes": 15021437
+    },
+    "moondream_benchmark_20261105/results/metadata_moondream__moondream-2b-2025-04-14.json": {
+      "sha256": "25061a8b4675ef447494e09b749b1704b56a00111e3323967f560bc6035e1bd2",
+      "bytes": 3427
+    },
+    "moondream_benchmark_20261105/results/history_revision_2025-03-27.json": {
+      "sha256": "018aad7ae4c86a0a9927504a4574a2f16e77d0bf4df8c82ff82cf9ca50d62216",
+      "bytes": 9870
+    },
+    "moondream_benchmark_20261105/results/smoke_md2_apr_cpu_v2.jsonl": {
+      "sha256": "a756a43161e48e66201ad985641ae88faeb4411ee3d55f05559210d3437a0f9f",
+      "bytes": 439
+    },
+    "moondream_benchmark_20261105/results/metadata_starmie.json": {
+      "sha256": "d20975bd948992c9420e7ddbc9cb2a121dda4a16c862e86e6b99c3ff33c559ad",
+      "bytes": 1435
+    },
+    "moondream_benchmark_20261105/results/supplemental_runs.jsonl": {
+      "sha256": "b133c8ef69d8ac28ff7f4c637241193e2e87625eabe90596dcd61f9b5cd2f325",
+      "bytes": 181067
+    },
+    "moondream_benchmark_20261105/results/sky_benchmark.patch": {
+      "sha256": "e8698fd8cb07333924b78fb72f1f4ac8b769288f78cfad77c6279f234341f3dc",
+      "bytes": 7391
+    },
+    "moondream_benchmark_20261105/results/checkpoint_inventory.json": {
+      "sha256": "e205cd3375e628d7837ba5076b289cb9f446cd10500de247deb889d77bd8feb5",
+      "bytes": 1204
+    },
+    "moondream_benchmark_20261105/results/category_scores.csv": {
+      "sha256": "7e8da8c616db746ce249b6b288135457e20b211930f1abe21288345277c1e5a4",
+      "bytes": 15558
+    },
+    "moondream_benchmark_20261105/results/manifest.json": {
+      "sha256": "81eebed5c33246605ae0616a5d57207d46137d14abe93e716f0eab1a4728a7f1",
+      "bytes": 82998
+    },
+    "moondream_benchmark_20261105/results/checkpoint_for_gpu_cache_fix.json": {
+      "sha256": "23398c5a2623b528248d7fd150398d6583a24ba41b21a38b307e8ffbc66a7d3e",
+      "bytes": 716
+    },
+    "moondream_benchmark_20261105/results/metadata_ggml-org__moondream2-20250414-GGUF.json": {
+      "sha256": "c0ea3ebcc8828da86e6d54b6a1d7c471b715949e684e29f431fd5c5c987819f4",
+      "bytes": 2003
+    },
+    "moondream_benchmark_20261105/results/runtime_overrides.json": {
+      "sha256": "7f9c4c3db48c6f33c6634085442983555a84caaa9c47a6540f9d4b402e3f1986",
+      "bytes": 235
+    },
+    "moondream_benchmark_20261105/results/asset_integrity_end.json": {
+      "sha256": "ead39e534b5e29e8d3192fbbdd89c404a3dc722ba71e972df6ff13d4ccbb5d8c",
+      "bytes": 6140
+    },
+    "moondream_benchmark_20261105/results/protocol_frozen.json": {
+      "sha256": "9803424ac78f50de477357e33153edcf63818cf61fabed02e72cb3f6b6568a5d",
+      "bytes": 27916
+    },
+    "moondream_benchmark_20261105/results/legacy_tag_2024-07-23.json": {
+      "sha256": "cf7ccd2c6939416d8fbbd46896c60115c83fa77f32d5cae9d33a77306cf46dad",
+      "bytes": 8237
+    },
+    "moondream_benchmark_20261105/results/hardware_start.json": {
+      "sha256": "642b55e07e6a6145666b7ff12d13173fe22ed167006c1a83ce9a246dc876d261",
+      "bytes": 24693
+    },
+    "moondream_benchmark_20261105/results/runs.jsonl": {
+      "sha256": "5aebe4134b7af25221a0703cd5bd9e7aef3a6ef1966de291f089a17fd7a29f6d",
+      "bytes": 3873935
+    },
+    "moondream_benchmark_20261105/results/model_catalog.csv": {
+      "sha256": "d71fbd1f74e3cc8f7bb13acc9991690c8db7e87d5ea29af7c1b2656ebf305a85",
+      "bytes": 13710
+    },
+    "moondream_benchmark_20261105/results/smoke_md05_int4_cpu.jsonl": {
+      "sha256": "9ced08e1d0c710724edd58502643a753ea8f6f8db4e4792b1ea637438aa4dfd5",
+      "bytes": 2318
+    },
+    "moondream_benchmark_20261105/results/sky_help.txt": {
+      "sha256": "9f3a9884a8c98e4d7e997d1c2cf65fd69056c288a88981c1b55a9ec04c5b18e6",
+      "bytes": 142
+    },
+    "moondream_benchmark_20261105/results/smoke.jsonl": {
+      "sha256": "c93c7b388f1bef5223372a228ac5009b12cfb15e9373d7f4be3123280ba5ed7a",
+      "bytes": 386398
+    },
+    "moondream_benchmark_20261105/results/legacy_source_proof.json": {
+      "sha256": "bc69838b120ffbda7859d773a8fb6b423254abd73e3067cdddd031244504710e",
+      "bytes": 1085
+    },
+    "moondream_benchmark_20261105/results/legacy_tag_2024-08-26.json": {
+      "sha256": "bd4e9a08c9568d8d1a1fe9f22895261a8c4d8066844758a00cb930eb28844d33",
+      "bytes": 8628
+    },
+    "moondream_benchmark_20261105/results/md05_onnx_inventory.json": {
+      "sha256": "0d1eda94f11e355301bbda3b91a7568ad150992205dc3576ffb3e03daebccae0",
+      "bytes": 14984
+    },
+    "moondream_benchmark_20261105/results/smoke_sky_q8.txt": {
+      "sha256": "d3c9d7291b2f502a1dcdaa2d6fa78c08e913e6bb695646deada83ccd42958ac7",
+      "bytes": 1355
+    },
+    "moondream_benchmark_20261105/results/smoke_sky_q8_v2.txt": {
+      "sha256": "a3b8ec2e72b6f2ab4b0a49beba772da416f492c73411c213ce00c553c9c082e8",
+      "bytes": 1288
+    },
+    "moondream_benchmark_20261105/results/ort_wheel_source.json": {
+      "sha256": "71276b5acf80eaccd284dba665dc32c004cfe2d337be593a465966ab962ce663",
+      "bytes": 1013
+    },
+    "moondream_benchmark_20261105/results/post_status.json": {
+      "sha256": "38e3ef1b55a5d9bca0d19ff61d1cee35585802620f6a93ac4b88efe138abf61a",
+      "bytes": 82
+    },
+    "moondream_benchmark_20261105/results/github_releases.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bytes": 2
+    },
+    "moondream_benchmark_20261105/results/supplemental_scored.json": {
+      "sha256": "6e3653ea38c8b2b84d7e6beb273155f47ffb2478f9f3c46dbc5bfece0d56ab42",
+      "bytes": 261967
+    },
+    "moondream_benchmark_20261105/results/metadata_md2_apr_qat4.json": {
+      "sha256": "f10026f55b88e25451a6f83eb4d2c9e819b4cc5792075e042ddcb31756fb4ee4",
+      "bytes": 6612
+    },
+    "moondream_benchmark_20261105/results/formal_code_hashes.json": {
+      "sha256": "9919922205d75a9ce261fc71906860c3ffeb9c0fa96a9746a50996b8e600d313",
+      "bytes": 1006
+    },
+    "moondream_benchmark_20261105/results/check_components_reload.jsonl": {
+      "sha256": "0e46eb94c169aead549839c254ee2fb2f750e7fbf3ce67b462fa9c9bcaa195cf",
+      "bytes": 414
+    },
+    "moondream_benchmark_20261105/results/metadata_md2_gguf.json": {
+      "sha256": "c0ea3ebcc8828da86e6d54b6a1d7c471b715949e684e29f431fd5c5c987819f4",
+      "bytes": 2003
+    },
+    "moondream_benchmark_20261105/results/smoke_sky_mcp.jsonl": {
+      "sha256": "0acbdf5a5a723730df43eea19abb7484a0cfd64a833dbdeb513d4a188521e903",
+      "bytes": 728
+    },
+    "moondream_benchmark_20261105/results/gguf_tensor_inventory.json": {
+      "sha256": "850b378cca079bd15679d77b9466c4dcf4f632d705827dbf6c2f0e01a52b0178",
+      "bytes": 499579
+    },
+    "moondream_benchmark_20261105/results/metadata_moondream__moondream3-preview.json": {
+      "sha256": "bed1287a65d53adebccc2370af3d0c0568b633ea5111e8d089c72485669cf838",
+      "bytes": 8307
+    },
+    "moondream_benchmark_20261105/results/gpu_cache_repair_probe.jsonl": {
+      "sha256": "4b80eeaffb64b5a5cb8b08d1236d52d936a7414abd3d81802cf33261ec04fd76",
+      "bytes": 2188
+    },
+    "moondream_benchmark_20261105/results/legacy_tag_2025-03-27.json": {
+      "sha256": "9f8f63988d9acc46e3c95fe6a14da5aa936f901e70169a31cc5b16f160371c7e",
+      "bytes": 9870
+    },
+    "moondream_benchmark_20261105/results/resource_contention_audit.json": {
+      "sha256": "fb6cae3854672eeef53ba0994eb11b1224f93a4d6a4fa81327adfa6256dfc72d",
+      "bytes": 3118
+    },
+    "moondream_benchmark_20261105/results/legacy_tag_2024-05-20.json": {
+      "sha256": "e15db8938d23e4dbe853d114142e3e02385d71dd916eeda59a94180c60bcc43c",
+      "bytes": 8084
+    },
+    "moondream_benchmark_20261105/results/legacy_base_fingerprints.json": {
+      "sha256": "b0e8aed3140305b8e75745c33959e58e0cc415677ef83c4cb4e15c082150021a",
+      "bytes": 2897
+    },
+    "moondream_benchmark_20261105/results/runtime_kernel_audit.json": {
+      "sha256": "19fbcc3b286de92f0a8bbd029e03cb2117315f0dcbc53509dfd04cafe7b81e80",
+      "bytes": 4655
+    },
+    "moondream_benchmark_20261105/results/loads.jsonl": {
+      "sha256": "17c39f11ad99459f751b105aa5bd08dc378fce5617d0bcbebbfc091626e1a52f",
+      "bytes": 138874
+    },
+    "moondream_benchmark_20261105/results/metadata_md2_jun.json": {
+      "sha256": "ec8bb211d482d0b5949bc49686f7b013dbae503aebfea843af37e3c08d4e0d69",
+      "bytes": 9993
+    },
+    "moondream_benchmark_20261105/results/md2_gguf_april_text_equivalence.json": {
+      "sha256": "9b9e81982e0bc8c7fe9e62098552646180fc3b04097a2f978576e9f9fee90c62",
+      "bytes": 54193
+    },
+    "moondream_benchmark_20261105/results/asset_hashes.json": {
+      "sha256": "4793b38b6449a691b32cd06e789208d00fdb8075bc657166087b7a60c6c7a276",
+      "bytes": 9241
+    },
+    "moondream_benchmark_20261105/results/protocol_amendments.jsonl": {
+      "sha256": "29513127086a7eaa2f9bca9b593f1e0439ed770c34dcbd10b3082ae0bf534bf7",
+      "bytes": 4329
+    },
+    "moondream_benchmark_20261105/results/metadata_moondream__moondream-2b-2025-04-14-4bit.json": {
+      "sha256": "f10026f55b88e25451a6f83eb4d2c9e819b4cc5792075e042ddcb31756fb4ee4",
+      "bytes": 6612
+    },
+    "moondream_benchmark_20261105/results/metadata_moondream__moondream3.1-9B-A2B.json": {
+      "sha256": "646a0aa2d1423e18f80cda5afdfc69e005300719301e782a73e57ba983553681",
+      "bytes": 2109
+    },
+    "moondream_benchmark_20261105/results/history_refs.json": {
+      "sha256": "ac359bb0a798564432e34f0448684f94c6759eef2d4a71812c633a546e30fc2e",
+      "bytes": 2458
+    },
+    "moondream_benchmark_20261105/results/metadata_legacy_9dddae84d54db4ac56fe37817aeaeb502ed083e2.json": {
+      "sha256": "2b282984e7947448ddc06dd6db30637bef7bcf228c7f71e96e7e8454203311b9",
+      "bytes": 5634
+    },
+    "moondream_benchmark_20261105/results/coverage.json": {
+      "sha256": "d6f4b8e4e04ac8b5a8e435ea0f560c4d4bf134b8eab4e97bc9d388e416258aa1",
+      "bytes": 3206
+    },
+    "moondream_benchmark_20261105/results/scored_runs.json": {
+      "sha256": "e06151d39d0686217b0c0e48ab86680e89f220bdf9bc11e3b421cd3a65a0fada",
+      "bytes": 5424702
+    },
+    "moondream_benchmark_20261105/results/metadata_vikhyatk__moondream2.json": {
+      "sha256": "12c2928a08faa8b88934db15fa5753c411ed67a09fb92e4c08aa267420ff200d",
+      "bytes": 9275
+    },
+    "moondream_benchmark_20261105/results/supplemental.csv": {
+      "sha256": "54f0de8fbacef0e87ee0e34005a1423671efb5b24aada1350585a186887372d8",
+      "bytes": 35271
+    },
+    "moondream_benchmark_20261105/results/per_run.csv": {
+      "sha256": "a265ce5c139b478b8f3ba714b60f7c1dd6dc2ef01cc35953e22623ab2012b39b",
+      "bytes": 718410
+    },
+    "moondream_benchmark_20261105/results/failure_causes.json": {
+      "sha256": "b95607e88000560e11d00df69444f63c565e7b753b8c18f85a8527883a008117",
+      "bytes": 9465
+    },
+    "moondream_benchmark_20261105/results/power_supply.json": {
+      "sha256": "289bd98590d60ec0774a925efab74faaf0bb41c879603e83bbb892f6ea4fb03d",
+      "bytes": 365
+    },
+    "moondream_benchmark_20261105/results/delivery_status.json": {
+      "sha256": "98cd1dcfb63a7fad5c35965fefad8e59c72eb31eca7747e72c1511e167de2999",
+      "bytes": 261
+    },
+    "moondream_benchmark_20261105/results/dataset_integrity_audit.json": {
+      "sha256": "a66cd12cc328b32d314d1b5cf01a569473ba304a27ac3764d5464590138f86f2",
+      "bytes": 11800
+    },
+    "moondream_benchmark_20261105/results/hardware_end.json": {
+      "sha256": "71b3ddd9ba8a16e60fa55a482fc5a27524082515e79ac5385f675d11096e240d",
+      "bytes": 1086
+    },
+    "moondream_benchmark_20261105/results/speed_repeats.csv": {
+      "sha256": "e5362d01aa91423a50831c9424f96351eeac2d145b2fdefd47cdd4758273a6da",
+      "bytes": 18227
+    },
+    "moondream_benchmark_20261105/results/history_revision_2025-04-14.json": {
+      "sha256": "d1893f03dd89064413ab63cc73dce5ef22637d7429abf114fc780db19c1d8607",
+      "bytes": 9871
+    },
+    "moondream_benchmark_20261105/results/tokenizer_conformance.json": {
+      "sha256": "0eabd08a0d8ffc6d0b0cc2034d3ab8f76bd5d62fa8fb5eae40047d680a2555fe",
+      "bytes": 29143
+    },
+    "moondream_benchmark_20261105/results/onnx_provider_placement.json": {
+      "sha256": "f647ef5ee9abc5f9622d4209191d5c945c75d4179e86746a21da1dfd89ae3af2",
+      "bytes": 2912
+    },
+    "moondream_benchmark_20261105/results/check_ptq4_gpu_reload.jsonl": {
+      "sha256": "3b408c89534362059ee1662cb5e8b6feb357eca0d47ec730c8ca74fedf56dd5d",
+      "bytes": 946
+    },
+    "moondream_benchmark_20261105/results/metadata_legacy_7caaa6c8b261f4a11aff9c27129e3fb326bb13b6.json": {
+      "sha256": "b01f105612f475423ab403e64df84cd15bfe8fbd4711affc1c6631dfae135955",
+      "bytes": 5328
+    },
+    "moondream_benchmark_20261105/results/high_resolution.csv": {
+      "sha256": "65dae95ae0cb14b0e7810455f1b6643e211886b26148f120610329bec3261be2",
+      "bytes": 37580
+    },
+    "moondream_benchmark_20261105/results/cleanup.json": {
+      "sha256": "1b917e053dc2020037694b23cbe8251ea4cc1ec6f7690a5e913dad6b0877e20a",
+      "bytes": 502
+    },
+    "moondream_benchmark_20261105/results/summary.csv": {
+      "sha256": "b34b0d145ce0598b8f192350cc6ed72170dcc2f888028f6c0253bd652ab44be7",
+      "bytes": 19514
+    },
+    "moondream_benchmark_20261105/results/supplemental_status.json": {
+      "sha256": "7c860c6d66b18cafd0a71d0dd5ba982867d68a91d324d2a6c7a472c2fec19c19",
+      "bytes": 58
+    },
+    "moondream_benchmark_20261105/results/python_versions.json": {
+      "sha256": "836192a4a813835c289feba19a616a12d0f063f163345909a4283868bdbae494",
+      "bytes": 307
+    },
+    "moondream_benchmark_20261105/results/downloads_done.json": {
+      "sha256": "fca28a8b3f90f081818c3f14c82fcdac2c330a57668c1aef85d630113b65edbc",
+      "bytes": 46
+    },
+    "moondream_benchmark_20261105/results/artifact_qa.json": {
+      "sha256": "915c0918e5f47dd3b72d0141f35755444e7f4228bdb86def150caaf7a46b074f",
+      "bytes": 405
+    },
+    "moondream_benchmark_20261105/results/smoke_md05_int4_cpu_compat.jsonl": {
+      "sha256": "bc22aa684a9286bc8d0320740ceff3ce8004accf8310690e51fe947c5d55c2b5",
+      "bytes": 475
+    },
+    "moondream_benchmark_20261105/results/review_notes.json": {
+      "sha256": "25d3c4d50e475fd353cd9544ec4ea93b348992e8f1a82bb587e0ef726899a7cd",
+      "bytes": 4637
+    },
+    "moondream_benchmark_20261105/results/metadata_SkyContact__moondream3.1-9B-A2B-GGUF.json": {
+      "sha256": "79808b1b2143328ba9d60cbdff9d121e064bf027af6ce1b6cf2e7ace4d874903",
+      "bytes": 2889
+    },
+    "moondream_benchmark_20261105/results/supplemental_tokenizer_conformance.json": {
+      "sha256": "4404faf27ff242a4daee9b0c65e55051b87086d76c290832afaec778036aef09",
+      "bytes": 3487
+    },
+    "moondream_benchmark_20261105/results/finalized.json": {
+      "sha256": "97975a3077e4419fe26495c61af349a24fa69b0cbeaeb20e0997127859bea272",
+      "bytes": 89
+    },
+    "moondream_benchmark_20261105/results/smoke_md2_apr_cpu.jsonl": {
+      "sha256": "039bdd1dae693aab94de11e0012f28fdd221979bd3e8880c32ff97c02cea0ae3",
+      "bytes": 1641
+    },
+    "moondream_benchmark_20261105/results/legacy_tokenizer_conformance.json": {
+      "sha256": "17ac33e324b8be1fdc3ab2396ac1f350446f822383530adc52208cd1e9597efd",
+      "bytes": 66372
+    },
+    "moondream_benchmark_20261105/results/invalid_smoke_attempts.json": {
+      "sha256": "308c37c0c5659fa01cf5fce7b8c550f82db8ae4a1b9dc4609aaf3163c99d0324",
+      "bytes": 648
+    },
+    "moondream_benchmark_20261105/source_snapshots/cpu_reference.py": {
+      "sha256": "48e81a2cc204fcf821c1f69a3e23ccca4d05cd6d2f091c03c5cb8563bb4c9a0e",
+      "bytes": 7508
+    },
+    "moondream_benchmark_20261105/data/dataset.json": {
+      "sha256": "03ce78a29d8b7575f7abab28f150bbe879094984d055ac39768848a6ae8f8d48",
+      "bytes": 11682
+    },
+    "moondream_round2_20261106/box_report.py": {
+      "sha256": "c9df86ff0a0929c8e559536ac6bb8b5b882eb2f5e00102b43948f37868cfdddc",
+      "bytes": 13036
+    },
+    "moondream_round2_20261106/runner.py": {
+      "sha256": "5fb8b57694349142766ff2955e65dadf25c2d7412d1291bc9bc54aa2dd9f6401",
+      "bytes": 17150
+    },
+    "moondream_round2_20261106/progress_terminal.sh": {
+      "sha256": "c5b39a4b3b16c02680e262063cbd705eb1c645ecd8556cfdf8805db8f260edf1",
+      "bytes": 76
+    },
+    "moondream_round2_20261106/temporal_fusion.py": {
+      "sha256": "c3c480452de97d37b727e0a60d2f06a0bad708c4194a4e933dbc88250070f1f1",
+      "bytes": 5631
+    },
+    "moondream_round2_20261106/test_cue_ablation.py": {
+      "sha256": "dfb337015d2c04673226fef5dab9a2de23f7708d5568e6d38498df5a077168ca",
+      "bytes": 4687
+    },
+    "moondream_round2_20261106/APPROVED_PLAN.txt": {
+      "sha256": "b72c388ff826fcaf772056eccc083affcb12be66813fbbd2150977f9d652b06b",
+      "bytes": 18395
+    },
+    "moondream_round2_20261106/execution_manifest.json": {
+      "sha256": "b44a7f7a9f41da96549df56a367dc669ba6855da44d5d7f5208c8aa2224c43b6",
+      "bytes": 47458
+    },
+    "moondream_round2_20261106/cue_ablation_scope_amendment.json": {
+      "sha256": "5b5176a0b0b5e29a962d011d25343f3280f28b951ebd5dc7b69359df70b2c320",
+      "bytes": 1645
+    },
+    "moondream_round2_20261106/execution_policy.py": {
+      "sha256": "10d8816544b6aab7ff9c292a6b7d82bc6f798484c468e8b6ec6983f0fab51de5",
+      "bytes": 1006
+    },
+    "moondream_round2_20261106/pause_after_question.py": {
+      "sha256": "6e79641aaf87c6aaaf6f74dc558cc09cd02efa9424ef7aac70e9f29b9151e109",
+      "bytes": 3940
+    },
+    "moondream_round2_20261106/run_scope.json": {
+      "sha256": "0b1634985c8f44017f822681e435168d8ef7b12a99628fe86f1c4edc8e4fc896",
+      "bytes": 1049
+    },
+    "moondream_round2_20261106/pipeline.py": {
+      "sha256": "cf368180eb18f0ecd508c80414a228e5f75642def9f68141a54554a18e2355a9",
+      "bytes": 9162
+    },
+    "moondream_round2_20261106/report_analysis.py": {
+      "sha256": "a8257db300ff9d465bed9f43eaf6396327fafb5408214447ad940c0eef6b0927",
+      "bytes": 25660
+    },
+    "moondream_round2_20261106/temporal_pilot.py": {
+      "sha256": "b90fdd145b6d1d9352236b2a304cfa66ad7202c286d1106d1655c660818d543c",
+      "bytes": 8625
+    },
+    "moondream_round2_20261106/finalize_round2.py": {
+      "sha256": "f4266e7c488258737a48027e38e18175cedd934ec3583ac5e7c466a998003db7",
+      "bytes": 15901
+    },
+    "moondream_round2_20261106/question_pause.py": {
+      "sha256": "e33cbc78634112c0370e6011f0e550488d84eaf57a95f41b2bd9edb026f972f1",
+      "bytes": 1113
+    },
+    "moondream_round2_20261106/test_runner.py": {
+      "sha256": "198e18398cca4bafd68a50c1eaef0bff30ab82a9e2230892060cb0af0f9bd27e",
+      "bytes": 5290
+    },
+    "moondream_round2_20261106/execution_scope_amendment.json": {
+      "sha256": "3eab981465d7541f23aec58a1bcc9353bfd478d6ece110a6976dbf7e05bd109e",
+      "bytes": 1443
+    },
+    "moondream_round2_20261106/analyze_completed_scope.py": {
+      "sha256": "8a40455fbc7124a028e1e97b33ca3d314953d6493d6a4c50c99f478a8d530c0d",
+      "bytes": 47015
+    },
+    "moondream_round2_20261106/progress_terminal.py": {
+      "sha256": "106b1ca8850518ff7caf541f8f5614dcd34065f40a8688b3871b25ef2314c704",
+      "bytes": 25000
+    },
+    "moondream_round2_20261106/RUN_COMMANDS.txt": {
+      "sha256": "966827a837d86f01593d65d9da38490dde8c74298e40245297a0c3c2b33b8c87",
+      "bytes": 5449
+    },
+    "moondream_round2_20261106/test_temporal_fusion.py": {
+      "sha256": "3aa5ac80f2ac8088be4eb0dc00ad5ef58a31f30234054280d94afc7c52f47d51",
+      "bytes": 1521
+    },
+    "moondream_round2_20261106/process_cleanup.py": {
+      "sha256": "7cb6369085fd348d0fb407bb752d9b9ce8e2b60276d656a7943fa9bf0c91090c",
+      "bytes": 689
+    },
+    "moondream_round2_20261106/cue_ablation.py": {
+      "sha256": "0198766353b32902e3b8fe6e0cb7f5fd6d62f16d1cd2b6876605147b041068e4",
+      "bytes": 15340
+    },
+    "moondream_round2_20261106/TASK_STATUS.txt": {
+      "sha256": "809952773d9ca5baa67fc919f4b78b88718376a232d4d3a1ea344fb92ed0e22b",
+      "bytes": 16264
+    },
+    "moondream_round2_20261106/evaluation/freeze_core.py": {
+      "sha256": "a18851d96a5737c8d087f400847ca7edb4ae1e9f5d8f8373a1d9e55982fafe5c",
+      "bytes": 15108
+    },
+    "moondream_round2_20261106/evaluation/build_predicates.py": {
+      "sha256": "1b96a2ec229458092d7751bdd8a679821692f60529035a04c265628b4b8095a0",
+      "bytes": 11826
+    },
+    "moondream_round2_20261106/evaluation/score.py": {
+      "sha256": "891144d3409b978d287374c9ae4323261730935076624b9ac0fe81b86f6a03a4",
+      "bytes": 29215
+    },
+    "moondream_round2_20261106/evaluation/manifest.schema.json": {
+      "sha256": "f343c1214a57e7601c8fc20e0342e19f37360253b08ed2127b184969c9bed86a",
+      "bytes": 5674
+    },
+    "moondream_round2_20261106/evaluation/manifest.py": {
+      "sha256": "0d5852cbe0fe8059aac1642ccd3de9359c0db88ee1dcf898b579b04c40365a29",
+      "bytes": 7309
+    },
+    "moondream_round2_20261106/evaluation/ontology.json": {
+      "sha256": "336e22a8f89eafa8891d9ffd8895e85288eac0e9336002ad5efd9a806f4d329a",
+      "bytes": 10084
+    },
+    "moondream_round2_20261106/evaluation/score.legacy_core_before_binary_helpers.py": {
+      "sha256": "0c331d3e674aef5e76db18e5a4cc0455cd89ccdd71265e4b889007ca4c3fcc50",
+      "bytes": 21388
+    },
+    "moondream_round2_20261106/evaluation/core_sheets.py": {
+      "sha256": "e661c782b23c697c5bee10187b6b81fbd40385ed73508da82a6f8cc2823288cf",
+      "bytes": 2407
+    },
+    "moondream_round2_20261106/evaluation/test_evaluation.py": {
+      "sha256": "9717089bd98338d828c8ca315c4f6fd0c2721781be9df7529a44f42a29611a8d",
+      "bytes": 8879
+    },
+    "moondream_round2_20261106/evaluation/build_questions.py": {
+      "sha256": "8520c60f3918ec479208d8a26bd1c46ab4082ddf89453f624bdb75571a0af52a",
+      "bytes": 7825
+    },
+    "moondream_round2_20261106/evaluation/score.v1_before_hierarchy.py": {
+      "sha256": "4cce1b5f9219d219873251ad0a21feca75fb56ac8192149a463a1696323f8703",
+      "bytes": 26281
+    },
+    "moondream_round2_20261106/evaluation/audit_tools.py": {
+      "sha256": "7d2a3d5c1151c24856fe072c76a8d8d1dbe3780d1e58511287c3ff71aa45a823",
+      "bytes": 6105
+    },
+    "moondream_round2_20261106/evaluation/__init__.py": {
+      "sha256": "6376bf7baa4fa1e83eb39e804659d3230ee2baf308ca700fc5199fc5701d12ed",
+      "bytes": 74
+    },
+    "moondream_round2_20261106/evaluation/scoring_v2_change.json": {
+      "sha256": "7a3d7bc434c7269ccd059f29163ba1138f84dfe85f8b0030f13ee3093f2551a8",
+      "bytes": 1127
+    },
+    "moondream_round2_20261106/evaluation/temporal.py": {
+      "sha256": "586170676f76c4a6daefc9c61a12f7b61ebb412531e47283579bcfe9f4890677",
+      "bytes": 3795
+    },
+    "moondream_round2_20261106/evaluation/scoring_amendments.json": {
+      "sha256": "5c4dd2865be22df20da884a6afe7a3d84bf6370b204c7ca0d5ec7db48535849c",
+      "bytes": 1818
+    },
+    "moondream_round2_20261106/runtime/loaded_parameters.json": {
+      "sha256": "9696f4f969d8972eef8cef208815c5886c8673c2e281d36a2fb9d35e9dfe3497",
+      "bytes": 125714
+    },
+    "moondream_round2_20261106/runtime/native_worker.py": {
+      "sha256": "5b1fc96ce2d062402312c0c39df50ac66611bcd97b07131183364a658896647b",
+      "bytes": 13706
+    },
+    "moondream_round2_20261106/runtime/adapters.py": {
+      "sha256": "27637ddca97de7198f88fc8d8fc4c30a806eadc744afcd3a4cbc49278a2e1ef5",
+      "bytes": 10502
+    },
+    "moondream_round2_20261106/dataset_sources/boundary.paired.proposed.jsonl": {
+      "sha256": "f7a0b97b1b5e9ebc9f6922086ff0628f1240bd47b6ae9e070c6c63668bff0442",
+      "bytes": 4156161
+    },
+    "moondream_round2_20261106/dataset_sources/special_visual_audit.json": {
+      "sha256": "1c568248a3d5303852c6a45eb4ddfcd8b0740b7d19aa83e208ccc0259730a7db",
+      "bytes": 195718
+    },
+    "moondream_round2_20261106/dataset_sources/box_stream.dev.jsonl": {
+      "sha256": "0bbbd495486324d0bec11ef0249bc160b16f5eed5c3ea4e2ce664ffeced1f873",
+      "bytes": 127911
+    },
+    "moondream_round2_20261106/dataset_sources/box_stream.jsonl": {
+      "sha256": "6b6938e75f8fe511564cf3b7422d0d8cb92696e473a0b8809e0e7d7a4f855cb5",
+      "bytes": 873472
+    },
+    "moondream_round2_20261106/dataset_sources/temporal.candidate.jsonl": {
+      "sha256": "a1f48dc0d96d8a57be71a97c07015772e7a9a2878723ce09d3aa49359d682fe8",
+      "bytes": 274164
+    },
+    "moondream_round2_20261106/dataset_sources/special.predicate_positive_candidates.json": {
+      "sha256": "4c43b53139a6f1a7c3f10c45dae5e74aebed8089fa6b6a6c59bb0be149ef1ee0",
+      "bytes": 12881
+    },
+    "moondream_round2_20261106/dataset_sources/ontology.pre_freeze.json": {
+      "sha256": "1a5e55fb3d0c53b36b858a3b2c4e1894f6f2aef1bb84da0a98fa06fcd6505c7c",
+      "bytes": 11442
+    },
+    "moondream_round2_20261106/dataset_sources/questions.predicates.proposed.jsonl": {
+      "sha256": "f01cfbaa232d8abe0b5b4055e625ff1206129a3eeb5e9e3972076dba598314d3",
+      "bytes": 456850
+    },
+    "moondream_round2_20261106/dataset_sources/temporal.frame_completion_audits.json": {
+      "sha256": "f5cf43e6d8d525186e038d6ddef7c43a87f504e07615803035d9d3a572605a3f",
+      "bytes": 17501
+    },
+    "moondream_round2_20261106/dataset_sources/temporal_selection_report.json": {
+      "sha256": "86e4df7d03e08cc21469ebe2dcf11346e25714e4bbe5f52ac6424f0164bab108",
+      "bytes": 915
+    },
+    "moondream_round2_20261106/dataset_sources/special_download_progress.json": {
+      "sha256": "fb519903ac4728db48e12b482924d198f489dad2491f631235b71353450ee7bd",
+      "bytes": 47
+    },
+    "moondream_round2_20261106/dataset_sources/temporal.sequence_ground_truth.jsonl": {
+      "sha256": "cac186e96b1ac136d1092221b8220e60092478160cb6fb467c10af7ad887e7da",
+      "bytes": 171298
+    },
+    "moondream_round2_20261106/dataset_sources/vcoco_mapping_validation.json": {
+      "sha256": "000880b7f65a8a5763fcc4a612ccecf33ad0be2554620f0ce170a2725294e9ab",
+      "bytes": 497
+    },
+    "moondream_round2_20261106/dataset_sources/temporal.timevalidated.jsonl": {
+      "sha256": "d76aaf12bc5312338145743193655e5dce1a29284d49d6caf38ff6fac1b8dc94",
+      "bytes": 420707
+    },
+    "moondream_round2_20261106/dataset_sources/scenes.review_last200.jsonl": {
+      "sha256": "1da706be34f87a6b352ead9d3f671f0d1b47c68ef5b63492a0f71780359fef6a",
+      "bytes": 1539357
+    },
+    "moondream_round2_20261106/dataset_sources/write_core_eval_audits.py": {
+      "sha256": "f6f9fcc68c051056f0264ffbcf04065cf5e79950e3793a1ba7b4d140109d0094",
+      "bytes": 26448
+    },
+    "moondream_round2_20261106/dataset_sources/audit_coverage.py": {
+      "sha256": "7459f666e4b9cbb68ef5a380afc4f7f42ce47af4fe0b832f80d0a838dd2f56c7",
+      "bytes": 7804
+    },
+    "moondream_round2_20261106/dataset_sources/download_progress.json": {
+      "sha256": "b1eef1d332f09da257be651a18e883875ae180cbca341bba3b14488179e498c7",
+      "bytes": 49
+    },
+    "moondream_round2_20261106/dataset_sources/prepare_special_candidates.py": {
+      "sha256": "b77f49ed454e502eb19820f99e0884aee3e6a59cc61c0dcfdec8de178f533c5a",
+      "bytes": 5050
+    },
+    "moondream_round2_20261106/dataset_sources/temporal_download_progress.json": {
+      "sha256": "3b1876d370949b76bdd0aaf5f2226963160c798291d254d82be9a262d6631253",
+      "bytes": 49
+    },
+    "moondream_round2_20261106/dataset_sources/boundary.sources.jsonl": {
+      "sha256": "4f1dfa8b69bdb87bc524d2a30ab2687d796a61553dec45032fed82227692fecd",
+      "bytes": 25914
+    },
+    "moondream_round2_20261106/dataset_sources/near_duplicate_candidates.json": {
+      "sha256": "aede7da1cbbef98691f854ddfc28579b372e31cb00ef404cf8098d3ac413e691",
+      "bytes": 123
+    },
+    "moondream_round2_20261106/dataset_sources/core_audits_eval.json": {
+      "sha256": "4c51e60cfc26370eaa3e55e8dab4e56f598a42409219df4d97bcc132f85d5c99",
+      "bytes": 242223
+    },
+    "moondream_round2_20261106/dataset_sources/target_geometry_summary.json": {
+      "sha256": "99ddc4a6bd9a85b9c8c0fd7006eb5f81eca44213fd4c597485d48041a83a60c1",
+      "bytes": 362
+    },
+    "moondream_round2_20261106/dataset_sources/temporal.downloaded.jsonl": {
+      "sha256": "d274f58f71e495e2370c3878e515bf74518d465d83b578c80029564f99d4c37a",
+      "bytes": 318525
+    },
+    "moondream_round2_20261106/dataset_sources/DATA_COVERAGE_AUDIT.txt": {
+      "sha256": "0f23133163797db8b966339a78df473a9f88388e1e61c8c27ad4f4aa6c6d10d5",
+      "bytes": 1650
+    },
+    "moondream_round2_20261106/dataset_sources/scenes.candidate.jsonl": {
+      "sha256": "997a4ad5b9bf76646c93c37d6e2685032a2ce2cab58f2179e78336bb532c0dcf",
+      "bytes": 3126155
+    },
+    "moondream_round2_20261106/dataset_sources/selection_report.json": {
+      "sha256": "6281f3d9e0be27032b62a7c4fe51447cb0d9e43fa97d3110a99a112da7e4d7fa",
+      "bytes": 1812
+    },
+    "moondream_round2_20261106/dataset_sources/exact_duplicates.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bytes": 2
+    },
+    "moondream_round2_20261106/dataset_sources/build_extended_suites.py": {
+      "sha256": "77e2db5be1428488e0f403d3218c088cb095f4b4f61daad3ca8ba2f1292f21c7",
+      "bytes": 34141
+    },
+    "moondream_round2_20261106/dataset_sources/validate_frame_timing.py": {
+      "sha256": "649bdfef23099b231bd76c5c79711f81a8d25d52d5b248eeb03f2ab16dee0022",
+      "bytes": 2367
+    },
+    "moondream_round2_20261106/dataset_sources/temporal.ontology.additions.json": {
+      "sha256": "2611c7104d2ed174d86421b0ccf55812f879b56a2d193398f1c89ab8c462cc63",
+      "bytes": 4565
+    },
+    "moondream_round2_20261106/dataset_sources/save_special_audits.py": {
+      "sha256": "ee4a17b85739c05aac62b9fc5986c106c44f3ee4cc07dbaabf3cccbbf2605188",
+      "bytes": 1956
+    },
+    "moondream_round2_20261106/dataset_sources/extended.ontology.proposed.json": {
+      "sha256": "3f21391acd8c602d2f298febc2fa69be786a9eb1bb9987c9b5b9037efb35261d",
+      "bytes": 16594
+    },
+    "moondream_round2_20261106/dataset_sources/DATA_COVERAGE_AUDIT.json": {
+      "sha256": "9bf63e929113a5289825e53fd13a22ec4a5acc19e6207ccfab3106b6f6a82ea3",
+      "bytes": 35041
+    },
+    "moondream_round2_20261106/dataset_sources/temporal.condition.index.jsonl": {
+      "sha256": "08dd5d8baa194b740493bf6723ad5ef45b0c42b044f764f55121b26c1d37a8a0",
+      "bytes": 78367
+    },
+    "moondream_round2_20261106/dataset_sources/cue_ablation.pixel_checks.json": {
+      "sha256": "03d6388bfefa1bfd6f04cfcc6e473aa48b6de18357c0e36ede47016a67f80463",
+      "bytes": 33363
+    },
+    "moondream_round2_20261106/dataset_sources/box_stream.integrity.json": {
+      "sha256": "c54d284d7aaa6d613d8f329d375c5a970b5888f9bc619b00ca67cba88cf2084e",
+      "bytes": 96
+    },
+    "moondream_round2_20261106/dataset_sources/scenes.downloaded.jsonl": {
+      "sha256": "03020cbcbf09369c3e5e19249d3bc11d74e98469781b09be207ab5e29e9434eb",
+      "bytes": 3174912
+    },
+    "moondream_round2_20261106/dataset_sources/special_selection_report.json": {
+      "sha256": "0515f5e2309059f196bbd7c3d9ccc0f37fc4802300457fbd66926b16a985525d",
+      "bytes": 322
+    },
+    "moondream_round2_20261106/dataset_sources/directional_evidence.verified.json": {
+      "sha256": "a72a244c4dac1d894c45bbf2784ae33589608be1f39b1c7ea67076a313f0d8e0",
+      "bytes": 11425
+    },
+    "moondream_round2_20261106/dataset_sources/scenes.review_first200.jsonl": {
+      "sha256": "4a44ef0f5d5479b4c635e8e6077086aa7282f28c890c248f246c0d2a38d9f013",
+      "bytes": 1639155
+    },
+    "moondream_round2_20261106/dataset_sources/remote_zip.py": {
+      "sha256": "d856f0858c3e5b8a486de89351c07179fee41e8bac3d0e3dda4c02691f595d25",
+      "bytes": 5088
+    },
+    "moondream_round2_20261106/dataset_sources/predicates.ready.json": {
+      "sha256": "b11b18037b24389ad14b8c76a828b2d015b0e4dc8a47b1060ce2af2559a6035f",
+      "bytes": 3222
+    },
+    "moondream_round2_20261106/dataset_sources/temporal_timing_validation.json": {
+      "sha256": "e0250891ac24a4a1c88f615af27ed69d1339c36f0e6ae6b8b8a91b31e154639b",
+      "bytes": 87
+    },
+    "moondream_round2_20261106/dataset_sources/core_negative_audits.json": {
+      "sha256": "321cdf34d951de717947121bba77a6f77419a42fb57933b92bb4d15d61bd34bd",
+      "bytes": 13234
+    },
+    "moondream_round2_20261106/dataset_sources/special_frames.downloaded.jsonl": {
+      "sha256": "74bc6d53c99d77effc4984b7beb9bf00a1288fe2b453fc4353abf054e876182c",
+      "bytes": 253581
+    },
+    "moondream_round2_20261106/dataset_sources/prepare_charades.py": {
+      "sha256": "63237b9abd13c72b84b0df543d14c9d0deec4b807180e2f8f003972ca99ebf17",
+      "bytes": 7387
+    },
+    "moondream_round2_20261106/dataset_sources/sources_manifest.json": {
+      "sha256": "57047ceed5d3ff0ee7c21a453f51564ec034fee86eb7f9f9434794cb9518ccb7",
+      "bytes": 4051
+    },
+    "moondream_round2_20261106/dataset_sources/temporal.fusion.frames.proposed.jsonl": {
+      "sha256": "d07df7180aabb7577aa76291575671eabb7a6fee14469011c271aea8c06752ca",
+      "bytes": 1997730
+    },
+    "moondream_round2_20261106/dataset_sources/download_scenes.py": {
+      "sha256": "bfeed54d64803f9dfe0ee9b4814d23fd46804c754b592ca512f02e6e588d0870",
+      "bytes": 2850
+    },
+    "moondream_round2_20261106/dataset_sources/core.errata.json": {
+      "sha256": "ab23b770ca45c6b9f0a03d4a3b13818abcca38248b6af706de00ded8607e63d5",
+      "bytes": 1480
+    },
+    "moondream_round2_20261106/dataset_sources/build_coco_candidates.py": {
+      "sha256": "3772cf6c51ba44cebf66b295088482403829cecdbc8849d54babdbb51bf35928",
+      "bytes": 9548
+    },
+    "moondream_round2_20261106/dataset_sources/make_temporal_sheets.py": {
+      "sha256": "09a59ae2e3aa7d941de3a7660b7ed8fb627e3d177e20f0840880851394aac6d8",
+      "bytes": 2033
+    },
+    "moondream_round2_20261106/dataset_sources/questions.proposed.jsonl": {
+      "sha256": "b36036d224a445b7558d1f8bdc0979c72460fbb98b26aaf8264054fc28d35488",
+      "bytes": 2063157
+    },
+    "moondream_round2_20261106/dataset_sources/box_stream_summary.json": {
+      "sha256": "bb0622679a4ec276f28bd4aac1c647036f1d18f4849b67433e0af5bb794aef4b",
+      "bytes": 716
+    },
+    "moondream_round2_20261106/dataset_sources/special_frames.candidate.jsonl": {
+      "sha256": "49ffc1f63e0d3dfc7f16c8ddddfc6fab8664378fc9443954bd8eb0ed0cb291e5",
+      "bytes": 185644
+    },
+    "moondream_round2_20261106/dataset_sources/download_coco_annotation.py": {
+      "sha256": "e61e07aaea3ad574b44d628947379d7f040aa7f15aafaaad816cc3ee59137e50",
+      "bytes": 1781
+    },
+    "moondream_round2_20261106/dataset_sources/box_stream.test.jsonl": {
+      "sha256": "d1e5cd94886d5e7d98f9b791fe347bde253815cb9f568b1f417aed71e4cebea0",
+      "bytes": 745561
+    },
+    "moondream_round2_20261106/dataset_sources/negative_review/candidates.jsonl": {
+      "sha256": "40d5c80993b810edb57ed294a1c504154814e8c6aca573b1c7af1dc57409202c",
+      "bytes": 101844
+    },
+    "moondream_round2_20261106/dataset_sources/review_core_last200_grid/index.json": {
+      "sha256": "81414f2d4d25fd5205c14e513a9a0742d6658161927bf3d90b68c4986f1a965e",
+      "bytes": 231908
+    },
+    "moondream_round2_20261106/dataset_sources/review_core_first200/review_template.jsonl": {
+      "sha256": "36a1f38ad95d7a711d9c61ed0ffb0927a5a9c914a96a1628f5e1faaa713bb8ef",
+      "bytes": 50600
+    },
+    "moondream_round2_20261106/dataset_sources/review_core_first200/index.html": {
+      "sha256": "a2c998ae72a97170bd894cc82fdee67e835cbae463c19e37648b4690bd931eda",
+      "bytes": 2817
+    },
+    "moondream_round2_20261106/dataset_sources/review_charades/write_eval_audits.py": {
+      "sha256": "13a9886f719b6115a4c98dffff2a6d6bb48dcc4efc81d9a57ef4732dd929b899",
+      "bytes": 12853
+    },
+    "moondream_round2_20261106/dataset_sources/review_charades/audits_eval.json": {
+      "sha256": "275a3d8cd3b31570ca07dedfdef2b5524b90fb227c14cbee93467fa9375618cc",
+      "bytes": 98999
+    },
+    "moondream_round2_20261106/dataset_sources/review_charades/audits_root.json": {
+      "sha256": "550e1fd2c68777224f493f01536ffde992cbb7a5cf186f9f3c1907c0e401e5a0",
+      "bytes": 85754
+    },
+    "moondream_round2_20261106/dataset_sources/review_charades/index.json": {
+      "sha256": "2d18974980ab2655f0fd52beaeaa9746fe4e329d21ed71831665aaefee228b00",
+      "bytes": 8740
+    },
+    "moondream_round2_20261106/dataset_sources/special_sheets/index.html": {
+      "sha256": "12f895d5d3dcea00c61e27a8fc994f42c8f00d5cdfbd8e6beeef08296c556aac",
+      "bytes": 13440
+    },
+    "moondream_round2_20261106/dataset_sources/temporal_sheets/index.html": {
+      "sha256": "da55d2fcd2f7fa4e2f32faf38200c632794bccbc03683ae5d8b67da5ff859555",
+      "bytes": 22094
+    },
+    "moondream_round2_20261106/dataset_sources/review_core_first200_grid/extra_observations.txt": {
+      "sha256": "57b95100268c78b497badf3c69a349451ebb886379aab926a173e35e00254c4a",
+      "bytes": 13492
+    },
+    "moondream_round2_20261106/dataset_sources/review_core_first200_grid/audits_root.json": {
+      "sha256": "9bdea29ea4db0d558428b1290c8eb4dce8b896000a22dfa414abf68ff4124ec9",
+      "bytes": 92935
+    },
+    "moondream_round2_20261106/dataset_sources/review_core_first200_grid/build_extra_audits.py": {
+      "sha256": "888675ecad2888a5f14aa815031da35e7a90954335ae93c3a4688381e887ee8f",
+      "bytes": 1378
+    },
+    "moondream_round2_20261106/dataset_sources/review_core_first200_grid/audits_extra_eval.json": {
+      "sha256": "9d5130da3ff73ce725db3aa8ba8bf25cdc9fa93da49876e163c166428f90a0f1",
+      "bytes": 112846
+    },
+    "moondream_round2_20261106/dataset_sources/review_core_first200_grid/index.json": {
+      "sha256": "04b53110874ac5d110fb20fb85d1fec413d1037e899f89b529f91d3f7403ae78",
+      "bytes": 317553
+    },
+    "moondream_round2_20261106/dataset_sources/predicate_review/predicate_summary.json": {
+      "sha256": "34af461ba7091ee0bed40cab4e85d70bb851b1b7d2c27ac69041ddf32bf3fdb9",
+      "bytes": 1294
+    },
+    "moondream_round2_20261106/dataset_sources/predicate_review/predicate_declarations.json": {
+      "sha256": "8b707bf8ef699bf85e142365ccc9276fc8b7b520a51693cb148f4a66cda28a6d",
+      "bytes": 71896
+    },
+    "moondream_round2_20261106/dataset_sources/predicate_review/validation.json": {
+      "sha256": "ae55e09e5d05f943c61dee912f45f1de648edbaeffe974cdb9f8b7f7a92e7d1e",
+      "bytes": 402
+    },
+    "moondream_round2_20261106/frozen/core.validation.failed.json": {
+      "sha256": "4237e46d64785793b70588a46bc64254358fdfafee8f24d0ba74290733764c61",
+      "bytes": 321
+    },
+    "moondream_round2_20261106/frozen/boundary.questions.jsonl": {
+      "sha256": "bad1d7eae21b9bf425a3abfd3897c0d16d2065003843beb04f77208526e6e1f2",
+      "bytes": 4613011
+    },
+    "moondream_round2_20261106/frozen/core.questions.jsonl": {
+      "sha256": "647c0888018ec7806750df65a987d497172c794196cae56a5b3989dbb7abf683",
+      "bytes": 4470777
+    },
+    "moondream_round2_20261106/frozen/temporal_pilot.questions.jsonl": {
+      "sha256": "b833d91684cb9038ce98498610ccbbcf9971aeb5b5c3ab70ca97d77e4d418607",
+      "bytes": 147264
+    },
+    "moondream_round2_20261106/frozen/temporal_pilot.freeze.json": {
+      "sha256": "cf94225fa9d7187fd9e8e7f642763fc8bea9610bd58fff01227efe864827dc91",
+      "bytes": 2669
+    },
+    "moondream_round2_20261106/frozen/v1.core.questions.jsonl": {
+      "sha256": "725d81baf7c2a47ce45880a4f19eae9d99586c3a4f71d63a00ac398658425b50",
+      "bytes": 4502952
+    },
+    "moondream_round2_20261106/frozen/boundary.ontology.json": {
+      "sha256": "3f21391acd8c602d2f298febc2fa69be786a9eb1bb9987c9b5b9037efb35261d",
+      "bytes": 16594
+    },
+    "moondream_round2_20261106/frozen/core.freeze.json": {
+      "sha256": "8e7a3dfabfccd3c7eaed37bb0e90feceea0440316380116a93fe453842266068",
+      "bytes": 9297
+    },
+    "moondream_round2_20261106/frozen/v1.core.freeze.json": {
+      "sha256": "e238b9c17e1db398066598ae76a26639a835326d5ea4126e8713b58a4e68cf6b",
+      "bytes": 17491
+    },
+    "moondream_round2_20261106/frozen/temporal.questions.jsonl": {
+      "sha256": "557883adff2372ded21ba30ca85836c1baa38deb168a78e3b220bd78bc418d44",
+      "bytes": 4306016
+    },
+    "moondream_round2_20261106/frozen/cue_ablation.questions.jsonl": {
+      "sha256": "60bd6e83390426f1a58515185e476804ec341333715c2bf9de2ce488adcbff8b",
+      "bytes": 2009484
+    },
+    "moondream_round2_20261106/frozen/boundary.freeze.json": {
+      "sha256": "12b59546bf35791dca8eb9069ab08df935419ea4d1627b9d8da5ead5c78ba31c",
+      "bytes": 2234
+    },
+    "moondream_round2_20261106/frozen/ontology.json": {
+      "sha256": "933a50d24d41c7cb9fb26ff6f96607ff6be0e7c5830320dfe486f9c526fe8355",
+      "bytes": 16595
+    },
+    "moondream_round2_20261106/frozen/core.visual_audits.json": {
+      "sha256": "c9788abb3d0fb3f671e970f837e7f9e318cb570b05a2f0297734e4540b39088e",
+      "bytes": 556135
+    },
+    "moondream_round2_20261106/frozen/cue_ablation.freeze.json": {
+      "sha256": "ed47d294d809e9ab9455b2e425d3cd2015919aa9328584fea630fd989cb6485d",
+      "bytes": 2336
+    },
+    "moondream_round2_20261106/frozen/temporal.freeze.json": {
+      "sha256": "9910ed095558520ceb3cd110bc6493ca728815ce045d6e2c62b28914f93fe4fb",
+      "bytes": 1993
+    },
+    "moondream_round2_20261106/frozen/v1.core.visual_audits.json": {
+      "sha256": "c9788abb3d0fb3f671e970f837e7f9e318cb570b05a2f0297734e4540b39088e",
+      "bytes": 556135
+    },
+    "moondream_round2_20261106/frozen/v1.ontology.json": {
+      "sha256": "933a50d24d41c7cb9fb26ff6f96607ff6be0e7c5830320dfe486f9c526fe8355",
+      "bytes": 16595
+    },
+    "moondream_round2_20261106/frozen/temporal.ontology.json": {
+      "sha256": "3f21391acd8c602d2f298febc2fa69be786a9eb1bb9987c9b5b9037efb35261d",
+      "bytes": 16594
+    },
+    "moondream_round2_20261106/box_runtime/build-vulkan.json": {
+      "sha256": "2cc1f0f5a881d5a653ead720a8aac4900a683486319939eabab8a5fd42fb360b",
+      "bytes": 3213
+    },
+    "moondream_round2_20261106/box_runtime/sky-base-benchmark.patch": {
+      "sha256": "e8698fd8cb07333924b78fb72f1f4ac8b769288f78cfad77c6279f234341f3dc",
+      "bytes": 7391
+    },
+    "moondream_round2_20261106/box_runtime/compat_smoke.py": {
+      "sha256": "6492d761d1bb1c3c7fe6a9a0103bd68e6cccf6c27081ee17b2fbce542d99097c",
+      "bytes": 5692
+    },
+    "moondream_round2_20261106/box_runtime/box_run.py": {
+      "sha256": "b124906a4d7462ce24dd989ba1ea52bafdc07032f51da79df5a68e03badd0fe2",
+      "bytes": 15772
+    },
+    "moondream_round2_20261106/box_runtime/sky-vulkan-experimental.json": {
+      "sha256": "eb44522d5b177b991b041b3b54ba9f87272c67b332615bdc75468c2f791dca15",
+      "bytes": 4822
+    },
+    "moondream_round2_20261106/box_runtime/prepare_sky_vulkan.py": {
+      "sha256": "f0e149c40c536a2cf91f184e2299af443e4b7c145fab11c5c1027df955434e81",
+      "bytes": 12036
+    },
+    "moondream_round2_20261106/box_runtime/llama_command.py": {
+      "sha256": "364d894a6d24f6914b965ba8d97e7308acd0a8cb00a1042204ebcd388fc081ac",
+      "bytes": 2991
+    },
+    "moondream_round2_20261106/box_runtime/hardware.json": {
+      "sha256": "d97d80da70d80b9b9b98a52ae8d16d8a6ed9b1c5018b4ebc94a15b0114088626",
+      "bytes": 23675
+    },
+    "moondream_round2_20261106/box_runtime/vision_parity.py": {
+      "sha256": "41c7fdfd7ecd7907ca802a3260ff7fc43e12f3f89bf6a42d03ea89903c53dd5b",
+      "bytes": 7165
+    },
+    "moondream_round2_20261106/box_runtime/build-cpu.json": {
+      "sha256": "284683c4138e35c3f3d9c34fb240ab05db5ec516348ae93b16efb7bb8c948c3a",
+      "bytes": 3046
+    },
+    "moondream_round2_20261106/box_runtime/engines.py": {
+      "sha256": "8885c22181b3864dd93073a9d23bfc6ca09c81e1c13b5594fd3e941850f3cc91",
+      "bytes": 9097
+    },
+    "moondream_round2_20261106/box_runtime/hardware_preflight.py": {
+      "sha256": "9be23c55660b777bec3281d08295d78e63e0dbd8097afbca86c0a4462f3d86dd",
+      "bytes": 4574
+    },
+    "moondream_round2_20261106/box_runtime/__init__.py": {
+      "sha256": "a8a5e265734046190db6cb9374b401c06e6f72fe3a7c9eb7caf63db0772e3d59",
+      "bytes": 81
+    },
+    "moondream_round2_20261106/box_runtime/test_box.py": {
+      "sha256": "44d113822ad63743d29c77b4c3412f75d33d9ae3e9f03f7a476dd28a6c1701e7",
+      "bytes": 6199
+    },
+    "moondream_round2_20261106/box_runtime/benchmark_box.py": {
+      "sha256": "f194b44a699a7052cbef654e38517d17137ad5c82d08be860d508c355e0a1b41",
+      "bytes": 50935
+    },
+    "moondream_round2_20261106/box_runtime/vulkan_probe.py": {
+      "sha256": "47a91f1a4d97e07cf01babb51cc22025250f30d8675b71ad896dd618dc0512f4",
+      "bytes": 5842
+    },
+    "moondream_round2_20261106/box_runtime/build_llama.py": {
+      "sha256": "055d513aba50a0abc9d7d722bf348517d7905d43ac54d3cc5c8647f439a5e2ad",
+      "bytes": 5380
+    },
+    "moondream_round2_PLAN_20261106.txt": {
+      "sha256": "b72c388ff826fcaf772056eccc083affcb12be66813fbbd2150977f9d652b06b",
+      "bytes": 18395
+    },
+    "MOONDREAM_NEW_DEVICE_HANDOFF_20261130.txt": {
+      "sha256": "01a91a30601eb2681ade1dd2b5aa6e6d6b5d301222d94f875de932b36801552d",
+      "bytes": 16451
+    },
+    "moondream_benchmark_20261105/figures/memory.png": {
+      "sha256": "fd6037487970b45df3e09de018c17b858778893799d80e42062aebe706ca7411",
+      "bytes": 131510
+    },
+    "moondream_benchmark_20261105/figures/language.png": {
+      "sha256": "dc62ad7e3bb7d3cb60fbef8aac411e96d03f949ac74a8194b86749af2e539ff3",
+      "bytes": 128786
+    },
+    "moondream_benchmark_20261105/figures/speed.png": {
+      "sha256": "703a7e287676fb3998a792f7b273ba109f2d56f49f6beea03cdf44f3ad76feba",
+      "bytes": 142323
+    },
+    "moondream_benchmark_20261105/figures/quality.png": {
+      "sha256": "bacbb81184573498bdf29204d7f2987233e2926c3f785ef4e2249ac4377839b7",
+      "bytes": 131529
+    },
+    "moondream_benchmark_20261105/data/absent.png": {
+      "sha256": "26bd294aca2a9e3d23cc31b54b5683937ce5e3fac9edb9ac7f8c29f84b8b5286",
+      "bytes": 1527
+    },
+    "moondream_benchmark_20261105/data/absent_original.png": {
+      "sha256": "d4aae803919dde1d80f44fc7a544e3bd2629efe25a2ee177d04a9252c56daaae",
+      "bytes": 3416
+    },
+    "moondream_benchmark_20261105/data/chart_original.png": {
+      "sha256": "affeacbd2b3035e206270657fe486ed7f9cb91e375961e9bf1e29bcf387c9222",
+      "bytes": 10022
+    },
+    "moondream_benchmark_20261105/data/chart.png": {
+      "sha256": "315a350f1e9300738a7f44d7313d236e0fd93377c5f7197e4319ed71057ca50a",
+      "bytes": 7590
+    },
+    "moondream_benchmark_20261105/data/detail_original.png": {
+      "sha256": "f1082cecfe1cca91fe3b9f15fc2062e73ab6d41df4ed56b1bb9ec65bc06c029f",
+      "bytes": 23491
+    },
+    "moondream_benchmark_20261105/data/detail.png": {
+      "sha256": "d95ecf03f8edd5513edac14e587351b7c1ca2fcffae53cad93923ac7d877470f",
+      "bytes": 17454
+    },
+    "moondream_benchmark_20261105/data/many_original.png": {
+      "sha256": "f087c190b932ad116e7bff0acb258fdec1c3eb53071f601a103cf243a7b23263",
+      "bytes": 6691
+    },
+    "moondream_benchmark_20261105/data/many.png": {
+      "sha256": "41363db4491bb91ad0d06c118f8105bb3a3659ee9b9f0f4c2582e7f923c43b1c",
+      "bytes": 8190
+    },
+    "moondream_benchmark_20261105/data/ocr_en_original.png": {
+      "sha256": "07477889a6d8ecc7fd6ff4133bed446c25f3bb993cd321d147e255a5405a459b",
+      "bytes": 22638
+    },
+    "moondream_benchmark_20261105/data/ocr_en.png": {
+      "sha256": "c4960d6558e54530d788e16e70559039b8509fb5f4333894342b4b984cc30a36",
+      "bytes": 16386
+    },
+    "moondream_benchmark_20261105/data/ocr_zh.png": {
+      "sha256": "9d70fb88a84da3e3704feed0a1fe0520c0e36a3f25f320ed64ad9d2ec3fbe306",
+      "bytes": 15746
+    },
+    "moondream_benchmark_20261105/data/ocr_zh_original.png": {
+      "sha256": "566ae9a80b4ff966fe534b8529166b9c7ef607940b7018fbe2d09ad8560bb3f5",
+      "bytes": 20754
+    },
+    "moondream_benchmark_20261105/data/shapes.png": {
+      "sha256": "e0fb43f51deae391731c5c37d13910f5ac9c7b109672f1bf5f542dc8c22d7983",
+      "bytes": 5440
+    },
+    "moondream_benchmark_20261105/data/shapes_original.png": {
+      "sha256": "01ac6791c64da529ca373650a284cb5704db4f168ba8681dd4a9add34c364c3b",
+      "bytes": 5206
+    },
+    "moondream_benchmark_20261105/data/spatial.png": {
+      "sha256": "00e1207a02811eac41be7b1146209844827062086891078ce354283bd86807a6",
+      "bytes": 4689
+    },
+    "moondream_benchmark_20261105/data/spatial_original.png": {
+      "sha256": "1a1133aecb1e940574998fd1fc8dcfe2f203481736008c6236edb060484b4b0a",
+      "bytes": 4342
+    },
+    "moondream_benchmark_20261105/data/table.png": {
+      "sha256": "d2ac764c6f170d01dd54cb0cc45758e8ad3d87a7121c3abb002e94357d342846",
+      "bytes": 16942
+    },
+    "moondream_benchmark_20261105/data/table_original.png": {
+      "sha256": "32002982a889f860787de3042c40f1243f518745f1408b68e844118373b6fa4b",
+      "bytes": 23776
+    },
+    "moondream_benchmark_20261105/data/traffic.png": {
+      "sha256": "4a53cc01723e3be65e2d55b75a85f383b8cf8e84cf3430cc3cce7eb9fe99c59f",
+      "bytes": 8656
+    },
+    "moondream_benchmark_20261105/data/traffic_original.png": {
+      "sha256": "e9d351f2ba864547d666b447fd0f22dc8d9d95ec4c49c57a62187e02c75832c3",
+      "bytes": 5508
+    },
+    "moondream_round2_20261106/results/temporal_pilot_runs.jsonl": {
+      "sha256": "9bef287f7531dbbfe323cd6e78c3cbbc873bda68101475e47bd1a5e452c5b7ea",
+      "bytes": 875560
+    },
+    "moondream_round2_20261106/results/temporal_recheck_20261109.json": {
+      "sha256": "14b90ba26517e9c94ba777e86603c2df2c1cd7c5d4962334b59ff8d362ee774c",
+      "bytes": 404
+    },
+    "moondream_round2_20261106/results/terminal_control.json": {
+      "sha256": "7b1d61c948e38adbb5a0a39874aa53a1d024c915afd8f17f1bd28a10be1588a7",
+      "bytes": 1410
+    },
+    "moondream_round2_20261106/results/user_pruned_runs.jsonl": {
+      "sha256": "4bfe8647f52a8c44f34eea4c1d0e6462a77ebbd495e27d9f7fbd8db572a06af1",
+      "bytes": 430
+    },
+    "moondream_round2_20261106/results/WAITING_FOR_USER_ANALYSIS.txt": {
+      "sha256": "3896c0b5ab10017d5b37e1f3a8adb9feaafd3de29750e0b947d4b050b8efd360",
+      "bytes": 188
+    },
+    "moondream_round2_20261106/results/ptq8_slow_path_diagnosis.json": {
+      "sha256": "72e8d260a153a82dac3c691342908c69ca21790a3412b83f3ba81b290101d505",
+      "bytes": 1327
+    },
+    "moondream_round2_20261106/results/reboot_resume_20261111.json": {
+      "sha256": "5e9edb825aa392c9bb18571d9ba88fbecb0d0e9918f4dbfc11c9693a36b47304",
+      "bytes": 493
+    },
+    "moondream_round2_20261106/results/report_refresh_pid.json": {
+      "sha256": "a0859a38afb78f092d2c8acb760131d65fe6e92b6aaa6bf80d79109fbc09bcee",
+      "bytes": 168
+    },
+    "moondream_round2_20261106/results/reused_model_manifest.json": {
+      "sha256": "13c179aee8801f42cc8efd0bd3cbd6c6acab015bc39fac084e3b43ed9368e24f",
+      "bytes": 39362
+    },
+    "moondream_round2_20261106/results/round2_asset_integrity.json": {
+      "sha256": "f3e22f94c5563e4f68cc027a2e554dc14a310aa6922eda138b1f09b029bf7d72",
+      "bytes": 6107
+    },
+    "moondream_round2_20261106/results/runtime_matrix.json": {
+      "sha256": "6fb77d97d85603a228736eb9ff92e3bca2ad01d7226f4b98d77e6f6cbba9e165",
+      "bytes": 3972
+    },
+    "moondream_round2_20261106/results/runtime_summary.csv": {
+      "sha256": "acf19b85edc525e92c52371a14547fd59d222d9b78803f39d3371fc23c9b6a8c",
+      "bytes": 543
+    },
+    "moondream_round2_20261106/results/scope_amendment_20261111.json": {
+      "sha256": "8790ef67db3a0079d08a4c03aa03656dabda91a0b6ae45530841faadfedbb766",
+      "bytes": 2013
+    },
+    "moondream_round2_20261106/results/box_readable_summary.json": {
+      "sha256": "86bae78b899a35dc402d74e740752776d5070519cdbfa508880f84dc4f11fcd7",
+      "bytes": 59
+    },
+    "moondream_round2_20261106/results/completion.json": {
+      "sha256": "ec5d292c8343eb22c350e61c21cc85cdc847e4624a04ed23e251c331f1cc45b5",
+      "bytes": 2404
+    },
+    "moondream_round2_20261106/results/config_exits.jsonl": {
+      "sha256": "4ef10edaed50e98fae112d1c14f47231d1fe2b6a0e33bb9a10047c7a66b2c68e",
+      "bytes": 11666
+    },
+    "moondream_round2_20261106/results/contention_events.jsonl": {
+      "sha256": "5a16215fbb7b7f91dd0919b490b3f5749f0d9fc5ca7e4d13a98d8396cf5e5241",
+      "bytes": 410
+    },
+    "moondream_round2_20261106/results/core_independent_validation.json": {
+      "sha256": "8add14d46a14e0e1f7413adb70f2c6d83e710cf609b6e7f0262b7e75a4bd1957",
+      "bytes": 409
+    },
+    "moondream_round2_20261106/results/cue_ablation_missing.json": {
+      "sha256": "caecfcaae4b592bcc081e62d15ccdc204034875dc39bbea3f750e2fb76ae32ac",
+      "bytes": 349122
+    },
+    "moondream_round2_20261106/results/cue_ablation_runs.jsonl": {
+      "sha256": "c244eae1ffb0bec19e5cafc77a21a8e465672a2c69695e64d1caf5d26e47de18",
+      "bytes": 23838950
+    },
+    "moondream_round2_20261106/results/cue_ablation_scored.jsonl": {
+      "sha256": "7ea39acfdba1ccee8f9f1dff6d00e0643d8a2c43746a5168e816ebd44f6d3d78",
+      "bytes": 2915541
+    },
+    "moondream_round2_20261106/results/cue_ablation_summary.json": {
+      "sha256": "1871b426c8bc99518c23513849ffe7d8fa20f5e9ff5a606a3b526ca569cc8e92",
+      "bytes": 24129
+    },
+    "moondream_round2_20261106/results/current_scope_completion.json": {
+      "sha256": "198e59cfbb3565a9be8e52c645de2086fb0981896c39f5c4e849ee1fc7175b9f",
+      "bytes": 657
+    },
+    "moondream_round2_20261106/results/eta_after_user_pruning_20261109.json": {
+      "sha256": "670fabdc9da9f417898ac4348e7bd184478e4266c91e78d7e9e4ad33e8df1322",
+      "bytes": 6050
+    },
+    "moondream_round2_20261106/results/failures.jsonl": {
+      "sha256": "8541f24adf933de761f71bfd60e19a96a8110302189ee0caa2096055bb8ea0f1",
+      "bytes": 51200
+    },
+    "moondream_round2_20261106/results/loads.jsonl": {
+      "sha256": "1bcc85e0c6656e3b0cc360ac26395e00371f1ab26302ee8813193bb6556ca390",
+      "bytes": 130615
+    },
+    "moondream_round2_20261106/results/pause_ready.json": {
+      "sha256": "29897428a0ee515f794d4f046cd1aa4327d7f71d4311485b076e3ce73ced52ed",
+      "bytes": 243
+    },
+    "moondream_round2_20261106/results/answers.html": {
+      "sha256": "5d131147a68014a2a9abdf41c25a961fe3eab3ac882a8535c8fd9fbf1542793b",
+      "bytes": 88700420
+    },
+    "moondream_round2_20261106/results/answer_viewer_check.js": {
+      "sha256": "f8c8b34d4a7ecc579d5eb72b83a2c39b6178dbf7628bddbbb907152ac158b949",
+      "bytes": 43665719
+    },
+    "moondream_round2_20261106/results/boundary_binary_test_metrics.json": {
+      "sha256": "eea42ffda0c5709bd750f27d7792809a768f4a2a3608bee5801cf151e6809604",
+      "bytes": 57287
+    },
+    "moondream_round2_20261106/results/boundary_missing.json": {
+      "sha256": "e4a3da8f6518cf7d74d8724f9a3b0146e98015e79afb6d0dff0beefd838b38bc",
+      "bytes": 664953
+    },
+    "moondream_round2_20261106/results/boundary_recheck_20261109.json": {
+      "sha256": "23fe1ba9c5c83a0665465b7f86717c0419d2ca48870a2bae7c64e24c5c606ef1",
+      "bytes": 404
+    },
+    "moondream_round2_20261106/results/boundary_runs.jsonl": {
+      "sha256": "022424db62c18799822807014df67e77576b42ab6ec822fdd26ebdae4821d137",
+      "bytes": 27107527
+    },
+    "moondream_round2_20261106/results/temporal_missing.json": {
+      "sha256": "ac2b489f6c95340b93e6f4f17e349fc616c9ee19f90d3178598ed7e04b91ca60",
+      "bytes": 1016319
+    },
+    "moondream_round2_20261106/results/core_missing.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bytes": 2
+    },
+    "moondream_round2_20261106/results/core_recheck_20261109.json": {
+      "sha256": "8add14d46a14e0e1f7413adb70f2c6d83e710cf609b6e7f0262b7e75a4bd1957",
+      "bytes": 409
+    },
+    "moondream_round2_20261106/results/core_runs.jsonl": {
+      "sha256": "238ce349ca033c4674f10339331a8d2e6a6434f22e74a87d07a58cecd8307d0e",
+      "bytes": 45308163
+    },
+    "moondream_round2_20261106/results/core_test_paired_cases.json": {
+      "sha256": "ebc452484ddc6ff4ca08dd11c128ae8a48689728363c90805fadb26f54bbffd9",
+      "bytes": 1644833
+    },
+    "moondream_round2_20261106/results/core_test_readable_metrics.csv": {
+      "sha256": "15fc791f7c63ecaf39bc6f8ebfac2d08e6de80d4dc205529b7931d74af36ebc1",
+      "bytes": 5186
+    },
+    "moondream_round2_20261106/results/core_test_readable_metrics.json": {
+      "sha256": "3df964ceed7332efcd78cf9b78e72354391ed12ef443a2bdde56b5a6d7bf7c93",
+      "bytes": 17517
+    },
+    "moondream_round2_20261106/results/smoke_runs.jsonl": {
+      "sha256": "3e0c8d457e3156c4e2012f042020a44b795e3f6dd9d6b6c192655dc727082e53",
+      "bytes": 117908
+    },
+    "moondream_round2_20261106/results/stage_attempts.jsonl": {
+      "sha256": "d294b64c8ecad817d89a1184df642c6d9c3274ac1243262ea854d81033743c7d",
+      "bytes": 7378
+    },
+    "moondream_round2_20261106/results/supervisor.json": {
+      "sha256": "1acc21140ca0de90f62bc69d457a644787e81cbadb002fcae19bee052a56c476",
+      "bytes": 295
+    },
+    "moondream_round2_20261106/results/telemetry.jsonl": {
+      "sha256": "d89aea3a5bed8d7f82ddb1e7f7b8eefdd8e07c8dc324caa783ce6b888cd7ad93",
+      "bytes": 93015388
+    },
+    "moondream_round2_20261106/results/temporal_fusion_runs.jsonl": {
+      "sha256": "b073a9a4c46307ae3cfb782cf671bfdd570b7bae1372ec60ebebb7c1391a1a3e",
+      "bytes": 796652
+    },
+    "moondream_round2_20261106/results/temporal_fusion_summary.json": {
+      "sha256": "4cc836df02adba9e6f238c48e77d7ba5c31b91d3cae420c021a2e08f7db513a3",
+      "bytes": 3762
+    },
+    "moondream_round2_20261106/results/withdrawn_core_v1_smoke/config_exits.jsonl": {
+      "sha256": "2576c27d0d47f413359f9f1a8769f758654691e6fe657b4b29a848acb47a5c9e",
+      "bytes": 366
+    },
+    "moondream_round2_20261106/results/withdrawn_core_v1_smoke/loads.jsonl": {
+      "sha256": "f84e0b0c76ba09077a7af235d4c8d88dc67f9ee0c2647370b77016f13b857f91",
+      "bytes": 6593
+    },
+    "moondream_round2_20261106/results/withdrawn_core_v1_smoke/smoke_runs.jsonl": {
+      "sha256": "16c4834d3f9d104818a860b6a349b0194cd438f563a1801b0de409c239424fb2",
+      "bytes": 18217
+    },
+    "moondream_round2_20261106/results/withdrawn_core_v1_smoke/supervisor.json": {
+      "sha256": "05586b978bdf3176e10005ccb59dab1429bfd9fab23e5e7cdce8280da4f726eb",
+      "bytes": 390
+    },
+    "moondream_round2_20261106/results/withdrawn_core_v1_smoke/telemetry.jsonl": {
+      "sha256": "b8d8562bef9ad496b7f77ffcf5c2f03d449a5838fbf4101b08692ca88404052a",
+      "bytes": 27836
+    },
+    "moondream_round2_20261106/results/withdrawn_core_v1_smoke/WITHDRAWAL.json": {
+      "sha256": "850a926ae33996d20ce2268b850afc59363bd984f1285ee938d8a939817e4fb1",
+      "bytes": 496
+    },
+    "moondream_round2_20261106/results/analysis_20261111/analysis_manifest.json": {
+      "sha256": "e0df7bfd8d5b83020996d7494e28a65c72505a8816d8453cf39fa23cb178e654",
+      "bytes": 1783
+    },
+    "moondream_round2_20261106/results/analysis_20261111/binary_semantic_sensitivity.json": {
+      "sha256": "e3b45a4295eeeb26491241e942fe3590e487749569eadbf254380130dc9a1a41",
+      "bytes": 67521
+    },
+    "moondream_round2_20261106/results/analysis_20261111/boundary_conditions.json": {
+      "sha256": "d201cb818e96a0e3fd3fdf34cdce33cb09ad631ad69f628c853e9a171c886673",
+      "bytes": 45906
+    },
+    "moondream_round2_20261106/results/analysis_20261111/boundary_paired_deltas.json": {
+      "sha256": "579376d224fd90b2d7984cbac47c92884dab04e0ea2b396491d19c77da42a422",
+      "bytes": 17673
+    },
+    "moondream_round2_20261106/results/analysis_20261111/core_boundary_detail.html": {
+      "sha256": "3ba46532efbbfe98f98eb66234051ed8254214321a1997ab0bdd219a22e3a612",
+      "bytes": 52860
+    },
+    "moondream_round2_20261106/results/analysis_20261111/coverage_and_integrity.json": {
+      "sha256": "d9b12f3e19f72bf20dd3070e5ad885702b16eac8b6d22d74b7cd487bc98978bd",
+      "bytes": 2541
+    },
+    "moondream_round2_20261106/results/analysis_20261111/cue_detail.html": {
+      "sha256": "0d5772e60eb47bdc6c9809a99bdea78ca994ce2fcba51c79340157f8a4452761",
+      "bytes": 7704
+    },
+    "moondream_round2_20261106/results/analysis_20261111/performance.csv": {
+      "sha256": "f25833aa647c722478bb9a79fc8d43fe22dc485fc079aabfe8fcb8a84409ab4e",
+      "bytes": 3677
+    },
+    "moondream_round2_20261106/results/analysis_20261111/performance.json": {
+      "sha256": "6218cbfddb43698a78cd959f68556eea4fa14e45d0733c34e0fd70ad6950f528",
+      "bytes": 11415
+    },
+    "moondream_round2_20261106/results/analysis_20261111/pilot_semantic_review.jsonl": {
+      "sha256": "3e68f75ff7c0e25510f7ba94aa3f8d4901fefd337f9272a8da9c8a9afc449738",
+      "bytes": 111762
+    },
+    "moondream_round2_20261106/results/analysis_20261111/pilot_single_frames.scored.jsonl": {
+      "sha256": "2163e4ad2fe772b5dccbba2cd84f451220e48751a70514b88f1b09e897df1f31",
+      "bytes": 407886
+    },
+    "moondream_round2_20261106/results/analysis_20261111/pilot_single_frame_summary.json": {
+      "sha256": "417436c10cd349c50727f131a29ad03282196c29560024302b90a869c7d655e9",
+      "bytes": 1243
+    },
+    "moondream_round2_20261106/results/analysis_20261111/pilot_summary.csv": {
+      "sha256": "d5cf3377102f4f47b33a6cad377aa31fa88c5c570c11236e42b22d929080c8b6",
+      "bytes": 487
+    },
+    "moondream_round2_20261106/results/analysis_20261111/pilot_summary.json": {
+      "sha256": "85ca72ba82b6590cec974c3537e08ab19d0d63344d33fff8220f2368f41ea7ce",
+      "bytes": 2946
+    },
+    "moondream_round2_20261106/results/analysis_20261111/report.html": {
+      "sha256": "a0b68956c333bfe8d81dc3646ceb604652043168d9326f82fc940c3a6fedada8",
+      "bytes": 131011
+    },
+    "moondream_round2_20261106/results/analysis_20261111/report_before_full_analysis.html": {
+      "sha256": "fc361fab133ef34e1633bf6648f30b63d7d5f7c9f6bc0138c68c5000308a43d4",
+      "bytes": 3425113
+    },
+    "moondream_round2_20261106/results/analysis_20261111/report_root_links.html": {
+      "sha256": "a0b68956c333bfe8d81dc3646ceb604652043168d9326f82fc940c3a6fedada8",
+      "bytes": 131011
+    },
+    "moondream_round2_20261106/results/analysis_20261111/中文分析报告.txt": {
+      "sha256": "6f091f22e5c2faa1f32794dd000cc931fd805114fabcb5ccb61e04031a2efbdd",
+      "bytes": 23022
+    },
+    "moondream_round2_20261106/results/stage_receipts/boundary.json": {
+      "sha256": "2e15b4f1a0cd09439fdfa1d0fadabc59eaee8fc19a8ef01a9a5e9785e82c88b6",
+      "bytes": 874
+    },
+    "moondream_round2_20261106/results/stage_receipts/core_dev.json": {
+      "sha256": "eb0fcdb8114344709d4afded75a05d91baeb04f5c76459b325b15b1676e92ba8",
+      "bytes": 858
+    },
+    "moondream_round2_20261106/results/stage_receipts/core_test.json": {
+      "sha256": "22531c3e924a4888d955b1ea043e3452c72951aa4945a059c16dd1fd2ee3a281",
+      "bytes": 860
+    },
+    "moondream_round2_20261106/results/stage_receipts/cue_ablation.json": {
+      "sha256": "44ec816a8ce7b38104487f6e7f18b38af1ea37f80b2b48135c0ba4443780c252",
+      "bytes": 873
+    },
+    "moondream_round2_20261106/results/stage_receipts/smoke.json": {
+      "sha256": "0fe278fbaa5f6933bd09212c52f7b52fd15be486b80f47c301aa893c7650eb66",
+      "bytes": 663
+    },
+    "moondream_round2_20261106/results/stage_receipts/temporal_pilot.json": {
+      "sha256": "c23273daeef716fe47966a27c64f331e17a0fbeeb6dcd8213f7fdc1fbd344191",
+      "bytes": 808
+    },
+    "moondream_round2_20261106/results/figures/core_action_recall.png": {
+      "sha256": "52452c19255450988a9ed18b0fe23110963a12fbba4e8d7ae406c95fc7ed0811",
+      "bytes": 70912
+    },
+    "moondream_round2_20261106/results/figures/core_person_height.png": {
+      "sha256": "fc8959c4e38cc27627f21156a43c404c66b3267f0632697d853cf9ce6587b895",
+      "bytes": 86529
+    },
+    "moondream_round2_20261106/results/analysis_20261111/state_accuracy_heatmap.png": {
+      "sha256": "ca4242761416e292411b270a9ff860af21f5f51d3f8f4c68afff0d23d7ffeb16",
+      "bytes": 146924
+    },
+    "moondream_round2_20261106/box_runtime/results/legacy-q4-amd-vulkan-compat.json": {
+      "sha256": "6f6a0cf716260d1122a3c2a64097bafcb611cc7b85da7794acaca32be35c440d",
+      "bytes": 8861
+    },
+    "moondream_round2_20261106/box_runtime/results/legacy-q4-cpu-compat.json": {
+      "sha256": "ef6974d7d3c5f9f6d83e2414495b602c529cbc9a6e31887287cec31098b2e39d",
+      "bytes": 8707
+    },
+    "moondream_round2_20261106/box_runtime/results/md31-q4-end2end-amd-vulkan-20261107.json": {
+      "sha256": "81bb905075af4f1b72c23950ef63cd799442f6ba4ce6449b1c4a1e528d2b06c3",
+      "bytes": 1873
+    },
+    "moondream_round2_20261106/box_runtime/results/md31-q4-end2end-cpu-20261107.json": {
+      "sha256": "457194768b859b725bc9b7151355fd9fd0b7ae206606864e4e6e4fc9f2b28415",
+      "bytes": 1540
+    },
+    "moondream_round2_20261106/box_runtime/results/protocol.before_user_pruning_20261109.json": {
+      "sha256": "c710ec391f141a430676b255027a3cb08b5a1aacac51987c72f55bad1bc2bf1f",
+      "bytes": 5823
+    },
+    "moondream_round2_20261106/box_runtime/results/protocol.json": {
+      "sha256": "db5fdaab9a4be438b1596af4644e186198dd057c20690bf8ba01ae147ac33f6b",
+      "bytes": 6230
+    },
+    "moondream_round2_20261106/box_runtime/results/protocol.pre_execution_validation_1794191228775192566.json": {
+      "sha256": "82819dd457b71beedb5ed5e7f402deaea143008226daa8395ce685d9b21a6cfe",
+      "bytes": 5645
+    },
+    "moondream_round2_20261106/box_runtime/results/protocol.pre_execution_validation_1794191514419670005.json": {
+      "sha256": "f138c6ddb0d54b6b685b0fd93a1654610b9a38a62ab6229e85b8db16f26140a6",
+      "bytes": 5823
+    },
+    "moondream_round2_20261106/box_runtime/results/protocol.pre_execution_validation_1794191664425143612.json": {
+      "sha256": "bc085b7382ce1ffda511a6da42253d6d6e3e124d695553e2da51c790e55ec459",
+      "bytes": 5823
+    },
+    "moondream_round2_20261106/box_runtime/results/protocol.pre_execution_validation_1794192186152065559.json": {
+      "sha256": "926f707081608817952e217e79708466e117072cbeec979ac4c8a6c9c5d9f0fa",
+      "bytes": 5823
+    },
+    "moondream_round2_20261106/box_runtime/results/readiness.json": {
+      "sha256": "056c7cb188dec7eba128dbb4a3d7d6fb92cfb9dbc2bdfab3161d9f80c070e86d",
+      "bytes": 6741
+    },
+    "moondream_round2_20261106/report.html": {
+      "sha256": "16c1686cf90016b9c05e6f2140eedea87d31a4d5953090891d0f0fb0bc1d4cbc",
+      "bytes": 130920,
+      "transformed": "removed absolute HTML base so archived relative links work"
+    }
+  },
+  "held_candidates": []
+}

@@ -1,0 +1,30 @@
+{
+  "frozen_manifest_sha256": "647c0888018ec7806750df65a987d497172c794196cae56a5b3989dbb7abf683",
+  "frozen_manifest_modified": false,
+  "model_answers_consulted": false,
+  "reviewed_at": "2026-11-09T02:05:10.270239+00:00",
+  "reviewer_type": "assistant_visual",
+  "entries": [
+    {
+      "scene_id": "coco2014_000000389256",
+      "question_ids": [
+        "coco2014_000000389256__global_actions",
+        "coco2014_000000389256__target_action"
+      ],
+      "field": "answer_spec.positive",
+      "unsupported_label": "stand",
+      "correct_visible_posture": "sit",
+      "evidence": "Target girl holding cake knife is visibly seated on sofa with bent thigh. Earlier source/assistant stand label is wrong. New predicate negative corrected before inference; existing core stays immutable for explicit report/sensitivity only.",
+      "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/predicate_review/negative_proof_00.jpg"
+    },
+    {
+      "scene_id": "coco2014_000000301305",
+      "question_ids": [
+        "coco2014_000000301305__target_action"
+      ],
+      "field": "body_posture_audit",
+      "issue": "Only forearms/partial torso visible; cannot use this source as known negative for seated posture or mouth contact. Removed from new binary probes before inference.",
+      "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_10.jpg"
+    }
+  ]
+}

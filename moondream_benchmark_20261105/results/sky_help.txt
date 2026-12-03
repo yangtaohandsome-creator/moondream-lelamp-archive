@@ -1,0 +1,1 @@
+/bin/bash: 行 10: /media/yangyue/新加卷/moondream_benchmark_20261105/sources/SkyVision.cpp/build-cpu/vqa-cli: 没有那个文件或目录

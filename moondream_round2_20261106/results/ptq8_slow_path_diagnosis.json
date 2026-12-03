@@ -1,0 +1,25 @@
+{
+  "at": 1794195068.1465383,
+  "config": "md2_apr_ptq8_cpu",
+  "base_model": "moondream/moondream-2b-2025-04-14",
+  "runtime": "torch2.7.1 + torchao0.11 CPU,6threads",
+  "method": "text-linear dynamic per-token activation INT8 and per-channel weight INT8; remaining CPU components FP32 at runtime",
+  "stage_definition": "encode_image includes vision encoder AND language-model prefill of BOS+729 image tokens; encode_s is NOT isolated vision-tower time",
+  "confirmed": "Severe slowdown is in combined new-image encoding/prefill; text-only quantization changed the text linear path; exact operator contribution not profiled",
+  "library_path": "torchao uintx/plain_layout.py -> int_scaled_matmul -> torch._int_mm on CPU (torch>=2.6); do not misreport it as safe_int_mm generic CPU fallback or native optimized GGUF Q8",
+  "inference": "Dynamic INT8 linear/pre-fill path is the main suspect; kernel/casting/quantization costs require operator-level profiling to separate",
+  "means": {
+    "md2_apr_cpu": {
+      "n_new_image_calls": 720,
+      "encode_s": 7.072830830311048,
+      "query_s": 2.073336308957106,
+      "e2e_s": 9.148825055767823
+    },
+    "md2_apr_ptq8_cpu": {
+      "n_new_image_calls": 720,
+      "encode_s": 91.36273216856215,
+      "query_s": 6.037502923492967,
+      "e2e_s": 97.4031048692766
+    }
+  }
+}

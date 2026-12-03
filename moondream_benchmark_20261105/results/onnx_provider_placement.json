@@ -1,0 +1,143 @@
+{
+  "4": [
+    {
+      "provider": "CUDAExecutionProvider",
+      "op": "Gather",
+      "sum_dur_us": 87080
+    },
+    {
+      "provider": "CUDAExecutionProvider",
+      "op": "MatMul",
+      "sum_dur_us": 70809
+    },
+    {
+      "provider": "CUDAExecutionProvider",
+      "op": "MatMulNBits",
+      "sum_dur_us": 18572
+    },
+    {
+      "provider": "CUDAExecutionProvider",
+      "op": "Add",
+      "sum_dur_us": 10937
+    },
+    {
+      "provider": "CUDAExecutionProvider",
+      "op": "Concat",
+      "sum_dur_us": 8615
+    },
+    {
+      "provider": "CUDAExecutionProvider",
+      "op": "Where",
+      "sum_dur_us": 4972
+    },
+    {
+      "provider": "CUDAExecutionProvider",
+      "op": "Cast",
+      "sum_dur_us": 4489
+    },
+    {
+      "provider": "CUDAExecutionProvider",
+      "op": "RotaryEmbedding",
+      "sum_dur_us": 3911
+    },
+    {
+      "provider": "CUDAExecutionProvider",
+      "op": "Transpose",
+      "sum_dur_us": 3618
+    },
+    {
+      "provider": "CUDAExecutionProvider",
+      "op": "MemcpyFromHost",
+      "sum_dur_us": 2730
+    }
+  ],
+  "6": [
+    {
+      "provider": "CPUExecutionProvider",
+      "op": "DynamicQuantizeMatMul",
+      "sum_dur_us": 295176
+    },
+    {
+      "provider": "CUDAExecutionProvider",
+      "op": "MatMul",
+      "sum_dur_us": 95310
+    },
+    {
+      "provider": "CUDAExecutionProvider",
+      "op": "MemcpyFromHost",
+      "sum_dur_us": 36306
+    },
+    {
+      "provider": "CUDAExecutionProvider",
+      "op": "Div",
+      "sum_dur_us": 36140
+    },
+    {
+      "provider": "CUDAExecutionProvider",
+      "op": "MemcpyToHost",
+      "sum_dur_us": 8817
+    },
+    {
+      "provider": "CUDAExecutionProvider",
+      "op": "Cast",
+      "sum_dur_us": 6758
+    },
+    {
+      "provider": "CUDAExecutionProvider",
+      "op": "Softmax",
+      "sum_dur_us": 6068
+    },
+    {
+      "provider": "CUDAExecutionProvider",
+      "op": "Add",
+      "sum_dur_us": 4100
+    },
+    {
+      "provider": "CUDAExecutionProvider",
+      "op": "Transpose",
+      "sum_dur_us": 3317
+    },
+    {
+      "provider": "CUDAExecutionProvider",
+      "op": "LayerNormalization",
+      "sum_dur_us": 2286
+    }
+  ],
+  "7": [
+    {
+      "provider": "CPUExecutionProvider",
+      "op": "DynamicQuantizeMatMul",
+      "sum_dur_us": 35524
+    },
+    {
+      "provider": "CUDAExecutionProvider",
+      "op": "MemcpyToHost",
+      "sum_dur_us": 4822
+    },
+    {
+      "provider": "CUDAExecutionProvider",
+      "op": "MatMulNBits",
+      "sum_dur_us": 3986
+    },
+    {
+      "provider": "CUDAExecutionProvider",
+      "op": "MemcpyFromHost",
+      "sum_dur_us": 2368
+    },
+    {
+      "provider": "CUDAExecutionProvider",
+      "op": "Cast",
+      "sum_dur_us": 472
+    },
+    {
+      "provider": "CUDAExecutionProvider",
+      "op": "Add",
+      "sum_dur_us": 22
+    },
+    {
+      "provider": "CUDAExecutionProvider",
+      "op": "FastGelu",
+      "sum_dur_us": 16
+    }
+  ]
+}

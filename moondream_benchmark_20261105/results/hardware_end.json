@@ -1,0 +1,46 @@
+{
+  "at": 1793908237.8988152,
+  "gpu": {
+    "returncode": 0,
+    "stdout": "memory.total [MiB], memory.used [MiB], memory.free [MiB], utilization.gpu [%], temperature.gpu\n4096 MiB, 926 MiB, 2820 MiB, 30 %, 43\n",
+    "stderr": ""
+  },
+  "compute_processes": {
+    "returncode": 0,
+    "stdout": "pid, process_name, used_gpu_memory [MiB]\n",
+    "stderr": ""
+  },
+  "ram": {
+    "total": 32774082560,
+    "available": 27226947584,
+    "percent": 16.9,
+    "used": 5547134976,
+    "free": 1909829632,
+    "active": 3733508096,
+    "inactive": 24728788992,
+    "buffers": 93560832,
+    "cached": 25467351040,
+    "shared": 39919616,
+    "slab": 987320320
+  },
+  "swap": {
+    "total": 8589930496,
+    "used": 7330242560,
+    "free": 1259687936,
+    "percent": 85.3,
+    "sin": 6690983936,
+    "sout": 16598917120
+  },
+  "disk": {
+    "/": {
+      "total": 116834926592,
+      "used": 106901889024,
+      "free": 3950911488
+    },
+    "/media/yangyue/新加卷/moondream_benchmark_20261105": {
+      "total": 379654762496,
+      "used": 301207502848,
+      "free": 78447259648
+    }
+  }
+}

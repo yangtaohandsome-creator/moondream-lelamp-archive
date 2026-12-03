@@ -1,0 +1,299 @@
+{
+  "schema_version": "round2-core-freeze-v1",
+  "frozen_at": "2026-11-06T23:41:42.278576+00:00",
+  "manifest_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/core.questions.jsonl",
+  "manifest_sha256": "725d81baf7c2a47ce45880a4f19eae9d99586c3a4f71d63a00ac398658425b50",
+  "ontology_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/ontology.json",
+  "ontology_sha256": "933a50d24d41c7cb9fb26ff6f96607ff6be0e7c5830320dfe486f9c526fe8355",
+  "audit_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/core.visual_audits.json",
+  "audit_sha256": "c9788abb3d0fb3f671e970f837e7f9e318cb570b05a2f0297734e4540b39088e",
+  "audit_source_files": {
+    "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/audits_root.json": "9bdea29ea4db0d558428b1290c8eb4dce8b896000a22dfa414abf68ff4124ec9",
+    "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/audits_extra_eval.json": "9d5130da3ff73ce725db3aa8ba8bf25cdc9fa93da49876e163c166428f90a0f1",
+    "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/core_audits_eval.json": "4c51e60cfc26370eaa3e55e8dab4e56f598a42409219df4d97bcc132f85d5c99",
+    "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/core_negative_audits.json": "321cdf34d951de717947121bba77a6f77419a42fb57933b92bb4d15d61bd34bd"
+  },
+  "n_scenes": 400,
+  "n_questions": 1200,
+  "n_scoring_eligible": 1140,
+  "n_excluded_primary_questions": 60,
+  "primary_exclusions": [
+    {
+      "question_id": "coco2014_000000272242__global_actions",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000036494__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000485580__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000242427__global_actions",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000242427__person_presence",
+      "reason": "Independent review could not establish strict global person presence/absence; do not score source absence as negative."
+    },
+    {
+      "question_id": "coco2014_000000441293__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000229267__global_actions",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000229267__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000105786__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000544322__global_actions",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000544322__person_presence",
+      "reason": "Independent review could not establish strict global person presence/absence; do not score source absence as negative."
+    },
+    {
+      "question_id": "coco2014_000000065948__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000356280__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000113757__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000029709__global_actions",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000029709__person_presence",
+      "reason": "Independent review could not establish strict global person presence/absence; do not score source absence as negative."
+    },
+    {
+      "question_id": "coco2014_000000156846__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000540253__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000416991__global_actions",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000416991__person_presence",
+      "reason": "Independent review could not establish strict global person presence/absence; do not score source absence as negative."
+    },
+    {
+      "question_id": "coco2014_000000226412__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000106113__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000462904__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000472904__global_actions",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000472904__person_presence",
+      "reason": "Independent review could not establish strict global person presence/absence; do not score source absence as negative."
+    },
+    {
+      "question_id": "coco2014_000000031296__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000117089__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000171360__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000580542__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000576385__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000321968__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000256630__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000198415__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000360170__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000020935__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000469859__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000088436__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000491008__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000568148__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000571718__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000457718__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000278822__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000458137__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000289392__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000546091__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000010705__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000162829__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000050975__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000564352__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000054628__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000160933__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000159269__global_actions",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000159269__person_presence",
+      "reason": "Independent review could not establish strict global person presence/absence; do not score source absence as negative."
+    },
+    {
+      "question_id": "coco2014_000000350267__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000306127__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000266601__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000067616__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000470924__target_action",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000232931__global_actions",
+      "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+    },
+    {
+      "question_id": "coco2014_000000232931__person_presence",
+      "reason": "Independent review could not establish strict global person presence/absence; do not score source absence as negative."
+    }
+  ],
+  "n_source_proxy_eligible": 1051,
+  "n_changed_answer_specs": 1193,
+  "task_counts": {
+    "action": 765,
+    "objects": 400,
+    "binary": 7,
+    "count": 28
+  },
+  "condition_counts": {
+    "unmarked_full_378": 835,
+    "target_marked_378": 365
+  },
+  "split_scenes": {
+    "dev": 80,
+    "test": 320
+  },
+  "validation": {
+    "ok": true,
+    "n_questions": 1200,
+    "n_unique_scenes": 400,
+    "n_source_groups": 400,
+    "core_dev_scenes": 80,
+    "core_test_scenes": 320,
+    "audit_counts": {
+      "visual_verified": 1200
+    },
+    "errors": [],
+    "warnings": []
+  },
+  "important_limits": [
+    "All400 scenes actually visually inspected by independent assistant reviewers; zero local human reviews claimed.",
+    "Main open action/object scores are verified-positive subset recall, not exhaustive accuracy, precision or F1. Unknown extra claims remain unresolved.",
+    "Published source26 action negatives are only in source_answer_spec and keep proxy provenance; not promoted by a scene visual check.",
+    "Images are physically reduced to longestedge378 after target marking, with original/actual hashes and dimensions recorded.",
+    "Target-marked diagnosis reduces localization difficulty and is not native whole-image detection accuracy.",
+    "This freeze was made before examining any candidate model answers to these questions."
+  ]
+}

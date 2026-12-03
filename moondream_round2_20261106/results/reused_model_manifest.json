@@ -1,0 +1,741 @@
+{
+  "source_manifest": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/results/manifest.json",
+  "models": [
+    {
+      "id": "md2_apr_qat4_cuda",
+      "engine": "native",
+      "key": "md2_apr_qat4",
+      "device": "cuda",
+      "generation": "2B April",
+      "precision": "official QAT4",
+      "source": {
+        "model_id": "moondream/moondream-2b-2025-04-14-4bit",
+        "revision": "a89c59223ef8b5bb7826780728eeec172727ca84",
+        "logical_parameters": 1927237104,
+        "architecture": "24x2048 text; 27x1152 vision; region head included",
+        "tokenizer": "official GPT2/BPE tokenizer 2025-01-09",
+        "runtime": "native pinned HF architecture, CPU FP32 unless official QAT BF16; CUDA FP16 unless QAT/PTQ4 BF16",
+        "quantization": "official QAT INT4 group128 text+region; embeddings and vision unquantized; official dequant/repack into torchao runtime layout",
+        "calibration_data": "QAT training data not publicly established",
+        "cpu_layout": "Int4CPULayout uses aten::_weight_int4pack_mm_for_cpu",
+        "cuda_layout": "TensorCoreTiledLayout uses BF16 int4 tensorcore path; one-layer-at-a-time loading",
+        "unquantized_components": "BF16 vision/projector, token embedding AND output head; INT4 text blocks and region"
+      },
+      "assets": [
+        {
+          "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_apr_qat4/model.safetensors",
+          "size": 2032380848,
+          "mtime_ns": 1793881205021711200,
+          "sha256": "b839cdbd6716eef6242536929c05243d58af49929a12c198d3913caa05c7c3ee",
+          "origin": "downloaded_verified_release"
+        }
+      ],
+      "total_asset_bytes": 2032380848
+    },
+    {
+      "id": "md2_apr_ptq4_cuda",
+      "engine": "native",
+      "key": "md2_apr_ptq4",
+      "device": "cuda",
+      "generation": "2B April verified source",
+      "precision": "text INT4 group128",
+      "source": {
+        "model_id": "moondream/moondream-2b-2025-04-14",
+        "revision": "4cc8251f75e40c392c7a612df374edff4aa6b7de",
+        "logical_parameters": 1927237104,
+        "architecture": "24x2048 text; 27x1152 vision; region head included",
+        "tokenizer": "official GPT2/BPE tokenizer 2025-01-09",
+        "runtime": "torchao0.11 / torch2.7.1; CPU and CUDA packed artifacts separate",
+        "quantization": "text-only weight INT4 group128; CPU FP32 activations / GPU BF16 activations",
+        "calibration_data": "none",
+        "unquantized_components": "vision, projector, region and embedding; vision/region FP16 source shared verbatim",
+        "output_head_quantized": true
+      },
+      "assets": [
+        {
+          "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_apr_ptq/md2_apr_ptq4_cuda.pt",
+          "size": 908477331,
+          "mtime_ns": 1793883125832233500,
+          "sha256": "6b6d822cf272576510fbf9a841822245eac582e7882385654468f6b855a572a0",
+          "origin": "generated_export_or_identical_component_copy"
+        },
+        {
+          "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_apr_ptq/vision_region_f16.safetensors",
+          "size": 1017970128,
+          "mtime_ns": 1793883958193628400,
+          "sha256": "e7086b76160609533aa3096728c1d2ae3d8341834599b34fa3b730aa5b85cca4",
+          "origin": "generated_export_or_identical_component_copy"
+        }
+      ],
+      "total_asset_bytes": 1926447459
+    },
+    {
+      "id": "md31_q4_cpu",
+      "engine": "sky",
+      "file": "moondream3.1-q4k.gguf",
+      "device": "cpu",
+      "generation": "3.1 9B MoE",
+      "precision": "q4 experts, F16 dense/vision/region",
+      "source": {
+        "model_id": "moondream/moondream3.1-9B-A2B",
+        "revision": "1da27e6c2d2f9118de14560df456881dc62d91f3",
+        "base_checkpoint_sha256": "26dde16af961d3a486c7b86b9a34fc8487be7917f7e62324b751400ef4d391b4",
+        "logical_weight_elements_excluding_FP8_scales": 9268627048,
+        "architecture": "24 text layers; first4 dense, then64 experts/top8; 2048 hidden; 27 vision blocks",
+        "calibration_data": "no new calibration/imatrix; original FP8 row scales reused",
+        "tokenizer": "moondream/starmie-v1",
+        "quantization": "expert Q4_K, superblock256, 32-weight subblocks",
+        "unquantized_components": "dense text, embedding/output, vision and region F16 exports; some small arrays expanded F32 by engine",
+        "architecture_parameter_count": 9268626928,
+        "parameter_count_note": "sum of reference neural parameters; excludes120 KV-quant auxiliary scalars and5,242,880 FP8 scale elements",
+        "full_gpu_matrix_storage_lower_bound_bytes": 6047137792,
+        "full_gpu_fit_note": "Text matrix storage alone exceeds physical4GiB; dense/vision/cache/workspace add more. This bounds full offload for the tested format, not possible mixed CPU/GPU offload."
+      },
+      "assets": [
+        {
+          "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md31_gguf/moondream3.1-q4k.gguf",
+          "size": 6047943680,
+          "mtime_ns": 1793880924733504600,
+          "sha256": "98c21de41c4800e25163201d6b05ff60dc6849c9a04d57041ac1d43e1638651a",
+          "origin": "generated_export_or_identical_component_copy"
+        },
+        {
+          "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md31_gguf/moondream3.1-vision.gguf",
+          "size": 898671520,
+          "mtime_ns": 1793880401234235900,
+          "sha256": "68c958e028e9c9f25ca4cf227b88a27fd395d813dc74cb9325d90f38517ad706",
+          "origin": "generated_export_or_identical_component_copy"
+        },
+        {
+          "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md31_gguf/moondream3.1-region.gguf",
+          "size": 31505856,
+          "mtime_ns": 1793880401466241400,
+          "sha256": "0c89c401be64a945f1bf9b653f33fbc3f5fdf2d29f720be699f47e05dbe02f6c",
+          "origin": "generated_export_or_identical_component_copy"
+        }
+      ],
+      "total_asset_bytes": 6978121056
+    },
+    {
+      "id": "md31_q6_cpu",
+      "engine": "sky",
+      "file": "moondream3.1-q6k.gguf",
+      "device": "cpu",
+      "generation": "3.1 9B MoE",
+      "precision": "q6 experts, F16 dense/vision/region",
+      "source": {
+        "model_id": "moondream/moondream3.1-9B-A2B",
+        "revision": "1da27e6c2d2f9118de14560df456881dc62d91f3",
+        "base_checkpoint_sha256": "26dde16af961d3a486c7b86b9a34fc8487be7917f7e62324b751400ef4d391b4",
+        "logical_weight_elements_excluding_FP8_scales": 9268627048,
+        "architecture": "24 text layers; first4 dense, then64 experts/top8; 2048 hidden; 27 vision blocks",
+        "calibration_data": "no new calibration/imatrix; original FP8 row scales reused",
+        "tokenizer": "moondream/starmie-v1",
+        "quantization": "expert Q6_K, superblock256, 16-weight subblocks",
+        "unquantized_components": "dense text, embedding/output, vision and region F16 exports; some small arrays expanded F32 by engine",
+        "architecture_parameter_count": 9268626928,
+        "parameter_count_note": "sum of reference neural parameters; excludes120 KV-quant auxiliary scalars and5,242,880 FP8 scale elements",
+        "full_gpu_matrix_storage_lower_bound_bytes": 8123318272,
+        "full_gpu_fit_note": "Text matrix storage alone exceeds physical4GiB; dense/vision/cache/workspace add more. This bounds full offload for the tested format, not possible mixed CPU/GPU offload."
+      },
+      "assets": [
+        {
+          "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md31_gguf/moondream3.1-q6k.gguf",
+          "size": 8124124160,
+          "mtime_ns": 1793880806103280900,
+          "sha256": "75b49e05fec050d61bd77f6f791842bb520fca5e741db9038c4df64f40d10176",
+          "origin": "generated_export_or_identical_component_copy"
+        },
+        {
+          "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md31_gguf/moondream3.1-vision.gguf",
+          "size": 898671520,
+          "mtime_ns": 1793880401234235900,
+          "sha256": "68c958e028e9c9f25ca4cf227b88a27fd395d813dc74cb9325d90f38517ad706",
+          "origin": "generated_export_or_identical_component_copy"
+        },
+        {
+          "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md31_gguf/moondream3.1-region.gguf",
+          "size": 31505856,
+          "mtime_ns": 1793880401466241400,
+          "sha256": "0c89c401be64a945f1bf9b653f33fbc3f5fdf2d29f720be699f47e05dbe02f6c",
+          "origin": "generated_export_or_identical_component_copy"
+        }
+      ],
+      "total_asset_bytes": 9054301536
+    },
+    {
+      "id": "md31_q8_cpu",
+      "engine": "sky",
+      "file": "moondream3.1-q8_0.gguf",
+      "device": "cpu",
+      "generation": "3.1 9B MoE",
+      "precision": "q8 experts, F16 dense/vision/region",
+      "source": {
+        "model_id": "moondream/moondream3.1-9B-A2B",
+        "revision": "1da27e6c2d2f9118de14560df456881dc62d91f3",
+        "base_checkpoint_sha256": "26dde16af961d3a486c7b86b9a34fc8487be7917f7e62324b751400ef4d391b4",
+        "logical_weight_elements_excluding_FP8_scales": 9268627048,
+        "architecture": "24 text layers; first4 dense, then64 experts/top8; 2048 hidden; 27 vision blocks",
+        "calibration_data": "no new calibration/imatrix; original FP8 row scales reused",
+        "tokenizer": "moondream/starmie-v1",
+        "quantization": "expert Q8_0, block32 (8-bit + FP16 scale)",
+        "unquantized_components": "dense text, embedding/output, vision and region F16 exports; some small arrays expanded F32 by engine",
+        "architecture_parameter_count": 9268626928,
+        "parameter_count_note": "sum of reference neural parameters; excludes120 KV-quant auxiliary scalars and5,242,880 FP8 scale elements",
+        "full_gpu_matrix_storage_lower_bound_bytes": 10073669632,
+        "full_gpu_fit_note": "Text matrix storage alone exceeds physical4GiB; dense/vision/cache/workspace add more. This bounds full offload for the tested format, not possible mixed CPU/GPU offload."
+      },
+      "assets": [
+        {
+          "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md31_gguf/moondream3.1-q8_0.gguf",
+          "size": 10074475520,
+          "mtime_ns": 1793880373308540600,
+          "sha256": "1d100a468a457eb26b6a6f63dfd2748386a414f706c247f168226dd9d120edd7",
+          "origin": "generated_export_or_identical_component_copy"
+        },
+        {
+          "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md31_gguf/moondream3.1-vision.gguf",
+          "size": 898671520,
+          "mtime_ns": 1793880401234235900,
+          "sha256": "68c958e028e9c9f25ca4cf227b88a27fd395d813dc74cb9325d90f38517ad706",
+          "origin": "generated_export_or_identical_component_copy"
+        },
+        {
+          "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md31_gguf/moondream3.1-region.gguf",
+          "size": 31505856,
+          "mtime_ns": 1793880401466241400,
+          "sha256": "0c89c401be64a945f1bf9b653f33fbc3f5fdf2d29f720be699f47e05dbe02f6c",
+          "origin": "generated_export_or_identical_component_copy"
+        }
+      ],
+      "total_asset_bytes": 11004652896
+    },
+    {
+      "id": "md2_apr_cpu",
+      "engine": "native",
+      "key": "md2_apr",
+      "device": "cpu",
+      "generation": "2B April",
+      "precision": "original checkpoint",
+      "source": {
+        "model_id": "moondream/moondream-2b-2025-04-14",
+        "revision": "4cc8251f75e40c392c7a612df374edff4aa6b7de",
+        "logical_parameters": 1927237104,
+        "architecture": "24x2048 text; 27x1152 vision; region head included",
+        "tokenizer": "official GPT2/BPE tokenizer 2025-01-09",
+        "runtime": "native pinned HF architecture, CPU FP32 unless official QAT BF16; CUDA FP16 unless QAT/PTQ4 BF16",
+        "published_weight_dtype": "FP16"
+      },
+      "assets": [
+        {
+          "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_apr/model.safetensors",
+          "size": 3854538376,
+          "mtime_ns": 1793880727617885600,
+          "sha256": "96dce588e4a319fde7af3c70fbf27e726f4850e22522d0fdc4b165d5e6003ad5",
+          "origin": "downloaded_verified_release"
+        }
+      ],
+      "total_asset_bytes": 3854538376
+    },
+    {
+      "id": "md2_jun_cpu",
+      "engine": "native",
+      "key": "md2_jun",
+      "device": "cpu",
+      "generation": "2B June",
+      "precision": "original checkpoint",
+      "source": {
+        "model_id": "vikhyatk/moondream2",
+        "revision": "9a7d4024050840e001defacec2b00727e89149e6",
+        "logical_parameters": 1927237104,
+        "architecture": "24x2048 text; 27x1152 vision; region head included",
+        "tokenizer": "moondream/starmie-v1 (ignoring obsolete repository tokenizer.json)",
+        "runtime": "native pinned HF architecture; CPU FP32, CUDA published BF16 (strict final capacity audit)",
+        "published_weight_dtype": "BF16"
+      },
+      "assets": [
+        {
+          "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_jun/model.safetensors",
+          "size": 3854538968,
+          "mtime_ns": 1793881764141027600,
+          "sha256": "70a7d94c0c8349eb58ed2d9e636ef2d0916960f321ecabeac6354b8ba3d7403f",
+          "origin": "downloaded_verified_release"
+        }
+      ],
+      "total_asset_bytes": 3854538968
+    },
+    {
+      "id": "md2_gguf_q8_cuda",
+      "engine": "llama",
+      "file": "moondream2-text-q8_0.gguf",
+      "device": "cuda",
+      "generation": "2B legacy GGUF (filename 20250414, NOT current official April checkpoint)",
+      "precision": "q8",
+      "source": {
+        "model_id": "ggml-org/moondream2-20250414-GGUF",
+        "revision": "97d0efa4667189aea70998d0b1ee36a7a3214fcb",
+        "base_checkpoint": "legacy HF base revision not established; NOT identical to current official April model (0/245 text tensors equal)",
+        "quantization": "q8 via llama-quantize b11756, no imatrix",
+        "unquantized_components": "same F16 vision/projector side file; region head not included/exposed",
+        "calibration_data": "none added",
+        "tokenizer": "GPT2 BPE embedded in GGUF; native Question/Answer prompt bypasses added Vicuna chat template",
+        "engine": "llama.cpp b11756, CUDA12 libraries reused read-only from existing environment",
+        "gpu_topology": "CUDA transformer/output layers + vision; CPU input token embedding in native llama placement. This is explicitly a hybrid path, not all model tensors on GPU.",
+        "placement_source": "https://github.com/ggml-org/llama.cpp/blob/b11756/src/llama-model.cpp (dev_input assigned CPU)",
+        "base_fingerprint_audit": "legacy_base_fingerprints.json; no match established among checked official historical revisions",
+        "verified_original_prebuilt_asset": {
+          "source_model": "vikhyatk/moondream2",
+          "source_revision": "9a7d4024050840e001defacec2b00727e89149e6",
+          "source_file": "moondream2-text-model-f16.gguf",
+          "source_sha256": "4e17e9107fb8781629b3c8ce177de57ffeae90fe14adcf7b99f0eef025889696",
+          "source_size": 2839534976
+        },
+        "source_proof": "legacy_source_proof.json: complete tensor payload identity proved; underlying floating-point release still unspecified",
+        "logical_tensor_elements_text_plus_vision": 1872722112,
+        "parameter_count_note": "Logical elements of the exposed F16 text+vision tensors; region head absent. Exact underlying original neural-module parameter count not independently established.",
+        "runtime_override": {
+          "ubatch_size": 128,
+          "reason": "Bound GPU prompt graph activation/workspace; all transformer/output layers and vision stay CUDA, native input embedding stays CPU; input size and context unchanged"
+        },
+        "engine_warning": "GGUF lacks pre-tokenizer type; engine uses default GPT2/BPE fallback and emits a generic generation-quality warning. Same legacy tokenizer metadata for this F16/Q8/Q4 cohort; parity to original HF tokenizer not yet established."
+      },
+      "assets": [
+        {
+          "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_gguf/moondream2-text-q8_0.gguf",
+          "size": 1510465024,
+          "mtime_ns": 1793882678984260500,
+          "sha256": "aab7cae14bfb01e28fdc840dea0b8ab55285bed045876bf412836e97d4a2bea0",
+          "origin": "generated_export_or_identical_component_copy"
+        },
+        {
+          "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_gguf/moondream2-mmproj-f16-20250414.gguf",
+          "size": 909777984,
+          "mtime_ns": 1793881946197473400,
+          "sha256": "4cc1cb3660d87ff56432ebeb7884ad35d67c48c7b9f6b2856f305e39c38eed8f",
+          "origin": "downloaded_verified_release"
+        }
+      ],
+      "total_asset_bytes": 2420243008
+    },
+    {
+      "id": "md2_gguf_q4_cuda",
+      "engine": "llama",
+      "file": "moondream2-text-q4_k_m.gguf",
+      "device": "cuda",
+      "generation": "2B legacy GGUF (filename 20250414, NOT current official April checkpoint)",
+      "precision": "q4",
+      "source": {
+        "model_id": "ggml-org/moondream2-20250414-GGUF",
+        "revision": "97d0efa4667189aea70998d0b1ee36a7a3214fcb",
+        "base_checkpoint": "legacy HF base revision not established; NOT identical to current official April model (0/245 text tensors equal)",
+        "quantization": "q4 via llama-quantize b11756, no imatrix",
+        "unquantized_components": "same F16 vision/projector side file; region head not included/exposed",
+        "calibration_data": "none added",
+        "tokenizer": "GPT2 BPE embedded in GGUF; native Question/Answer prompt bypasses added Vicuna chat template",
+        "engine": "llama.cpp b11756, CUDA12 libraries reused read-only from existing environment",
+        "gpu_topology": "CUDA transformer/output layers + vision; CPU input token embedding in native llama placement. This is explicitly a hybrid path, not all model tensors on GPU.",
+        "placement_source": "https://github.com/ggml-org/llama.cpp/blob/b11756/src/llama-model.cpp (dev_input assigned CPU)",
+        "base_fingerprint_audit": "legacy_base_fingerprints.json; no match established among checked official historical revisions",
+        "verified_original_prebuilt_asset": {
+          "source_model": "vikhyatk/moondream2",
+          "source_revision": "9a7d4024050840e001defacec2b00727e89149e6",
+          "source_file": "moondream2-text-model-f16.gguf",
+          "source_sha256": "4e17e9107fb8781629b3c8ce177de57ffeae90fe14adcf7b99f0eef025889696",
+          "source_size": 2839534976
+        },
+        "source_proof": "legacy_source_proof.json: complete tensor payload identity proved; underlying floating-point release still unspecified",
+        "logical_tensor_elements_text_plus_vision": 1872722112,
+        "parameter_count_note": "Logical elements of the exposed F16 text+vision tensors; region head absent. Exact underlying original neural-module parameter count not independently established.",
+        "engine_warning": "GGUF lacks pre-tokenizer type; engine uses default GPT2/BPE fallback and emits a generic generation-quality warning. Same legacy tokenizer metadata for this F16/Q8/Q4 cohort; parity to original HF tokenizer not yet established."
+      },
+      "assets": [
+        {
+          "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_gguf/moondream2-text-q4_k_m.gguf",
+          "size": 919494144,
+          "mtime_ns": 1793882694566370700,
+          "sha256": "6b04b0516b8e2687f1b17e7c26a07c4a7ff2a9707b5dd6b43c7c7bb2c9e0aa9d",
+          "origin": "generated_export_or_identical_component_copy"
+        },
+        {
+          "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_gguf/moondream2-mmproj-f16-20250414.gguf",
+          "size": 909777984,
+          "mtime_ns": 1793881946197473400,
+          "sha256": "4cc1cb3660d87ff56432ebeb7884ad35d67c48c7b9f6b2856f305e39c38eed8f",
+          "origin": "downloaded_verified_release"
+        }
+      ],
+      "total_asset_bytes": 1829272128
+    },
+    {
+      "id": "md2_gguf_f16_cpu",
+      "engine": "llama",
+      "file": "moondream2-text-model-f16_ct-vicuna.gguf",
+      "device": "cpu",
+      "generation": "2B legacy GGUF (filename 20250414, NOT current official April checkpoint)",
+      "precision": "f16",
+      "source": {
+        "model_id": "ggml-org/moondream2-20250414-GGUF",
+        "revision": "97d0efa4667189aea70998d0b1ee36a7a3214fcb",
+        "base_checkpoint": "legacy HF base revision not established; NOT identical to current official April model (0/245 text tensors equal)",
+        "quantization": "f16 via llama-quantize b11756, no imatrix",
+        "unquantized_components": "same F16 vision/projector side file; region head not included/exposed",
+        "calibration_data": "none added",
+        "tokenizer": "GPT2 BPE embedded in GGUF; native Question/Answer prompt bypasses added Vicuna chat template",
+        "engine": "llama.cpp b11756, CUDA12 libraries reused read-only from existing environment",
+        "gpu_topology": "CUDA transformer/output layers + vision; CPU input token embedding in native llama placement. This is explicitly a hybrid path, not all model tensors on GPU.",
+        "placement_source": "https://github.com/ggml-org/llama.cpp/blob/b11756/src/llama-model.cpp (dev_input assigned CPU)",
+        "base_fingerprint_audit": "legacy_base_fingerprints.json; no match established among checked official historical revisions",
+        "verified_original_prebuilt_asset": {
+          "source_model": "vikhyatk/moondream2",
+          "source_revision": "9a7d4024050840e001defacec2b00727e89149e6",
+          "source_file": "moondream2-text-model-f16.gguf",
+          "source_sha256": "4e17e9107fb8781629b3c8ce177de57ffeae90fe14adcf7b99f0eef025889696",
+          "source_size": 2839534976
+        },
+        "source_proof": "legacy_source_proof.json: complete tensor payload identity proved; underlying floating-point release still unspecified",
+        "logical_tensor_elements_text_plus_vision": 1872722112,
+        "parameter_count_note": "Logical elements of the exposed F16 text+vision tensors; region head absent. Exact underlying original neural-module parameter count not independently established.",
+        "engine_warning": "GGUF lacks pre-tokenizer type; engine uses default GPT2/BPE fallback and emits a generic generation-quality warning. Same legacy tokenizer metadata for this F16/Q8/Q4 cohort; parity to original HF tokenizer not yet established."
+      },
+      "assets": [
+        {
+          "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_gguf/moondream2-text-model-f16_ct-vicuna.gguf",
+          "size": 2839535072,
+          "mtime_ns": 1793882335582567400,
+          "sha256": "925bcb666baf69ed747e26121af287b16ae7764483be9548b1382f29783689a5",
+          "origin": "downloaded_verified_release"
+        },
+        {
+          "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_gguf/moondream2-mmproj-f16-20250414.gguf",
+          "size": 909777984,
+          "mtime_ns": 1793881946197473400,
+          "sha256": "4cc1cb3660d87ff56432ebeb7884ad35d67c48c7b9f6b2856f305e39c38eed8f",
+          "origin": "downloaded_verified_release"
+        }
+      ],
+      "total_asset_bytes": 3749313056
+    },
+    {
+      "id": "md05_int8_cpu",
+      "engine": "native",
+      "key": "int8",
+      "device": "cpu",
+      "generation": "0.5B historical",
+      "precision": "int8",
+      "source": {
+        "model_id": "vikhyatk/moondream2",
+        "revision": "9dddae84d54db4ac56fe37817aeaeb502ed083e2",
+        "base_checkpoint": "official historical 0.5B, exact floating-point base hash not published/verified",
+        "quantization": "official ONNX dynamic INT8 (embeddings FP16)",
+        "calibration_data": "not publicly established",
+        "runtime": "official moondream SDK 0.0.5 + ORT 1.23.2; packed shape metadata canonicalized for INT4 without changing packed bytes; raw Unicode output preserved",
+        "gpu_topology": "CUDA EP + CPU EP; actual node providers recorded by ORT profiling",
+        "architecture_parameter_count": null,
+        "parameter_count_note": "Exact original floating-point architecture checkpoint unavailable; do not use packed array element counts as parameter counts.",
+        "graph_architecture": "24 text blocks hidden1024; 27 vision blocks hidden720; graph initializer/matmul inventories retained in md05_onnx_inventory.json"
+      },
+      "assets": [
+        {
+          "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md05/moondream-0_5b-int8.mf.gz",
+          "size": 621619051,
+          "mtime_ns": 1793881194397767400,
+          "sha256": "355c534d5f71fff8524dfeb41ba65f7d07948f910f754de4df242d0037d8be4a",
+          "origin": "downloaded_verified_release"
+        }
+      ],
+      "total_asset_bytes": 621619051
+    },
+    {
+      "id": "md31_original_cpu",
+      "engine": "native",
+      "key": "md31_original",
+      "device": "cpu",
+      "generation": "3.1 9B MoE",
+      "precision": "official mixed FP8/BF16 storage, FP32 CPU reference",
+      "source": {
+        "model_id": "moondream/moondream3.1-9B-A2B",
+        "revision": "1da27e6c2d2f9118de14560df456881dc62d91f3",
+        "base_checkpoint_sha256": "26dde16af961d3a486c7b86b9a34fc8487be7917f7e62324b751400ef4d391b4",
+        "logical_weight_elements_excluding_FP8_scales": 9268627048,
+        "architecture": "24 text layers; first4 dense, then64 experts/top8; 2048 hidden; 27 vision blocks",
+        "calibration_data": "no new calibration/imatrix; original FP8 row scales reused",
+        "tokenizer": "moondream/starmie-v1",
+        "runtime": "official architecture CPU reference, FP8 experts expanded on demand to FP32; no native FP8 CPU matmul; GPU numerical parity unverified",
+        "architecture_parameter_count": 9268626928,
+        "parameter_count_note": "sum of reference neural parameters; excludes120 KV-quant auxiliary scalars and5,242,880 FP8 scale elements"
+      },
+      "assets": [
+        {
+          "path": "/media/yangyue/新加卷/moondream31_cpu_20261105/model/model.safetensors",
+          "size": 10505269576,
+          "mtime_ns": 1793867364286134400,
+          "sha256": "26dde16af961d3a486c7b86b9a34fc8487be7917f7e62324b751400ef4d391b4",
+          "origin": "reused_existing_original"
+        }
+      ],
+      "total_asset_bytes": 10505269576
+    },
+    {
+      "id": "md2_apr_ptq8_cpu",
+      "engine": "native",
+      "key": "md2_apr_ptq8",
+      "device": "cpu",
+      "generation": "2B April verified source",
+      "precision": "text dynamic INT8 activation/weight",
+      "source": {
+        "model_id": "moondream/moondream-2b-2025-04-14",
+        "revision": "4cc8251f75e40c392c7a612df374edff4aa6b7de",
+        "logical_parameters": 1927237104,
+        "architecture": "24x2048 text; 27x1152 vision; region head included",
+        "tokenizer": "official GPT2/BPE tokenizer 2025-01-09",
+        "runtime": "torchao0.11 / torch2.7.1; CPU and CUDA packed artifacts separate",
+        "quantization": "text-only symmetric weight INT8 per-channel + runtime reduced-range symmetric activation INT8 per-token",
+        "calibration_data": "none",
+        "unquantized_components": "vision, projector, region and embedding; vision/region FP16 source shared verbatim",
+        "output_head_quantized": true
+      },
+      "assets": [
+        {
+          "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_apr_ptq/md2_apr_ptq8_cpu.pt",
+          "size": 1736744723,
+          "mtime_ns": 1793883140314266600,
+          "sha256": "28e01c6174fef53e24ec05e6889d9196bb733f897b0bab2920fe76934d3b4409",
+          "origin": "generated_export_or_identical_component_copy"
+        },
+        {
+          "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_apr_ptq/vision_region_f16.safetensors",
+          "size": 1017970128,
+          "mtime_ns": 1793883958193628400,
+          "sha256": "e7086b76160609533aa3096728c1d2ae3d8341834599b34fa3b730aa5b85cca4",
+          "origin": "generated_export_or_identical_component_copy"
+        }
+      ],
+      "total_asset_bytes": 2754714851
+    }
+  ],
+  "shared_tokenizers_and_runtime": {
+    "tokenizers": [
+      {
+        "path": "/media/yangyue/新加卷/moondream31_cpu_20261105/model/tokenizer.json",
+        "size": 3694206,
+        "mtime_ns": 1793866217047292200,
+        "sha256": "0512fdcac4a5f9e7746cbefce4a468dc93bf0f93f11e701b84f8b31bff199e9c"
+      },
+      {
+        "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_apr_qat4/tokenizer.json",
+        "size": 2114924,
+        "mtime_ns": 1793880846922404700,
+        "sha256": "337da36be7a71a6e88aa9148967a7bc8736f4b47c7de8e19ba92b89e80734cfc"
+      }
+    ],
+    "gpt2_tokenizer": {
+      "model_id": "vikhyatk/moondream2",
+      "requested_revision": "2025-01-09",
+      "revision": "adcbcd1a6d27fc19974b18dc128eb51ef6837879",
+      "git_blob": "c1148447551675ea739c440ee3e247df9f354d8f",
+      "sha256": "337da36be7a71a6e88aa9148967a7bc8736f4b47c7de8e19ba92b89e80734cfc",
+      "local_identical_file": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_apr_qat4/tokenizer.json"
+    },
+    "starmie_revision": "35192e10a54e36eabe0a7cc57a2c1aab371cafc5",
+    "git_revisions": {
+      "SkyVision": "a4822e5065a08f1198b9d6b1cffc274626172bd1",
+      "ggml": "57e2c2ca2a7cae756b1c4dfafa0cdfef9051d234",
+      "original_reference": "6eccfceaf1aaff804a67cd157193a6f744fa2bdc"
+    },
+    "python_versions": {
+      "torch": "2.7.1",
+      "torchao": "0.11.0",
+      "transformers": "4.52.4",
+      "onnxruntime-gpu": "1.23.2",
+      "tokenizers": "0.21.4",
+      "numpy": "2.2.6",
+      "safetensors": "0.6.2",
+      "gguf": "0.19.0",
+      "pyvips": "3.2.0",
+      "Pillow": "11.3.0",
+      "psutil": "7.2.2"
+    },
+    "executables": [
+      {
+        "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/sources/SkyVision.cpp/build-cpu/vqa-cli",
+        "size": 5561808,
+        "mtime_ns": 1793884175081486700,
+        "sha256": "fd6014f12c311fe01a2809836d08e77fb11eadff4b8bcb6aca823292cce99540"
+      },
+      {
+        "path": "/media/yangyue/新加卷/LeLamp-model-lab/d2-gemma-prompt-20261030/cuda/llama-b11756/llama-server",
+        "size": 17888,
+        "mtime_ns": 1792501214000000000,
+        "sha256": "462ea7f6a2e2266ac4e2356dfa367453b2f4632fc382b8180c7a5f41227df5c6"
+      },
+      {
+        "path": "/media/yangyue/新加卷/LeLamp-model-lab/d2-gemma-prompt-20261030/cuda/llama-b11756/llama-quantize",
+        "size": 17888,
+        "mtime_ns": 1792501211000000000,
+        "sha256": "1ce0c8b6123ee7b55bc265f1f05ebc9482e4e03b0ea743f24d1724d83b0e9f16"
+      },
+      {
+        "path": "/media/yangyue/新加卷/LeLamp-model-lab/d2-gemma-prompt-20261030/cuda/llama-b11756/libggml-base.so",
+        "size": 930344,
+        "mtime_ns": 1792501202000000000,
+        "sha256": "e721c7e5b490d115bc73ffee6b7f586a2a058323b1a5d3cbefb69a8bf2b204a0"
+      }
+    ],
+    "runtime_overrides": {
+      "md2_gguf_q8_cuda": {
+        "ubatch_size": 128,
+        "reason": "Bound GPU prompt graph activation/workspace; all transformer/output layers and vision stay CUDA, native input embedding stays CPU; input size and context unchanged"
+      }
+    },
+    "tokenizer_conformance": {
+      "actual_benchmark_questions": 42,
+      "matched": 42,
+      "extra_tests_matched": 1,
+      "note": "Sky plain byte BPE omits the official Starmie numeric-splitting regex. Exact tested prompt IDs audited; extra numeric probes are not benchmark inputs."
+    },
+    "legacy_tokenizer_conformance": {
+      "tests": 84,
+      "matched": 84,
+      "scope": "raw frozen questions and actual Question/Answer text template, no image embeddings/BOS; compared to pinned official April GPT2 tokenizer; this does not identify the unknown historical base checkpoint"
+    },
+    "reference_adapter_snapshot_note": "Snapshot saved after inference for audit, with file mtime relative to freeze; runtime imports retained original adapter/upstream paths. Official source Git revision also recorded. No original file modified.",
+    "external_reference_code": [
+      {
+        "path": "/home/yangyue/LeLamp/experiments/moondream31_cpu_20261105/cpu_reference.py",
+        "sha256": "48e81a2cc204fcf821c1f69a3e23ccca4d05cd6d2f091c03c5cb8563bb4c9a0e",
+        "mtime_ns": 1793866807705027572,
+        "mtime_precedes_formal_freeze": true
+      },
+      {
+        "path": "/home/yangyue/LeLamp/experiments/moondream31_cpu_20261105/upstream_moondream/moondream/torch/moondream.py",
+        "sha256": "482183f1f71728eb91116ffac58afd1cf9233dd99fcd6207bbae1398d8652192",
+        "mtime_ns": 1793865735117241511,
+        "mtime_precedes_formal_freeze": true
+      },
+      {
+        "path": "/home/yangyue/LeLamp/experiments/moondream31_cpu_20261105/upstream_moondream/moondream/torch/hf_moondream.py",
+        "sha256": "e6b4df0f2167ad8291bdb9be1cac3693d3c229d48b4858ceceead8c76ac1a96c",
+        "mtime_ns": 1793865735117241511,
+        "mtime_precedes_formal_freeze": true
+      },
+      {
+        "path": "/home/yangyue/LeLamp/experiments/moondream31_cpu_20261105/upstream_moondream/moondream/torch/rope.py",
+        "sha256": "e8327c01c268564e8d262a8d7347a0da4463167754733f7eb0a50ab5eb141b00",
+        "mtime_ns": 1793865735117241511,
+        "mtime_precedes_formal_freeze": true
+      },
+      {
+        "path": "/home/yangyue/LeLamp/experiments/moondream31_cpu_20261105/upstream_moondream/moondream/torch/hf_release.py",
+        "sha256": "bef4db70bf4dd57d19147e04f1b5890fcb58b579bd6494c3ff00dd707bd471fe",
+        "mtime_ns": 1793865735117241511,
+        "mtime_precedes_formal_freeze": true
+      },
+      {
+        "path": "/home/yangyue/LeLamp/experiments/moondream31_cpu_20261105/upstream_moondream/moondream/torch/utils.py",
+        "sha256": "08d33430923d83ad26dfdbbc58d6df0f363a4c3c05cbfd8018f6e2c98c82ed59",
+        "mtime_ns": 1793865735117241511,
+        "mtime_precedes_formal_freeze": true
+      },
+      {
+        "path": "/home/yangyue/LeLamp/experiments/moondream31_cpu_20261105/upstream_moondream/moondream/torch/weights.py",
+        "sha256": "266d764f61dabdb45a6f7916b92f9a156f1299009090ab25c2352cd8455247b2",
+        "mtime_ns": 1793865735117241511,
+        "mtime_precedes_formal_freeze": true
+      },
+      {
+        "path": "/home/yangyue/LeLamp/experiments/moondream31_cpu_20261105/upstream_moondream/moondream/torch/config.py",
+        "sha256": "56e47be6abd46b77b73efd2b87d622e8cd5c3c4a87cce4d564c15598cf7ed8c2",
+        "mtime_ns": 1793865735116699235,
+        "mtime_precedes_formal_freeze": true
+      },
+      {
+        "path": "/home/yangyue/LeLamp/experiments/moondream31_cpu_20261105/upstream_moondream/moondream/torch/vision.py",
+        "sha256": "f524cd4227df0394b0b1e73f281c93791267849729fc13a874a9071fff6f1eed",
+        "mtime_ns": 1793865735117241511,
+        "mtime_precedes_formal_freeze": true
+      },
+      {
+        "path": "/home/yangyue/LeLamp/experiments/moondream31_cpu_20261105/upstream_moondream/moondream/torch/region.py",
+        "sha256": "8843e9b894d1e2583bece41e4083436170bcbac32f7fbe0d675284feff7e8da0",
+        "mtime_ns": 1793865735117241511,
+        "mtime_precedes_formal_freeze": true
+      },
+      {
+        "path": "/home/yangyue/LeLamp/experiments/moondream31_cpu_20261105/upstream_moondream/moondream/torch/sample.py",
+        "sha256": "75752a2e5ed55aa8beb34ec841ba07819808358f5a8ae7f8f620d3734ef82f78",
+        "mtime_ns": 1793865735117241511,
+        "mtime_precedes_formal_freeze": true
+      },
+      {
+        "path": "/home/yangyue/LeLamp/experiments/moondream31_cpu_20261105/upstream_moondream/moondream/torch/text.py",
+        "sha256": "f5ac1d8109cfa9bbb6b3968f1ebbfe4a6d941c0ea8411700736820a09373a044",
+        "mtime_ns": 1793865735117241511,
+        "mtime_precedes_formal_freeze": true
+      },
+      {
+        "path": "/home/yangyue/LeLamp/experiments/moondream31_cpu_20261105/upstream_moondream/moondream/torch/layers.py",
+        "sha256": "718db1ae5e9f2bd02320c56e67af5ea01547e29e45a4d8765aa5d3f92fccd568",
+        "mtime_ns": 1793865735117241511,
+        "mtime_precedes_formal_freeze": true
+      },
+      {
+        "path": "/home/yangyue/LeLamp/experiments/moondream31_cpu_20261105/upstream_moondream/moondream/torch/image_crops.py",
+        "sha256": "1f3f469fcbd3291966c6f9fda5c90f8044d39b391261bac14ef6bbcfb76496cb",
+        "mtime_ns": 1793865735117241511,
+        "mtime_precedes_formal_freeze": true
+      },
+      {
+        "path": "/home/yangyue/LeLamp/experiments/moondream31_cpu_20261105/upstream_moondream/moondream/torch/lora.py",
+        "sha256": "d180359b1739e9a087a9c756c4671e536debb702d591370741af75ce4e27762d",
+        "mtime_ns": 1793865735117241511,
+        "mtime_precedes_formal_freeze": true
+      },
+      {
+        "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/sources/moondream_sdk_005/moondream/cloud_vl.py",
+        "sha256": "d97ab5f7010fe00dabc85a53e5d80b42d99ce836bc14b64c3161c9abf3f689ca",
+        "mtime_ns": 1793880311808794900,
+        "mtime_precedes_formal_freeze": true
+      },
+      {
+        "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/sources/moondream_sdk_005/moondream/moonfile.py",
+        "sha256": "bad95bc292ec3539dd402b8d89167246c6ec2dac49b39db3da4123d25e897175",
+        "mtime_ns": 1793880311808794900,
+        "mtime_precedes_formal_freeze": true
+      },
+      {
+        "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/sources/moondream_sdk_005/moondream/onnx_vl.py",
+        "sha256": "3ffc2aad1d1a50d642c38f9642848dc46fafd3f9b510f08ba9a1e7ac1d570224",
+        "mtime_ns": 1793880311808794900,
+        "mtime_precedes_formal_freeze": true
+      },
+      {
+        "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/sources/moondream_sdk_005/moondream/preprocess.py",
+        "sha256": "543796f3b29c50fd57e1d991f820de57d3b8923eb25b3b4085296019bc0c2e9e",
+        "mtime_ns": 1793880311809794900,
+        "mtime_precedes_formal_freeze": true
+      },
+      {
+        "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/sources/moondream_sdk_005/moondream/types.py",
+        "sha256": "8e6ccb38bce12b46e53e520d4734592c1c177972ca8216380844c15da6fae1c0",
+        "mtime_ns": 1793880311809794900,
+        "mtime_precedes_formal_freeze": true
+      },
+      {
+        "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/sources/moondream_sdk_005/moondream/__init__.py",
+        "sha256": "da5d9bd38410d28ec1276aa8316ef5946f9c20d451b6d90559a79b8e290a0359",
+        "mtime_ns": 1793880311808794900,
+        "mtime_precedes_formal_freeze": true
+      }
+    ],
+    "llama_version_output": {
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "version: 0.7.0-dev (build 11756, commit d80619397)\nbuilt with GNU 13.3.0 for Linux x86_64\n"
+    },
+    "final_inference_code_hashes": {
+      "benchmark.py": "21624a29eba4eee4465c81981289d5b5ab954c6778bba287909291dcd8c0d6d3",
+      "adapters.py": "2e5c389fc9b477ca8acd972f6f923c7de4429e2cd357e58e17aa25fa98dbff0e",
+      "native_worker.py": "9d5b8f90621eebd664d67a6684ed62e6bb75aed0eb34748b3768d2dcf0875fe8"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "at": 1794008668.4915006,
+  "reason": "Before formal testing, review discovered40 complex scenes had automatically selected unreviewed target persons; replacing those questions with reviewed unmarked presence/count. Fix independent of predictions, root did not inspect model answers. All original development smoke attempts preserved; no sealed-test answers produced.",
+  "old_manifest_sha256": "725d81baf7c2a47ce45880a4f19eae9d99586c3a4f71d63a00ac398658425b50",
+  "official_results": false
+}

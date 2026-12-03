@@ -1,0 +1,27 @@
+{
+  "at": 1794207846.9928253,
+  "authorization": "对于红框题目，应该也做一下取消红框的对比，看看没有红框模型还能不能认出来。",
+  "supplement": "cue_ablation",
+  "n_source_scenes": 80,
+  "n_questions_per_config": 320,
+  "n_configurations": 12,
+  "n_expected_answers": 3840,
+  "frozen_existing_suites_unchanged": true,
+  "active_boundary_worker_not_restarted": true,
+  "stage_order": "boundary -> cue_ablation -> temporal -> box -> report",
+  "note": "Temporal supervisor is a fresh process and reads updated runner dispatch; existing long-running pipeline itself is not restarted. One heavy model at a time.",
+  "planning_additional_hours": [
+    15,
+    30
+  ],
+  "eta_limit": "Projection from core query/token costs and80–160 expected grounded tokens, not an actual supplement result; 9B original CPU long structured outputs dominate. Earlier ETA excluded this new scope.",
+  "fingerprints": {
+    "cue_ablation.py": "0198766353b32902e3b8fe6e0cb7f5fd6d62f16d1cd2b6876605147b041068e4",
+    "test_cue_ablation.py": "dfb337015d2c04673226fef5dab9a2de23f7708d5568e6d38498df5a077168ca",
+    "runner.py": "155800746b4f9e141a834abb0c90e53a68ec08de6403ca5710daad7fe66fe48f",
+    "finalize_round2.py": "f4266e7c488258737a48027e38e18175cedd934ec3583ac5e7c466a998003db7",
+    "frozen/cue_ablation.questions.jsonl": "60bd6e83390426f1a58515185e476804ec341333715c2bf9de2ce488adcbff8b",
+    "frozen/cue_ablation.freeze.json": "ed47d294d809e9ab9455b2e425d3cd2015919aa9328584fea630fd989cb6485d",
+    "dataset_sources/cue_ablation.pixel_checks.json": "03d6388bfefa1bfd6f04cfcc6e473aa48b6de18357c0e36ede47016a67f80463"
+  }
+}

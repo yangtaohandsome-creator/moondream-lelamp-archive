@@ -1,0 +1,2 @@
+{"event": "ready", "load_s": 5.099550935003208, "metadata": {"parameters": 1927237104, "dtype": "torch.float32"}}
+{"event": "answer", "answer": " Dog", "encode_s": 7.486372158004087, "query_s": 0.8252985260041896, "e2e_s": 8.324244868999813, "ttft_s": 8.064584679988911, "prefill_s": 0.5656383369932882, "decode_s": 0.2596601890109014, "n_tokens": 1, "token_ids": [8532], "eos": true, "truncated": false, "crops": 2, "visual_tokens": 730}

@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "n_questions": 1200,
+  "n_unique_scenes": 400,
+  "n_source_groups": 400,
+  "core_dev_scenes": 80,
+  "core_test_scenes": 320,
+  "audit_counts": {
+    "visual_verified": 1200
+  },
+  "errors": [],
+  "warnings": [],
+  "manifest_sha256": "647c0888018ec7806750df65a987d497172c794196cae56a5b3989dbb7abf683",
+  "ontology_sha256": "933a50d24d41c7cb9fb26ff6f96607ff6be0e7c5830320dfe486f9c526fe8355"
+}

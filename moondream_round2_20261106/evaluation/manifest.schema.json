@@ -1,0 +1,299 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Moondream round 2 question manifest",
+  "type": "object",
+  "required": [
+    "question_id",
+    "scene_id",
+    "source_group_id",
+    "split",
+    "suite",
+    "condition",
+    "image_path",
+    "image_sha256",
+    "question",
+    "task",
+    "answer_spec",
+    "annotation"
+  ],
+  "properties": {
+    "question_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scene_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_group_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "split": {
+      "enum": [
+        "dev",
+        "test"
+      ]
+    },
+    "suite": {
+      "enum": [
+        "core",
+        "boundary",
+        "temporal",
+        "deployment"
+      ]
+    },
+    "condition": {
+      "type": "string"
+    },
+    "image_path": {
+      "type": "string",
+      "pattern": "^/"
+    },
+    "image_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "question": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task": {
+      "enum": [
+        "action",
+        "interaction",
+        "objects",
+        "count",
+        "binary",
+        "uncertainty",
+        "localization"
+      ]
+    },
+    "answer_spec": {
+      "type": "object",
+      "required": [
+        "determinable"
+      ],
+      "properties": {
+        "determinable": {
+          "type": "boolean"
+        },
+        "ontology": {
+          "enum": [
+            "actions",
+            "objects"
+          ]
+        },
+        "positive": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "negative": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "unknown": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "exhaustive": {
+          "type": "boolean"
+        },
+        "negative_evidence": {
+          "type": [
+            "string",
+            "object",
+            "array"
+          ]
+        },
+        "expected": {
+          "type": "boolean"
+        },
+        "expected_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "expected_triplets": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "person",
+              "action",
+              "object"
+            ],
+            "properties": {
+              "person": {
+                "type": "string"
+              },
+              "action": {
+                "type": "string"
+              },
+              "object": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "boxes": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "minItems": 4,
+            "maxItems": 4,
+            "items": {
+              "type": "number"
+            }
+          }
+        }
+      }
+    },
+    "annotation": {
+      "type": "object",
+      "required": [
+        "level",
+        "source_annotation",
+        "audit_status",
+        "frame_verified"
+      ],
+      "properties": {
+        "level": {
+          "enum": [
+            "source_image",
+            "source_clip",
+            "manual_image",
+            "manual_frame",
+            "synthetic_verifiable"
+          ]
+        },
+        "source_annotation": {
+          "type": [
+            "string",
+            "array",
+            "object"
+          ]
+        },
+        "audit_status": {
+          "enum": [
+            "unreviewed",
+            "human_verified",
+            "visual_verified",
+            "needs_review",
+            "rejected"
+          ]
+        },
+        "frame_verified": {
+          "type": "boolean"
+        },
+        "reviewer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reviewer_type": {
+          "enum": [
+            "human",
+            "assistant_visual",
+            "none"
+          ]
+        },
+        "reviewed_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "review_artifact": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "tags": {
+      "type": "object"
+    },
+    "variant_of_scene_id": {
+      "type": "string"
+    },
+    "target_person_id": {
+      "type": "string"
+    },
+    "source": {
+      "type": "object"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "task": {
+            "enum": [
+              "action",
+              "objects"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "answer_spec": {
+            "required": [
+              "ontology",
+              "positive",
+              "negative",
+              "exhaustive"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "task": {
+            "const": "binary"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "answer_spec": {
+            "required": [
+              "expected"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "task": {
+            "const": "count"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "answer_spec": {
+            "required": [
+              "expected_count"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

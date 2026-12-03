@@ -1,0 +1,2 @@
+{"event": "ready", "load_s": 6.225905159997637, "metadata": {"ort_version": "1.29.0", "providers": ["CPUExecutionProvider"], "legacy_packed_shape_metadata_fixes": [2, 1, 2, 1, 73, 0, 0, 1]}}
+{"event": "answer", "answer": " Dog", "encode_s": 4.541230719012674, "query_s": 0.6914353290048894, "e2e_s": 5.241084452994983, "ttft_s": null, "prefill_s": null, "decode_s": null, "n_tokens": 0, "token_ids": [], "eos": false, "truncated": false, "crops": null, "visual_tokens": 730}

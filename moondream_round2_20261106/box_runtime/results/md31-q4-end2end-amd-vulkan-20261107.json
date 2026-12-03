@@ -1,0 +1,64 @@
+{
+  "config": {
+    "id": "md31-q4-end2end-amd-vulkan",
+    "engine": "box_sky",
+    "file": "moondream3.1-q4k.gguf",
+    "profile": "amd-vulkan",
+    "threads": 6,
+    "memory_gib": 12
+  },
+  "purpose": "v1 public dog compatibility only",
+  "ready": {
+    "event": "ready",
+    "load_s": 0.5577474989986513,
+    "metadata": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"loaded\":\"moondream3.1-q4k\",\"arch\":\"moondream3\",\"caps\":{\"image\":true,\"video\":false,\"audio\":false,\"caption\":true,\"detect\":true,\"point\":true,\"gaze\":true}}"
+        }
+      ],
+      "isError": false
+    },
+    "placement": "CPU text + explicit AMD Vulkan vision",
+    "box_telemetry": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/box_runtime/runs/md31-q4-end2end-amd-vulkan-9b938d18/telemetry.jsonl",
+    "box_run": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/box_runtime/runs/md31-q4-end2end-amd-vulkan-9b938d18/run.json",
+    "device_profile": "amd-vulkan",
+    "memory_gib": 12,
+    "memory_simulation": "cgroup+PSS+conservative AMD unique DRM resident watchdog; GPU cap sampled and approximate"
+  },
+  "load_client_s": 0.7369473270082381,
+  "query": {
+    "event": "answer",
+    "answer": "A dog.",
+    "e2e_s": 12.992138044006424,
+    "raw": {
+      "content": [
+        {
+          "type": "text",
+          "text": "A dog."
+        }
+      ],
+      "isError": false
+    },
+    "vision_s": 5.212158459,
+    "image_prefill_s": 7.264041763,
+    "crops": 2,
+    "visual_tokens": 729,
+    "encode_s": 12.498381693,
+    "prefill_s": 0.295580751,
+    "decode_s": 0.195300143,
+    "n_tokens": 3,
+    "eos": true,
+    "token_ids": [
+      53,
+      2944,
+      34
+    ],
+    "ttft_s": 12.793962444,
+    "query_s": 0.490880894,
+    "truncated": false,
+    "whole_token_decode_diagnostic": "A dog."
+  },
+  "status": "ok"
+}

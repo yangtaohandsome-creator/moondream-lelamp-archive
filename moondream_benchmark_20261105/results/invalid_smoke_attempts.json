@@ -1,0 +1,10 @@
+{
+  "scope": "Smoke only; never included in formal runs.jsonl",
+  "excluded_attempts": [
+    "Initial legacy GGUF CUDA-labeled probes in smoke_remaining.log lacked CUDA runtime library paths and ran CPU; all were marked failed, then rerun with explicit --device CUDA0, --mmproj-device CUDA0 and correct runtime libraries.",
+    "Initial legacy GGUF smoke serialization had a circular stream-events reference; fixed before formal protocol freeze.",
+    "Early native QAT eager loading OOM and CPU TensorCore layout unsupported; rerun with staged loading and Int4CPULayout."
+  ],
+  "formal_frozen_at": 1793884175.3210053,
+  "at": 1793885597.6706235
+}

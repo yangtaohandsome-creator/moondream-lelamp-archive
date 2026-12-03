@@ -1,0 +1,86 @@
+{
+  "created_at": "2026-11-06T10:33:23.602047+00:00",
+  "tag": "b11756",
+  "commit": "d80619397c2ba5cf1366c29f7d43699ca3a159b9",
+  "tag_verified_from": "https://api.github.com/repos/ggml-org/llama.cpp/git/ref/tags/b11756",
+  "archive_url": "https://codeload.github.com/ggml-org/llama.cpp/tar.gz/d80619397c2ba5cf1366c29f7d43699ca3a159b9",
+  "source": "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/llama.cpp-d80619397c2ba5cf1366c29f7d43699ca3a159b9",
+  "build": "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/build-b11756-vulkan",
+  "backend": "vulkan",
+  "jobs": 2,
+  "private_only": true,
+  "commands": [
+    [
+      "cmake",
+      "-S",
+      "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/llama.cpp-d80619397c2ba5cf1366c29f7d43699ca3a159b9",
+      "-B",
+      "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/build-b11756-vulkan",
+      "-DCMAKE_BUILD_TYPE=Release",
+      "-DGGML_NATIVE=ON",
+      "-DGGML_CUDA=OFF",
+      "-DGGML_HIP=OFF",
+      "-DGGML_METAL=OFF",
+      "-DGGML_VULKAN=ON",
+      "-DGGML_BLAS=OFF",
+      "-DLLAMA_CURL=OFF",
+      "-DLLAMA_BUILD_TESTS=OFF",
+      "-DLLAMA_BUILD_EXAMPLES=OFF",
+      "-DLLAMA_BUILD_SERVER=ON",
+      "-DLLAMA_BUILD_TOOLS=ON"
+    ],
+    [
+      "cmake",
+      "--build",
+      "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/build-b11756-vulkan",
+      "--target",
+      "llama-server",
+      "--parallel",
+      "2"
+    ]
+  ],
+  "archive_bytes": 38386503,
+  "archive_sha256": "91a8c1a325b544634faaa71778782fa2680af36526af9f5791e145ceb2de3394",
+  "status": "built",
+  "binary": "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/build-b11756-vulkan/bin/llama-server",
+  "binary_sha256": "7abe66dc3e570a136a35bbfa2640c042482a843ea7983c0e5c9dd637d9a47e86",
+  "runtime_files": {
+    "bin/libggml-base.so.0.27.0": {
+      "bytes": 930344,
+      "sha256": "182462ec0327aee13e14d9cd823e8d9b1a8eae1fca7c0ce595ae93c2e4d683d5"
+    },
+    "bin/libggml-cpu.so.0.27.0": {
+      "bytes": 1401928,
+      "sha256": "c75dec1de17e4bfd72c39834e4e5d5cae3eefc4bbe65bd7965a0e25b68d36a36"
+    },
+    "bin/libggml-vulkan.so.0.27.0": {
+      "bytes": 32879080,
+      "sha256": "c998bc2e91f105c2825e83ba3747a1d55e3f60b43eec0448af1051db15ac8d1f"
+    },
+    "bin/libggml.so.0.27.0": {
+      "bytes": 56208,
+      "sha256": "3412a61d07c8537a47343772cb2b188e494321e4883dbfe624b1e783f07fd651"
+    },
+    "bin/libllama-common.so.0.7.0": {
+      "bytes": 6553448,
+      "sha256": "e2fda5bcb9fe2396bc2a3dbf7b9efc8bb43de1e6f4fff0a7ecc1d5e52e094b55"
+    },
+    "bin/libllama-server-impl.so": {
+      "bytes": 7575568,
+      "sha256": "d33254707f1623f254e80b76d92fd431751823424b887ad548d1f06182234aea"
+    },
+    "bin/libllama.so.0.7.0": {
+      "bytes": 5266112,
+      "sha256": "6ad32084e8e31afb16b2861e62fabf3321c8103e781763c51b8c70faf5af502f"
+    },
+    "bin/libmtmd.so.0.7.0": {
+      "bytes": 2087632,
+      "sha256": "2dd4f5b7e317b0b113b34e8b65983bc98570c60dbf2394ec902898334487a1b1"
+    },
+    "bin/llama-server": {
+      "bytes": 17880,
+      "sha256": "7abe66dc3e570a136a35bbfa2640c042482a843ea7983c0e5c9dd637d9a47e86"
+    }
+  },
+  "fingerprinted_at": "2026-11-06T10:40:51.852146+00:00"
+}

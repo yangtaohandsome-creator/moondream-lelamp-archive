@@ -1,0 +1,75 @@
+{
+  "purpose": "Public research/evaluation only; no webcam or private photos",
+  "vcoco_revision": "489cc4db74f2f10ab4b134f67da3874afbf245ab",
+  "sources": [
+    {
+      "id": "VCOCO",
+      "url": "https://github.com/s-gupta/v-coco",
+      "license": "MIT code/annotation license; COCO images retain individual licenses"
+    },
+    {
+      "id": "COCO2014",
+      "url": "http://images.cocodataset.org/annotations/annotations_trainval2014.zip",
+      "download_method": "official public HTTP ranges, selected val instances member only; ZIP CRC validated",
+      "https_note": "images.cocodataset.org TLS hostname mismatch; TLS validation was never disabled",
+      "image_license": "per-image COCO license ID included in each scene"
+    },
+    {
+      "id": "Charades",
+      "url": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "download_method": "official HTTPS206 ranges; ZIP member CRC and local SHA256",
+      "license": "License for Non-Commercial Use\n\nIf this software is redistributed, this license must be included. The term software includes any source files, documentation, executables, models, and data.\n\nThis software and data is available for general use by academic or non-profit, or government-sponsored researchers.  It may also be used for evaluation purposes elsewhere.  This license does not grant the right to use this software or any derivation of it in a for-profit enterprise.  For commercial use, please contact The Allen Institute for Artificial Intelligence.  \n\nThis license does not grant the right to modify and publicly release the data in any form.\n\nThis license does not grant the right to distribute the data to a third party in any form.\n\nThe subjects in this data should be treated with respect and dignity. This license only grants the right to publish short segments or still images in an academic publication where necessary to present examples, experimental results, or observations.\n\nThis software comes with no warranty or guarantee of any kind.  By using this software, the user accepts full liability.\n\nThe Allen Institute for Artificial Intelligence (C) 2016.\n"
+    }
+  ],
+  "annotation_assets": [
+    {
+      "path": "/media/yangyue/新加卷/moondream_round2_20261106/annotations/vcoco_test.json",
+      "bytes": 6193877,
+      "sha256": "71de9842b5c102b2f972e35362787e7ba00c29dcabc32eedac65c0ec13361a23"
+    },
+    {
+      "path": "/media/yangyue/新加卷/moondream_round2_20261106/annotations/vcoco_train.json",
+      "bytes": 3135892,
+      "sha256": "2267afe7adc0a6c3e8ac90fb35f6d3a5bd5cd3c7edebf0622d0cbb7a67fddf19"
+    },
+    {
+      "path": "/media/yangyue/新加卷/moondream_round2_20261106/annotations/vcoco_val.json",
+      "bytes": 3590505,
+      "sha256": "2025bf42ce985a079ad88fd052aba47d85f1531c5b04a95804427c8bcb75eedd"
+    },
+    {
+      "path": "/media/yangyue/新加卷/moondream_round2_20261106/annotations/instances_val2014.json",
+      "bytes": 160682675,
+      "sha256": "e1b4d1bc54906827b1a029981b1c77f2088bd4462569b7615db7929070c3ab47"
+    },
+    {
+      "path": "/media/yangyue/新加卷/moondream_round2_20261106/annotations/Charades.zip",
+      "bytes": 3519822,
+      "sha256": "c616913ef79c2ddde06d9c562eae57bb8901d459d7568a0d27bf09cbf33ae866"
+    },
+    {
+      "path": "/media/yangyue/新加卷/moondream_round2_20261106/annotations/charades_video_index.json",
+      "bytes": 1504419,
+      "sha256": "1e9697678e8124b61a697e53b3e5e7f54076a2bce6369418396cc878792a1f9b"
+    }
+  ],
+  "core": {
+    "scene_count": 400,
+    "image_bytes": 69225465,
+    "exact_duplicates": [],
+    "near_duplicate_candidates": 1
+  },
+  "temporal": {
+    "candidate_count": 100,
+    "downloaded_count": 100,
+    "independent_subjects": 100,
+    "frame_count": 500,
+    "all_timestamp_redecode_sha_equal": true
+  },
+  "special": {
+    "candidate_count": 57,
+    "frame_count": 912,
+    "status": "Source-text retrieval candidates, manual frame audit required"
+  },
+  "freeze_status": "not_frozen_pending_question_generation_and_visual_audit"
+}

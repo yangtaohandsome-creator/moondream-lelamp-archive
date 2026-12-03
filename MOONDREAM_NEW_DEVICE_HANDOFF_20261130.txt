@@ -1,0 +1,223 @@
+Moondream 新算力盒子部署交接提示词（2026-11-30）
+
+你负责在一台全新的算力盒子上选择并部署 Moondream 本地视觉推理。
+这台新设备不是此前规划的旧盒子。CPU架构、内存、GPU/NPU、操作系统、驱动、
+功耗和可用推理后端都应重新识别；不要继承旧盒子的任何配置或内存预算。
+已有本机研究作为历史阶段结案，本对话任务是新设备部署，不是恢复旧横评。
+
+一、目标与业务场景
+
+主要观察摄像头画面中的人物：人物可能很小，背景复杂，可能同时有多人。
+关注站坐、抬手、揉眼、伸展、穿脱衣、运动、人物与物品的关系，以及画面里有什么。
+先以英文问题评估图像理解和回答事实是否正确；暂不优先中文或文风。
+最终要在新盒子上选出质量、真实新帧延迟、内存和持续运行表现合适的模型方案。
+模型大小、量化位宽和后端都可以比较；不预设必须2B、不预设9B一定更好，
+也不预设新盒子必须使用CPU、核显、独显或NPU。
+
+二、先读哪些资料（均为原开发电脑上的绝对路径）
+
+最重要的是第二轮完整中文报告，不是第一轮少量图片的旧建议：
+1. /home/yangyue/LeLamp/experiments/moondream_round2_20261106/report.html
+2. /home/yangyue/LeLamp/experiments/moondream_round2_20261106/results/analysis_20261111/中文分析报告.txt
+3. /home/yangyue/LeLamp/experiments/moondream_round2_20261106/results/analysis_20261111/performance.json
+4. /home/yangyue/LeLamp/experiments/moondream_round2_20261106/answers.html
+
+权重来源、准确模型ID、修订SHA、哈希、量化范围、tokenizer和引擎版本：
+5. /home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/results/manifest.json
+6. /home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/REPRODUCE.txt
+7. /home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/results/review_notes.json
+8. /home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/report.html
+
+第一轮约18张图用于基本功能、英文/中文、OCR、幻觉、量化和引擎兼容性诊断。
+第一轮曾推荐QAT4作摄像头默认方案；第二轮对人物业务的最新建议优先考虑PTQ4。
+不要把两轮不同样本上的速度数字混在一起，也不要当作推荐互相矛盾。
+
+第二轮协议、输入、评分、原始结果和限制：
+9. /home/yangyue/LeLamp/experiments/moondream_round2_20261106/RUN_COMMANDS.txt
+10. /home/yangyue/LeLamp/experiments/moondream_round2_20261106/execution_manifest.json
+11. /home/yangyue/LeLamp/experiments/moondream_round2_20261106/results/analysis_20261111/analysis_manifest.json
+12. /home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/DATA_COVERAGE_AUDIT.txt
+13. /home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/core.errata.json
+14. /home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/
+15. /home/yangyue/LeLamp/experiments/moondream_round2_20261106/evaluation/
+16. /home/yangyue/LeLamp/experiments/moondream_round2_20261106/results/
+
+原始输出文件：core_runs.jsonl、boundary_runs.jsonl、cue_ablation_runs.jsonl、
+temporal_pilot_runs.jsonl。不要仅看汇总、不看坏答案。
+analysis_20261111/ 下有边界成对差值、静止/倒序拼图语义审核、明确姿态词的
+事后语义敏感性分析，以及速度CSV/JSON。核心原分与勘误敏感性分别保留。
+
+原始9B CPU适配与交互程序：
+17. /home/yangyue/LeLamp/experiments/moondream31_cpu_20261105/RUN_INFO.txt
+18. /home/yangyue/LeLamp/experiments/moondream31_cpu_20261105/CAMERA_APP.txt
+19. /home/yangyue/LeLamp/experiments/moondream31_cpu_20261105/start_camera.sh
+20. 同目录 camera_app.py、camera_models.py、camera_inference.py、camera_model_worker.py、camera_runtime/
+
+资料优先级：本交接明确的新设备范围 > 第二轮完整分析与原始证据 > 第一轮诊断 > 旧计划。
+APPROVED_PLAN.txt、TASK_STATUS.txt、run_scope.json、progress.json包含历史方案与中断记录。
+其中原大项目completed=false不意味着现在要自动续跑；用户已决定结束旧本机研究。
+不要启动旧pipeline、全量视频测试、定时任务或旧盒子优化。
+
+三、模型与资产在哪里
+
+代码和实验主目录：
+  /home/yangyue/LeLamp/experiments/moondream_benchmark_20261105
+  /home/yangyue/LeLamp/experiments/moondream_round2_20261106
+  /home/yangyue/LeLamp/experiments/moondream31_cpu_20261105
+
+模型、源码缓存和大文件：
+  /media/yangyue/新加卷/moondream_benchmark_20261105/models/
+  /media/yangyue/新加卷/moondream_benchmark_20261105/sources/
+  /media/yangyue/新加卷/moondream_round2_20261106/
+  /media/yangyue/新加卷/moondream31_cpu_20261105/model/
+
+第二轮results目录是软链接，实际在：
+  /media/yangyue/新加卷/moondream_round2_20261106/results/
+第二轮report.html也通过软链接指向该数据分区内的分析报告。
+迁移不能只复制软链接；必须带上目标内容，或在新设备重建链接/路径。
+这些原开发电脑路径不会自动出现在新盒子或另一台电脑上。
+
+已有重要模型：
+- April 2B原版：moondream/moondream-2b-2025-04-14
+  revision=4cc8251f75e40c392c7a612df374edff4aa6b7de
+  资产：models/md2_apr/。
+- April 2B官方QAT4：moondream/moondream-2b-2025-04-14-4bit
+  revision=a89c59223ef8b5bb7826780728eeec172727ca84
+  资产：models/md2_apr_qat4/。
+- April 2B自导出PTQ4：同一April原版基座，文本线性层含输出头INT4 group128；
+  embedding、vision、projector、region不量化。资产：models/md2_apr_ptq/。
+  md2_apr_ptq4_cuda.pt必须连同vision_region_f16.safetensors、模型代码/config/tokenizer使用。
+  CPU和CUDA的packed布局不同，这不是可随意跨平台加载的通用INT4检查点。
+- June 2B原版：vikhyatk/moondream2，2025-06-21对应修订
+  revision=9a7d4024050840e001defacec2b00727e89149e6
+  资产：models/md2_jun/；本地实现使用官方starmie-v1 tokenizer，注意旧repo tokenizer文件陷阱。
+- 历史2B GGUF：ggml-org/moondream2-20250414-GGUF
+  revision=97d0efa4667189aea70998d0b1ee36a7a3214fcb
+  资产：models/md2_gguf/；Q4/Q8都要带独立F16 mmproj。
+- 3.1 9B MoE：moondream/moondream3.1-9B-A2B
+  revision=1da27e6c2d2f9118de14560df456881dc62d91f3
+  原权重：/media/yangyue/新加卷/moondream31_cpu_20261105/model/model.safetensors
+  大小10505269576字节；SHA256：
+  26dde16af961d3a486c7b86b9a34fc8487be7917f7e62324b751400ef4d391b4
+  Q4/Q6/Q8资产：models/md31_gguf/，同时依赖vision、region和starmie tokenizer。
+  本地量化是同一原始检查点导出，主要量化MoE专家；其余组件多为F16，不是全模型INT4。
+
+本交接所说模型版本来自2026-11-05至11-11的实验，不声称是今天官方最新发布。
+如要引入更新版本，重新核查官方来源和引擎支持，并作为新候选独立比较。
+
+四、本机结果：只作为历史参考，不承诺新盒子能达到
+
+这些数值来自旧开发笔记本；独显路线用RTX3050 Laptop，CPU路线也来自该笔记本。
+它们不是新盒子性能。第二轮主组长边378px、temperature=0、关推理、上限48tokens，
+每配置720次新输入动作问答，包含新图编码和完整回答，不含模型加载。
+
+方案ID                         新图平均秒   核心采样PSS峰GiB
+md2_apr_ptq4_cuda                  0.90           1.62（另有独显占用）
+md2_apr_qat4_cuda                  0.91           1.25（另有独显占用）
+md2_gguf_q4_cuda                   0.98           8.80（另有独显占用）
+md2_gguf_q8_cuda                   1.04           8.80（另有独显占用）
+md2_gguf_f16_cpu                   7.05          12.19
+md2_apr_cpu                        9.15           9.22
+md2_jun_cpu                        9.39          10.92
+md31_q4_cpu                       12.85           7.48
+md31_q6_cpu                       13.38           9.42
+md31_q8_cpu                       15.42          11.24
+md31_original_cpu                 33.08          17.29
+
+PSS为进程树采样，不是整机总内存，不含所有驱动/桌面开销；RSS共享页也可能重复。
+端到端时延记录完整，但SkyVision部分token诊断缺失，别用不完整token样本推算吞吐排名。
+主表p95来自不同题目，不是每题重复测量的稳定p95；缓存耗时不等于新视频帧耗时。
+
+CPU量化不能假定快：第一轮native torchao PTQ4 CPU约271秒、QAT4 CPU约27秒；
+PTQ8 CPU第一轮约102秒、第二轮约97.4秒，因没有显著效益被停止后续测试。
+这是特定算子和执行路径的结果，不证明所有INT4/INT8或GGUF都慢。
+没有证据时不要猜具体低层fallback根因；已核查PTQ8使用torch._int_mm。
+
+能力结论：
+- 9B Q4动作已知要点覆盖31.3%，June 2B为23.5%；成对差约+7.8个百分点。
+  这不是整句准确率，也不是全部动作识别正确率；开放真值不穷尽，词表判分有局限。
+- April 2B物体要点覆盖54.6%，高于9B Q4的48.5%；9B不是全面更强。
+- 9B Q4/Q6/Q8动作平均分未显示稳定差别，Q4资源更省，值得优先作慢质量参考。
+- 109个封存状态判断里，June 2B为78.9%、9B Q4为73.4%；按意思接受姿态词的
+  敏感性分析也已保存。举手和坐卧的阴性误报严重，不能只看总均分。
+- 本机低延迟人物业务最新建议是April PTQ4 CUDA优先，官方QAT4作对照；
+  这只是旧电脑上的方案取舍，不能直接决定新盒子的模型、精度或后端。
+- 0.5B INT8虽约2.18秒，但第二轮1200回答中456条为None，不能当作现成可用快方案。
+- 中文生成和中文OCR不可靠，不是完全不接受中文问题；当前先用英文评估事实正确性。
+
+五、必须继承的理论边界和失败经验
+
+1. 9B原版发布文件本身混合FP8专家/BF16其他权重。CPU参考按需展开FP32，
+   尚未与官方GPU路径完成数值对齐；不是全BF16，也不是原生FP8 CPU加速，
+   更不是已经证明的官方精度上限。
+2. 3.1 GGUF用已核验的SkyVision.cpp路径，不要假定任意llama.cpp/Ollama支持它。
+   moondream/md3p-int4是另一个3 Preview/MLX路线，不能冒充3.1同基座量化，
+   更不能直接假定在任意新设备上可运行。
+3. 历史2B GGUF不是当前April safetensors同一基座，检测region接口缺失。
+   tokenizer预处理元数据还有警告，不能把新旧基座/引擎差异归给量化位宽。
+4. PTQ与QAT量化范围不同：QAT量化部分text+region，保留embedding/output/vision浮点；
+   自导出PTQ4量化text linears含output，保留region等浮点。方法与作用范围要标明。
+5. red-box去除对照没有显示普遍稳定增益。但全景描述提到某动作，不能证明
+   它属于目标人物。单独detect头命中和正确绑定“人—动作”不是一回事。
+6. 一次输出多人框+动作长JSON的接口大量不遵循格式或截断；这不等于detect头无能力。
+7. 当前本地接口是单图推理。实时逐帧运行不是已经验证的原生视频记忆/跟踪。
+   五格拼图先只测5段：70次静止重复帧对照仅3次明确回答无变化，全部来自PTQ4；
+   其余模型0次。多个模型正序与倒序回答相同，9B也有自相矛盾。
+   不得承诺能可靠判断穿/脱方向、起/坐或连续揉眼。五帧独立动作取并集也不等于时序理解。
+8. 揉眼、伸展、运动等细动作覆盖不足；计数题多数是0人，存在题全是阳性。
+   不要把那些近100%的分数当作拥挤计数/无人防误报已可靠。
+
+六、新设备可能用得上的小规模兼容性证据（不是优化结论）
+
+补充核查发现旧报告“没有核显实测”的措辞过于绝对：曾有公开白狗的单例预检，
+但没有完成设备筛选、优化与持续回放。它们仅提供源码与兼容性线索，不能套到新盒子：
+- box_runtime/results/legacy-q4-cpu-compat.json：历史2B Q4 CPU单例5.76秒。
+- box_runtime/results/legacy-q4-amd-vulkan-compat.json：请求AMD Vulkan配置，单例3.54秒。
+  具体模块卸载仍要看日志/DRM证据，不以profile名冒称全模型核显执行。
+- box_runtime/results/md31-q4-end2end-cpu-20261107.json：9B Q4 CPU单例12.86秒。
+- box_runtime/results/md31-q4-end2end-amd-vulkan-20261107.json：CPU文本+AMD Vulkan视觉请求，
+  单例12.99秒，此小样例没有看到速度优势。
+以上均在原开发电脑、不同于正式大横评协议，不能混成平均速度或持续实时能力。
+这些文件位于第二轮实验目录及其数据分区软链接目标下。
+
+七、已有实时测试App可复用的行为
+
+入口：/home/yangyue/LeLamp/experiments/moondream31_cpu_20261105/start_camera.sh
+摄像头持续读取，只保存最新帧；上一次推理完成后取最新帧，不排队、不重用旧图编码。
+模型驻留；问题框可编辑，从下一轮生效，当前推理保留提交时的问题。
+可停止后完成当前帧，或立即释放本App拥有的模型进程；错误/OOM停止，不CPU静默回退。
+仅保留最近200条实时文字结果；图像经本机管道和匿名RAM文件传递，不自动落盘/上传。
+目前实时模式硬编码April PTQ4 CUDA和378px，迁移新硬件时必须按实际可用后端调整，
+不能把这个GUI直接当成所有平台都可运行的部署方案。
+2026-11-11真实加载冒烟曾被其他应用占用显存导致OOM，不能声称已做持续摄像头验收。
+证据：同目录results/camera_realtime_smoke_20261111.json；状态是历史记录，不是新设备状态。
+
+八、请在新对话按这个顺序推进
+
+1. 确认当前连接的是哪台设备。实际识别新盒子的OS、CPU/架构、内存/带宽、
+   GPU/显存或共享内存、NPU、驱动和可运行后端、磁盘余量与运行中的其他业务。
+   只询问工具无法获取且影响选择的关键信息。不要套旧盒子配置，不做远程连接假设。
+2. 如当前对话拿不到原开发电脑文件，请明确缺哪些材料；使用已迁移的报告和模型清单，
+   不伪称已读取原路径。先迁移小文档/代码，不盲目复制所有大权重。
+3. 根据新硬件实际后端选少量候选，先验证能加载、图像确实参与推理、问题确实生效、
+   真实设备/算子放置、显存/内存峰值、短回答的真实新帧端到端延迟。
+   新设备可能需要重建环境、编译引擎或重导出packed权重；不要直接照搬旧.venv、
+   CUDA二进制或torchao序列化布局。旧虚拟环境还有指向原生产环境的依赖路径。
+4. 少量有代表性的人物/小人物/多人与困难阴性先评效果，同时试空图、变化图、
+   换问题，防止缓存、固定回答或错误模型路径让“快”变成假象。不要只测白狗。
+5. 只有正确且有延迟潜力的候选再扩大质量对比和优化。固定问题、输入、输出限制，
+   CPU/GPU/NPU/混合分别标明，不将引擎收益等同纯量化收益。
+6. 优化模型驻留、线程、batch/ubatch、可用卸载、真实支持的量化算子与图像预处理，
+   每步保留质量对照。分辨率、ROI和输出缩短改变任务，不应偷偷算作同条件加速。
+7. 实时模式按“完成上一轮→取最新帧→读取当前问题→新图推理”执行，显示实际问题、
+   输入帧、模型/设备、耗时和原文，不排旧帧。验证持续回放、资源增长和热稳定性。
+8. 最终给出适合新盒子的模型ID/修订、量化、引擎/设备、依赖、资源、延迟、
+   效果限制、可复现启动/停止命令和最小程序。以新设备实测决定，不照搬本机排行榜。
+
+执行约束：复用已核验权重，缺失的才下载；任何时候一个重模型/重负载；
+大缓存放有空间的专用目录，不污染生产依赖，不改生产默认配置，不关无关服务。
+先用公开图或合成图做验证，不自动抓拍/上传私人照片，不调用付费API。
+中文汇报简明：现在测谁、结果怎样、还有什么没确认。不要重建旧长周期大横评或定时任务。
+
+本交接整理时核对了上述文档和主要模型文件存在；没有重新运行基准，
+没有重新对全部大权重做SHA256校验，也没有在新盒子上执行任何操作。

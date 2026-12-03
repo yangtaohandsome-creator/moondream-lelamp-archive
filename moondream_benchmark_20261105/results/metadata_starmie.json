@@ -1,0 +1,62 @@
+{
+  "_id": "68258a1cfaa9316d9bffbc24",
+  "id": "moondream/starmie-v1",
+  "private": false,
+  "library_name": "transformers",
+  "tags": [
+    "transformers",
+    "endpoints_compatible",
+    "region:us"
+  ],
+  "downloads": 0,
+  "likes": 4,
+  "modelId": "moondream/starmie-v1",
+  "author": "moondream",
+  "sha": "35192e10a54e36eabe0a7cc57a2c1aab371cafc5",
+  "lastModified": "2025-05-25T21:33:20.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {
+    "tokenizer_config": {}
+  },
+  "cardData": {
+    "library_name": "transformers",
+    "tags": []
+  },
+  "transformersInfo": {
+    "auto_model": "AutoModel"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "aac4849cdfb81c9a9f3960026ee122683548b77d",
+      "size": 61
+    },
+    {
+      "rfilename": "special_tokens_map.json",
+      "blobId": "0967ef424bce6791893e9a57bb952f80fd536e93",
+      "size": 3
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "blobId": "b34d2539188d02eda1a1a23a1ec575349fb12518",
+      "size": 3694206
+    },
+    {
+      "rfilename": "tokenizer_config.json",
+      "blobId": "919a21693fb19df30efdc21b4408e5bb2b5dbc1a",
+      "size": 3981
+    }
+  ],
+  "spaces": [
+    "nkasmanoff/moondream-visual-prompt"
+  ],
+  "createdAt": "2025-05-15T06:30:52.000Z",
+  "usedStorage": 0
+}

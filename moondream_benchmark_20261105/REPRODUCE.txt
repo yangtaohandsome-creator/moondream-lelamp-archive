@@ -1,0 +1,58 @@
+Moondream local benchmark — exact-run reproduction
+Experiment: /home/yangyue/LeLamp/experiments/moondream_benchmark_20261105
+Models/cache: /media/yangyue/新加卷/moondream_benchmark_20261105
+
+Use the existing experiment .venv and provided PNGs. Production LeLamp dependencies/defaults are not modified. Original9B file is referenced, not copied or downloaded again. CPU original2B weights are computed FP32; June original storage BF16, April FP16. Original3.1 storage is FP8 experts/BF16 rest, CPU reference unfolds selected experts toFP32.
+
+1. Verify versions and source identity
+   results/manifest.json: exact HF model/revision, SHA256/size, export scope and runtime revisions.
+   results/asset_hashes.json: actual files; results/python_versions.json and manifest: dependencies.
+   results/hardware_start.json and power_supply.json: hardware, initial space/RAM/VRAM and AC state.
+   results/protocol_frozen.json: exact primary images, prompts, settings and tasks.
+   results/formal_code_hashes.json and protocol_amendments.jsonl: initial code and documented corrections.
+   Keep the provided images rather than rerendering on a different font/library version.
+
+2. Download pinned assets if missing
+   cd /home/yangyue/LeLamp/experiments/moondream_benchmark_20261105
+   .venv/bin/python download_assets.py
+   Saved HF metadata is reused; specs are pinned to exact SHAs. Official weight SHA256 and code Git blob IDs are checked. Public ModelScope mirrors may be used only when original hashes match. Data/cache/TMP remain on the data partition.
+   Historical0.5B assets use vikhyatk/moondream2 revision9dddae84d54db4ac56fe37817aeaeb502ed083e2, exact metadata in results/metadata_legacy_9dd*.json; download_assets.download_file is resumable.
+
+3. Moondream3.1 exports (already retained)
+   Source: /media/yangyue/新加卷/moondream31_cpu_20261105/model
+   Q8 mapping:
+   OMP_NUM_THREADS=6 MKL_NUM_THREADS=6 .venv/bin/python /media/yangyue/新加卷/moondream_benchmark_20261105/sources/SkyVision.cpp/convert/convert_hf_to_gguf.py --src /media/yangyue/新加卷/moondream31_cpu_20261105/model -o /media/yangyue/新加卷/moondream_benchmark_20261105/models/md31_gguf/moondream3.1-%s.gguf
+   Q6/Q4 use export_native.py with --q6 / --q4 and the same --src/-o. They use standard ggml native quantizers via the hashed llama-b11756 libggml-base.so; no calibration/imatrix and no Q8 requantization intermediate.
+   Vision and region use source convert_vision.py / convert_region.py, --src as above. Their exported weights remainF16. Quantization only changes expert tensors; dense text/output/vision/region are not called full INT4.
+   Logs: results/export_md31_*.log.
+
+4. Engines
+   SkyVision source + nested ggml exact commits are in manifest. Apply results/sky_benchmark.patch to clean pinned source; this contains Linux buffer-alignment fixes and benchmark telemetry/cache control.
+   cmake -S /media/yangyue/新加卷/moondream_benchmark_20261105/sources/SkyVision.cpp -B /media/yangyue/新加卷/moondream_benchmark_20261105/sources/SkyVision.cpp/build-cpu -DBUILD_SHARED_LIBS=OFF -DGGML_CUDA=OFF -DCMAKE_BUILD_TYPE=Release
+   cmake --build /media/yangyue/新加卷/moondream_benchmark_20261105/sources/SkyVision.cpp/build-cpu --target vqa-cli -j4
+   Legacy2B llama.cpp binaries are reused read-only from /media/yangyue/新加卷/LeLamp-model-lab/d2-gemma-prompt-20261030/cuda/llama-b11756.
+   llama CUDA measurements are explicitly hybrid: all Transformer/output layers and vision onCUDA, native input token embedding onCPU (upstream dev_input placement); they are not described as every tensor/operation onGPU.
+   GPU llama-server needs CUDA12 libraries from the existing Torch environment; adapters.py records the LD_LIBRARY_PATH construction and explicitly requests CUDA0/all layers+vision, fit=off.
+   The legacy F16 GGUF is a separate checkpoint cohort, not current official April safetensors. F16->Q8_0/Q4_K_M commands and sizes are in export_md2_legacy_*.log; same F16 input used for both.
+
+5. Native2B PTQ / QAT
+   native_worker.py loads official pinned native architecture directly, not a different generic model class. First PTQ load exports text state to models/md2_apr_ptq; prepare_components.py copies unchanged FP16 vision/region for shared standalone dependencies.
+   PTQ4/8 quantize text linears INCLUDING output head, leave embedding/vision/region unquantized. Official QAT leaves output head/embedding/vision BF16 and quantizes text blocks+region. These are distinct methods/scopes.
+   CPU INT4 uses Int4CPULayout packed matrix operator; GPU INT4 uses BF16 TensorCoreTiledLayout; INT8 dynamic quant uses per-channel weights/per-token activations. Backend operator checks are recorded separately; no raw dtype cast is called quantization acceleration.
+   GPU image-prefix caches are released before encoding a new image. QAT/PTQ4 full GPU groups were rerun after fixing stale-prefix retention; old failed attempts remain in raw JSONL and are superseded by the final config+task record.
+
+6. Execute/resume primary benchmark
+   OMP_NUM_THREADS=6 MKL_NUM_THREADS=6 .venv/bin/python benchmark.py --phase smoke
+   OMP_NUM_THREADS=6 MKL_NUM_THREADS=6 .venv/bin/python benchmark.py --phase full
+   --only accepts explicit comma-separated config IDs. --force requires --only and reruns that selection, appending evidence rather than deleting earlier attempts. --retry-failed repeats selected smoke failures.
+   Only one benchmark model is resident at a time. GPU failure does not fall back to CPU. Known failures/OOMs are retained. Native CPU and CUDA arithmetic/layout differences are disclosed, not treated as a pure hardware comparison.
+   Primary no-reasoning greedy max_tokens48. Native2B context2048;3.1 and llama context1536. No OS page-cache flush; startup is process-cold, not guaranteed disk-cold. Warmed representative cases have one warm-up+3 repetitions; no reliable p95 is inferred from n=3.
+
+7. One-time follow-up and report
+   .venv/bin/python post_run.py
+   This is a one-time sequential script, NOT a recurring automation. After models unload, it retries3 Sky Chinese responses that initially failed strict UTF8 transport decoding (raw invalid bytes retained as base64), rechecks GPU capacity, fills a newly runnable existing candidate if any, runs the already-frozen auxiliary controls in supplemental_protocol.json, audits source/tokenizers/operators, and summarizes.
+   .venv/bin/python summarize.py
+   Main raw runs: results/runs.jsonl. Auxiliary runs: supplemental_runs.jsonl. Raw outputs include failures, Unicode corruption, repeats and limit hits. Old SDK whole-token decode is diagnostic only; it never replaces original displayed output or hides Chinese failures.
+   Final reviewed conclusions are in results/review_notes.json. report.html, figures, summary.csv, per_run.csv, speed_repeats.csv and manifest provide the delivery. The newest config+task attempt is used in summaries; all earlier attempts remain auditable.
+
+No camera or user photos are captured/uploaded. All images are public or deterministic local synthetic images. No paid inference API is used. All test/model processes and temporary sleep inhibitors are released after completion; model/export/report files stay available.

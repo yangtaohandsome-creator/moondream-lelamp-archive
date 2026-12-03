@@ -1,0 +1,101 @@
+{
+  "model": "moondream/moondream3.1-9B-A2B",
+  "checkpoint": "official FP8/BF16, SHA256 verified",
+  "runtime": "CPU reference adapter of official PyTorch code, FP32 compute; no extra quantization",
+  "threads": 6,
+  "context_limit": 1536,
+  "input": "/home/yangyue/LeLamp/experiments/moondream31_cpu_20261105/inputs/dog_378.jpg",
+  "cases": [
+    {
+      "name": "caption",
+      "prompt": "caption(short)",
+      "answer": "A white dog sits on a grassy lawn, facing left with its tongue out. Green vegetation is visible in the background.",
+      "seconds": 38.446538496005815,
+      "first_stream_chunk_seconds": 8.560252219001995,
+      "generated_text_tokens": 19,
+      "settings": {
+        "length": "short",
+        "max_tokens": 48,
+        "temperature": 0
+      }
+    },
+    {
+      "name": "question_en",
+      "prompt": "What animal is in the image, and what is it doing? Answer briefly.",
+      "answer": "A dog, white in color, is sitting on grass with its tongue out.",
+      "seconds": 25.593725981001626,
+      "first_stream_chunk_seconds": 9.326598554005614,
+      "generated_text_tokens": 13,
+      "settings": {
+        "reasoning": false,
+        "max_tokens": 64,
+        "temperature": 0
+      }
+    },
+    {
+      "name": "question_zh",
+      "prompt": "请用中文简短描述这张图片。",
+      "answer": "A white fluffy dog sits on grass with its tongue out. Behind it are green bushes.",
+      "seconds": 31.115184330003103,
+      "first_stream_chunk_seconds": 8.826632829994196,
+      "generated_text_tokens": 16,
+      "settings": {
+        "reasoning": false,
+        "max_tokens": 80,
+        "temperature": 0
+      }
+    },
+    {
+      "name": "detect",
+      "prompt": "dog",
+      "output": {
+        "objects": [
+          {
+            "x_min": 0.10322165489196777,
+            "y_min": 0.02962431311607361,
+            "x_max": 0.9417002201080322,
+            "y_max": 0.9391256868839264
+          }
+        ]
+      },
+      "seconds": 8.75331071599794,
+      "settings": {
+        "max_objects": 3
+      }
+    },
+    {
+      "name": "chart_reasoning",
+      "image": "/home/yangyue/LeLamp/experiments/moondream31_cpu_20261105/inputs/inventory_chart.png",
+      "prompt": "How many more items are in the Blue bar than the Red bar? Give the difference.",
+      "expected_difference": 3,
+      "output": {
+        "reasoning": {
+          "text": "Blue has 7 items and Red has 4. 7 - 4 = 3.",
+          "grounding": []
+        },
+        "answer": "3"
+      },
+      "seconds": 35.60485820801114,
+      "image_encode_seconds": 23.553898154001217,
+      "settings": {
+        "reasoning": true,
+        "max_tokens": 96,
+        "temperature": 0
+      }
+    }
+  ],
+  "load_seconds": 2.002132801004336,
+  "image_size": [
+    378,
+    297
+  ],
+  "image_encode_seconds": 35.3807593179954,
+  "peak_rss_gib": 14.368900299072266,
+  "current_rss_gib": 13.132331848144531,
+  "timing_note": "Per-case times exclude image encoding. Dog image encoding cached and reused. Stream timing measures first printable chunk, not first token.",
+  "limitations": [
+    "Custom CPU reference port, not officially supported Photon CPU runtime.",
+    "No full-model numerical parity check against official GPU execution.",
+    "Small demonstration only; not a comprehensive accuracy benchmark."
+  ]
+}

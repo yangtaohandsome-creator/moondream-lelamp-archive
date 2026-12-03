@@ -1,0 +1,326 @@
+[
+  {
+    "sample": "dog",
+    "role": "image",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/dog.png",
+    "sha256": "6edf3abbfc945841ffeb6a7edacbf3cd90f73f9b93d8e3ec7a2057095227cc32",
+    "bytes": 219883,
+    "mtime_ns": 1793882257215273065,
+    "core_frozen_hash_match": true
+  },
+  {
+    "sample": "dog",
+    "role": "original",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/dog_original.png",
+    "sha256": "69240505bd0600e2930fa6c2784df6fc4a51e8607296ddaec4e858f77b8e9fcb",
+    "bytes": 2942219,
+    "mtime_ns": 1793882257173272313,
+    "core_frozen_hash_match": null
+  },
+  {
+    "sample": "astronaut",
+    "role": "image",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/astronaut.png",
+    "sha256": "4957d24b3eac6f053481dc49c30d957b8a1d1cbaa85ba5db46b1cec77a67daa4",
+    "bytes": 236616,
+    "mtime_ns": 1793882257319274925,
+    "core_frozen_hash_match": true
+  },
+  {
+    "sample": "astronaut",
+    "role": "original",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/astronaut_original.png",
+    "sha256": "5056b05608d58b1fb791eb4070748a49f08d9ab57e9c950ca48fe7baf33db515",
+    "bytes": 427141,
+    "mtime_ns": 1793882257279274210,
+    "core_frozen_hash_match": null
+  },
+  {
+    "sample": "coffee",
+    "role": "image",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/coffee.png",
+    "sha256": "91315dd4739caeb28ba82b2e0c82575649d985289447a4beafe221ba683fcb46",
+    "bytes": 181559,
+    "mtime_ns": 1793882257409276536,
+    "core_frozen_hash_match": true
+  },
+  {
+    "sample": "coffee",
+    "role": "original",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/coffee_original.png",
+    "sha256": "1b334876bab6bccddc821520b67fad5bceaaf3c454885b75cdc126b7ebfe9576",
+    "bytes": 449225,
+    "mtime_ns": 1793882257383276071,
+    "core_frozen_hash_match": null
+  },
+  {
+    "sample": "chelsea",
+    "role": "image",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/chelsea.png",
+    "sha256": "32729a56de7153d849d25c2f93a7e692004bbff4230edd430194ba565921e6bf",
+    "bytes": 163321,
+    "mtime_ns": 1793882257472277663,
+    "core_frozen_hash_match": true
+  },
+  {
+    "sample": "chelsea",
+    "role": "original",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/chelsea_original.png",
+    "sha256": "aad2ba71c6f5f643534259e0c9aab6a92a53fd6526fb071aded9595da3c52110",
+    "bytes": 223403,
+    "mtime_ns": 1793882257446277198,
+    "core_frozen_hash_match": null
+  },
+  {
+    "sample": "rocket",
+    "role": "image",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/rocket.png",
+    "sha256": "19a4e0b9ce11b821bea96da43401a38b4666a3633cbc256a3b60176bbe142f1e",
+    "bytes": 122575,
+    "mtime_ns": 1793882257544278952,
+    "core_frozen_hash_match": true
+  },
+  {
+    "sample": "rocket",
+    "role": "original",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/rocket_original.png",
+    "sha256": "9f0197f9f9346f866c6a737f32fcba8dc222e20acc5b3ecf4888e47ebcb29477",
+    "bytes": 312845,
+    "mtime_ns": 1793882257518278486,
+    "core_frozen_hash_match": null
+  },
+  {
+    "sample": "camera",
+    "role": "image",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/camera.png",
+    "sha256": "885275f85132fe09f31dd459aeae2f158f5e568cf7a99ecabac96a5ae2376ab1",
+    "bytes": 133984,
+    "mtime_ns": 1793882257621280330,
+    "core_frozen_hash_match": true
+  },
+  {
+    "sample": "camera",
+    "role": "original",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/camera_original.png",
+    "sha256": "ce32863dbdf226d611dc979713791281e23d22dedf25aae72729837345ba693c",
+    "bytes": 243281,
+    "mtime_ns": 1793882257592279811,
+    "core_frozen_hash_match": null
+  },
+  {
+    "sample": "shapes",
+    "role": "image",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/shapes.png",
+    "sha256": "e0fb43f51deae391731c5c37d13910f5ac9c7b109672f1bf5f542dc8c22d7983",
+    "bytes": 5440,
+    "mtime_ns": 1793882257641280687,
+    "core_frozen_hash_match": true
+  },
+  {
+    "sample": "shapes",
+    "role": "original",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/shapes_original.png",
+    "sha256": "01ac6791c64da529ca373650a284cb5704db4f168ba8681dd4a9add34c364c3b",
+    "bytes": 5206,
+    "mtime_ns": 1793882257631280508,
+    "core_frozen_hash_match": null
+  },
+  {
+    "sample": "many",
+    "role": "image",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/many.png",
+    "sha256": "41363db4491bb91ad0d06c118f8105bb3a3659ee9b9f0f4c2582e7f923c43b1c",
+    "bytes": 8190,
+    "mtime_ns": 1793882257662281063,
+    "core_frozen_hash_match": true
+  },
+  {
+    "sample": "many",
+    "role": "original",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/many_original.png",
+    "sha256": "f087c190b932ad116e7bff0acb258fdec1c3eb53071f601a103cf243a7b23263",
+    "bytes": 6691,
+    "mtime_ns": 1793882257652280884,
+    "core_frozen_hash_match": null
+  },
+  {
+    "sample": "ocr_en",
+    "role": "image",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/ocr_en.png",
+    "sha256": "c4960d6558e54530d788e16e70559039b8509fb5f4333894342b4b984cc30a36",
+    "bytes": 16386,
+    "mtime_ns": 1793882257691281582,
+    "core_frozen_hash_match": true
+  },
+  {
+    "sample": "ocr_en",
+    "role": "original",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/ocr_en_original.png",
+    "sha256": "07477889a6d8ecc7fd6ff4133bed446c25f3bb993cd321d147e255a5405a459b",
+    "bytes": 22638,
+    "mtime_ns": 1793882257681281403,
+    "core_frozen_hash_match": null
+  },
+  {
+    "sample": "ocr_zh",
+    "role": "image",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/ocr_zh.png",
+    "sha256": "9d70fb88a84da3e3704feed0a1fe0520c0e36a3f25f320ed64ad9d2ec3fbe306",
+    "bytes": 15746,
+    "mtime_ns": 1793882257717282048,
+    "core_frozen_hash_match": true
+  },
+  {
+    "sample": "ocr_zh",
+    "role": "original",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/ocr_zh_original.png",
+    "sha256": "566ae9a80b4ff966fe534b8529166b9c7ef607940b7018fbe2d09ad8560bb3f5",
+    "bytes": 20754,
+    "mtime_ns": 1793882257707281869,
+    "core_frozen_hash_match": null
+  },
+  {
+    "sample": "chart",
+    "role": "image",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/chart.png",
+    "sha256": "315a350f1e9300738a7f44d7313d236e0fd93377c5f7197e4319ed71057ca50a",
+    "bytes": 7590,
+    "mtime_ns": 1793882257743282513,
+    "core_frozen_hash_match": true
+  },
+  {
+    "sample": "chart",
+    "role": "original",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/chart_original.png",
+    "sha256": "affeacbd2b3035e206270657fe486ed7f9cb91e375961e9bf1e29bcf387c9222",
+    "bytes": 10022,
+    "mtime_ns": 1793882257733282334,
+    "core_frozen_hash_match": null
+  },
+  {
+    "sample": "table",
+    "role": "image",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/table.png",
+    "sha256": "d2ac764c6f170d01dd54cb0cc45758e8ad3d87a7121c3abb002e94357d342846",
+    "bytes": 16942,
+    "mtime_ns": 1793882257770282996,
+    "core_frozen_hash_match": true
+  },
+  {
+    "sample": "table",
+    "role": "original",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/table_original.png",
+    "sha256": "32002982a889f860787de3042c40f1243f518745f1408b68e844118373b6fa4b",
+    "bytes": 23776,
+    "mtime_ns": 1793882257759282799,
+    "core_frozen_hash_match": null
+  },
+  {
+    "sample": "spatial",
+    "role": "image",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/spatial.png",
+    "sha256": "00e1207a02811eac41be7b1146209844827062086891078ce354283bd86807a6",
+    "bytes": 4689,
+    "mtime_ns": 1793882257789283336,
+    "core_frozen_hash_match": true
+  },
+  {
+    "sample": "spatial",
+    "role": "original",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/spatial_original.png",
+    "sha256": "1a1133aecb1e940574998fd1fc8dcfe2f203481736008c6236edb060484b4b0a",
+    "bytes": 4342,
+    "mtime_ns": 1793882257780283175,
+    "core_frozen_hash_match": null
+  },
+  {
+    "sample": "absent",
+    "role": "image",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/absent.png",
+    "sha256": "26bd294aca2a9e3d23cc31b54b5683937ce5e3fac9edb9ac7f8c29f84b8b5286",
+    "bytes": 1527,
+    "mtime_ns": 1793882257808283676,
+    "core_frozen_hash_match": true
+  },
+  {
+    "sample": "absent",
+    "role": "original",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/absent_original.png",
+    "sha256": "d4aae803919dde1d80f44fc7a544e3bd2629efe25a2ee177d04a9252c56daaae",
+    "bytes": 3416,
+    "mtime_ns": 1793882257799283515,
+    "core_frozen_hash_match": null
+  },
+  {
+    "sample": "detail",
+    "role": "image",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/detail.png",
+    "sha256": "d95ecf03f8edd5513edac14e587351b7c1ca2fcffae53cad93923ac7d877470f",
+    "bytes": 17454,
+    "mtime_ns": 1793882257836284177,
+    "core_frozen_hash_match": true
+  },
+  {
+    "sample": "detail",
+    "role": "original",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/detail_original.png",
+    "sha256": "f1082cecfe1cca91fe3b9f15fc2062e73ab6d41df4ed56b1bb9ec65bc06c029f",
+    "bytes": 23491,
+    "mtime_ns": 1793882257824283962,
+    "core_frozen_hash_match": null
+  },
+  {
+    "sample": "traffic",
+    "role": "image",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/traffic.png",
+    "sha256": "4a53cc01723e3be65e2d55b75a85f383b8cf8e84cf3430cc3cce7eb9fe99c59f",
+    "bytes": 8656,
+    "mtime_ns": 1793882257858284571,
+    "core_frozen_hash_match": true
+  },
+  {
+    "sample": "traffic",
+    "role": "original",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/traffic_original.png",
+    "sha256": "e9d351f2ba864547d666b447fd0f22dc8d9d95ec4c49c57a62187e02c75832c3",
+    "bytes": 5508,
+    "mtime_ns": 1793882257848284392,
+    "core_frozen_hash_match": null
+  },
+  {
+    "sample": "coco_cats",
+    "role": "image",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/coco_cats.png",
+    "sha256": "2cdb87ac00be4663c4892bae807abe8b4a912233e0bda7e6e36da06f825deaab",
+    "bytes": 227361,
+    "mtime_ns": 1793882257916285608,
+    "core_frozen_hash_match": true
+  },
+  {
+    "sample": "coco_cats",
+    "role": "original",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/coco_cats_original.png",
+    "sha256": "cf6f3c4befa148732c7453e0de5afab00f682427435fead2d88b07a9615cdac2",
+    "bytes": 694498,
+    "mtime_ns": 1793882257897285268,
+    "core_frozen_hash_match": null
+  },
+  {
+    "sample": "coco_room",
+    "role": "image",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/coco_room.png",
+    "sha256": "f2363156513f41eeda927afcfb739a101d084690fa30adb5d465972c58929583",
+    "bytes": 143006,
+    "mtime_ns": 1793882258016287397,
+    "core_frozen_hash_match": true
+  },
+  {
+    "sample": "coco_room",
+    "role": "original",
+    "path": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/coco_room_original.png",
+    "sha256": "23302688e48ade8533f96e50a07302845251b3178b904b73e2ddd25916144d3d",
+    "bytes": 400808,
+    "mtime_ns": 1793882257984286825,
+    "core_frozen_hash_match": null
+  }
+]

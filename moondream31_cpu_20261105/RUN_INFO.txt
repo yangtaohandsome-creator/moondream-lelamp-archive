@@ -1,0 +1,40 @@
+Moondream 3.1 original-checkpoint CPU experiment
+
+Model: moondream/moondream3.1-9B-A2B
+Original file size: 10,505,269,576 bytes
+Official SHA256: 26dde16af961d3a486c7b86b9a34fc8487be7917f7e62324b751400ef4d391b4
+Checkpoint storage: /media/yangyue/新加卷/moondream31_cpu_20261105/model
+The ModelScope mirror is used for transport; the file is checked against the
+official Hugging Face SHA256 before loading. No third-party quantized checkpoint.
+
+Official published checkpoint contains FP8 experts, BF16 dense/vision weights,
+and FP32 expert scales. CPU reference expands the selected experts using those
+scales and computes in FP32, retaining the source file unchanged. No INT4/INT8
+conversion, retraining, GGUF export, or cloud inference is used.
+
+Runtime is adapted from the official Moondream PyTorch repository, commit
+6eccfceaf1aaff804a67cd157193a6f744fa2bdc. Official Kestrel 0.9.2 source is retained
+as a reference for 3.1 configuration, checkpoint layout, and spatial LayerNorm.
+This custom CPU reference is not an officially supported Photon CPU backend.
+It has not been numerically compared with an official GPU run of 3.1.
+Outputs demonstrate this local port; do not treat them as official benchmarks.
+
+Memory safeguards: FP8 expert tensors stay memory-mapped. Only currently selected
+experts are expanded to FP32. Context capacity 1536 is an experiment limit, not
+the model's full context window. CPU-only, six intra-op threads by default.
+
+Dependencies are installed only in this experiment's .venv. The .pth file reuses
+existing torch/Pillow/safetensors from lelamp_runtime/.venv without modifying it.
+
+Download/resume:
+  python3 download_weights.py
+
+Run:
+  .venv/bin/python -u run_demo.py
+
+Custom image/question:
+  .venv/bin/python -u infer_cpu.py --image /absolute/path/photo.jpg --question '请用中文描述这张图。'
+  .venv/bin/python -u infer_cpu.py --image /absolute/path/photo.jpg --task detect --target cup
+  .venv/bin/python -u infer_cpu.py --image /absolute/path/chart.png --question 'What does the chart show?' --reasoning
+
+Images, prompts, unedited answers, timing and peak RSS are saved in results/.

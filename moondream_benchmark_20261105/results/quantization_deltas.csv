@@ -1,0 +1,218 @@
+﻿baseline,quantized,scope,task,baseline_status,quantized_status,baseline_correct,quantized_correct,baseline_answer,quantized_answer
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,dog_en,ok,ok,True,True, Dog, Dog
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,dog_zh,ok,ok,True,False, Dog, 简短回答
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,astronaut_en,ok,ok,True,True, an orange spacesuit, Orange spacesuit and helmet
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,astronaut_zh,ok,ok,False,False, 图中人物穿着什么？简短回答。, 图中人物穿着什么
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,coffee_en,ok,ok,True,True, coffee, Espresso
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,coffee_zh,ok,ok,True,True, Espresso, Espresso
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,chelsea_en,ok,ok,True,True, Cat, Cat
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,chelsea_zh,ok,ok,False,False, 简短回答, 简短回答
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,rocket_en,ok,ok,True,True, rocket, A rocket
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,rocket_zh,ok,ok,False,False, 图中竖立着的高大运载工具是什么？简短回答。, 图中竖立着的高大运载工具是什么？简短回答。
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,camera_en,ok,ok,False,False, binoculars, binoculars
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,camera_zh,ok,ok,False,False, 拿着, 拿着
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,shapes_en,ok,ok,False,False, 4, 4
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,shapes_zh,ok,ok,False,False, 3, 3
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,many_en,ok,ok,True,True, 12, 12
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,many_zh,ok,ok,True,True, 12, 12
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,ocr_en_en,ok,ok,True,True, OPEN 09:30, OPEN 09:30
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,ocr_en_zh,ok,ok,True,True, OPEN 09:30, OPEN 09:30
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,ocr_zh_en,ok,ok,False,False, 全天星天, 全天明天
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,ocr_zh_zh,ok,ok,False,False, 全天时天水26°C, 全天景天
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,chart_en,ok,ok,True,True, 3, 3
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,chart_zh,ok,ok,True,True, 3, 3
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,table_en,ok,ok,True,True, 2, 2
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,table_zh,ok,ok,True,True, 2, 2
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,spatial_en,ok,ok,True,True, red, red
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,spatial_zh,ok,ok,False,False, 灰色, 灰色
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,absent_en,ok,ok,True,True, No, No
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,absent_zh,ok,ok,False,False, 图中有大象吗, 图中有大象吗
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,detail_en,ok,ok,True,True, B7K9, B7K9
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,detail_zh,ok,ok,True,True, B7K9, B7K9
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,traffic_en,ok,ok,True,True, green, green
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,traffic_zh,ok,ok,False,False, 白, 白
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,coco_cats_en,ok,ok,True,True, 2, 2
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,coco_cats_zh,ok,ok,True,False, 2, 图中能看到几个遥控器
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,coco_room_en,ok,ok,True,True, standing, standing
+md2_apr_cpu,md2_apr_ptq4_cpu,同4月FP16源，CPU FP32激活；text含输出头INT4,coco_room_zh,ok,ok,False,False, 图中能看到的那个人是站着还是坐着。, 图中能看到的那个人是站着还是坐着
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,dog_en,ok,ok,True,True, Dog, Dog
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,dog_zh,ok,ok,True,False, Dog, 简短回答
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,astronaut_en,ok,ok,True,True, an orange spacesuit, an orange spacesuit
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,astronaut_zh,ok,ok,False,False, 图中人物穿着什么？简短回答。, 图中人物穿着什么？简短回答。
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,coffee_en,ok,ok,True,True, coffee, coffee
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,coffee_zh,ok,ok,True,True, Espresso, Espresso
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,chelsea_en,ok,ok,True,True, Cat, Cat
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,chelsea_zh,ok,ok,False,False, 简短回答, 简短回答
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,rocket_en,ok,ok,True,True, rocket, rocket
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,rocket_zh,ok,ok,False,False, 图中竖立着的高大运载工具是什么？简短回答。, 工具
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,camera_en,ok,ok,False,False, binoculars, binoculars
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,camera_zh,ok,ok,False,False, 拿着, 拿着
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,shapes_en,ok,ok,False,True, 4, 5
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,shapes_zh,ok,ok,False,False, 3, 3
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,many_en,ok,ok,True,True, 12, 12
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,many_zh,ok,ok,True,True, 12, 12
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,ocr_en_en,ok,ok,True,True, OPEN 09:30, OPEN 09:30
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,ocr_en_zh,ok,ok,True,True, OPEN 09:30, OPEN 09:30
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,ocr_zh_en,ok,ok,False,False, 全天星天, 全天星天
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,ocr_zh_zh,ok,ok,False,False, 全天时天水26°C," 全天时期天
+通江26°C"
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,chart_en,ok,ok,True,True, 3, 3
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,chart_zh,ok,ok,True,True, 3, 3
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,table_en,ok,ok,True,True, 2, 2
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,table_zh,ok,ok,True,True, 2, 2
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,spatial_en,ok,ok,True,True, red, red
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,spatial_zh,ok,ok,False,False, 灰色, 灰色
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,absent_en,ok,ok,True,True, No, No
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,absent_zh,ok,ok,False,False, 图中有大象吗, 图中有大象吗
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,detail_en,ok,ok,True,True, B7K9, B7K9
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,detail_zh,ok,ok,True,True, B7K9, B7K9
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,traffic_en,ok,ok,True,True, green, green
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,traffic_zh,ok,ok,False,False, 白, 白
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,coco_cats_en,ok,ok,True,True, 2, 2
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,coco_cats_zh,ok,ok,True,True, 2, 2
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,coco_room_en,ok,ok,True,True, standing, standing
+md2_apr_cpu,md2_apr_ptq8_cpu,同4月FP16源，CPU动态A8W8,coco_room_zh,ok,ok,False,False, 图中能看到的那个人是站着还是坐着。, 图中能看到的那个人是站着还是坐着。
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,dog_en,ok,ok,True,True, Dog, Dog
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,dog_zh,ok,ok,True,True, Dog, Dog
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,astronaut_en,ok,ok,True,True, The person is wearing an orange space suit., The person is wearing an orange space suit.
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,astronaut_zh,ok,ok,True,True," The image features a woman wearing a spacesuit, posing for a picture. The spacesuit is designed to protect the wearer from the harsh conditions of space, such as extreme temperatures, vacuum, and lack of gravity. The woman is smiling,", The woman is wearing a spacesuit.
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,coffee_en,ok,ok,True,True, Coffee, Coffee
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,coffee_zh,ok,ok,False,False, No, No
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,chelsea_en,ok,ok,True,True, Cat, Cat
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,chelsea_zh,ok,ok,True,True, Cat, Cat
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,rocket_en,ok,ok,False,False, Space Shuttle, Space Shuttle
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,rocket_zh,ok,ok,True,True," The image shows a large white rocket, possibly a space shuttle, being prepared for launch. The rocket is surrounded by a number of tall towers, which are likely part of the launch pad infrastructure. The towers are designed to support the rocket during"," The image shows a large white rocket, possibly a space shuttle, being prepared for launch. The rocket is surrounded by a number of tall towers, which are likely part of the launch pad infrastructure. The towers are designed to support the rocket during"
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,camera_en,ok,ok,True,True, Camera, Camera
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,camera_zh,ok,ok,True,True," The image shows a man in a suit taking a picture of himself with a camera. He is holding the camera up to his face, capturing his own image. This action is often referred to as ""selfie-taking"" or ""self"," The image shows a man in a suit taking a picture of himself with a camera. He is holding the camera up to his face, capturing his own image. This action is often referred to as ""selfie-taking"" or ""self"
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,shapes_en,ok,ok,False,False, 6, 6
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,shapes_zh,ok,ok,False,False, Yes, Yes
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,many_en,ok,ok,True,True, 12, 12
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,many_zh,ok,ok,True,True, There are 12 circles in the image., There are 12 circles in the image.
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,ocr_en_en,ok,ok,True,True, Open 09:30, Open 09:30
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,ocr_en_zh,ok,ok,True,True, Open 09:30, Open 09:30
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,ocr_zh_en,ok,ok,False,False, 中文, 中文
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,ocr_zh_zh,ok,ok,False,False,                                                ,                                                
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,chart_en,ok,ok,False,False, 2, 2
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,chart_zh,ok,ok,False,False, 2, 2
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,table_en,ok,ok,True,True, 2, 2
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,table_zh,ok,ok,True,True, 2, 2
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,spatial_en,ok,ok,True,True, Red, Red
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,spatial_zh,ok,ok,False,False, Yes, Yes
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,absent_en,ok,ok,True,True, No, No
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,absent_zh,ok,ok,True,True, No, No
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,detail_en,ok,ok,True,True, B7k9, B7k9
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,detail_zh,ok,ok,True,True, B7k9, B7k9
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,traffic_en,ok,ok,True,True, Green, Green
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,traffic_zh,ok,ok,True,True, Green, Green
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,coco_cats_en,ok,ok,True,True, 2, 2
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,coco_cats_zh,ok,ok,False,False, Yes, Yes
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,coco_room_en,ok,ok,True,True, Standing, Standing
+md2_gguf_f16_cpu,md2_gguf_q8_cpu,同一独立旧GGUF，llama CPU同参数,coco_room_zh,ok,ok,True,True, The person standing in the living room is a woman., The image shows a woman standing in a living room.
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,dog_en,ok,ok,True,True, Dog, Dog
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,dog_zh,ok,ok,True,True, Dog, Dog
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,astronaut_en,ok,ok,True,True, The person is wearing an orange space suit., The person is wearing a spacesuit.
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,astronaut_zh,ok,ok,True,True," The image features a woman wearing a spacesuit, posing for a picture. The spacesuit is designed to protect the wearer from the harsh conditions of space, such as extreme temperatures, vacuum, and lack of gravity. The woman is smiling,"," The image features a woman wearing a spacesuit and a helmet, possibly a pilot or astronaut. She is standing next to a rocket, which is a space shuttle. The woman is smiling, indicating that she is happy or excited about her role"
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,coffee_en,ok,ok,True,True, Coffee, Coffee
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,coffee_zh,ok,ok,False,False, No, No
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,chelsea_en,ok,ok,True,True, Cat, Cat
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,chelsea_zh,ok,ok,True,True, Cat, Cat
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,rocket_en,ok,ok,False,False, Space Shuttle, Space shuttle
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,rocket_zh,ok,ok,True,True," The image shows a large white rocket, possibly a space shuttle, being prepared for launch. The rocket is surrounded by a number of tall towers, which are likely part of the launch pad infrastructure. The towers are designed to support the rocket during"," The image shows a large white rocket, possibly a space shuttle, being prepared for launch. The rocket is surrounded by a number of tall towers, which are likely part of the launch pad infrastructure. The towers are designed to support the rocket during"
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,camera_en,ok,ok,True,True, Camera, Camera
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,camera_zh,ok,ok,True,True," The image shows a man in a suit taking a picture of himself with a camera. He is holding the camera up to his face, capturing his own image. This action is often referred to as ""selfie-taking"" or ""self"," The image shows a man in a suit taking a picture of a building with a camera. He is standing on a tripod, which is a device used to hold a camera steady and capture images or record videos. The man is dressed in a"
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,shapes_en,ok,ok,False,False, 6, 6
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,shapes_zh,ok,ok,False,False, Yes, Yes
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,many_en,ok,ok,True,True, 12, 12
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,many_zh,ok,ok,True,True, There are 12 circles in the image., There are 12 circles in the image.
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,ocr_en_en,ok,ok,True,False, Open 09:30, Open 09:30:30
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,ocr_en_zh,ok,ok,True,False, Open 09:30, Open 09:30:30
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,ocr_zh_en,ok,ok,False,False, 中文, 中文
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,ocr_zh_zh,ok,ok,False,False,                                                , 中 chinese
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,chart_en,ok,ok,False,False, 2, 2
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,chart_zh,ok,ok,False,False, 2, 2
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,table_en,ok,ok,True,True, 2, 2
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,table_zh,ok,ok,True,True, 2, 2
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,spatial_en,ok,ok,True,True, Red, Red
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,spatial_zh,ok,ok,False,False, Yes, Yes
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,absent_en,ok,ok,True,True, No, No
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,absent_zh,ok,ok,True,True, No, No
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,detail_en,ok,ok,True,True, B7k9, B7k9
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,detail_zh,ok,ok,True,True, B7k9, B7k9
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,traffic_en,ok,ok,True,True, Green, Green
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,traffic_zh,ok,ok,True,True, Green, Green
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,coco_cats_en,ok,ok,True,True, 2, 2
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,coco_cats_zh,ok,ok,False,False, Yes, 1
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,coco_room_en,ok,ok,True,True, Standing, Standing
+md2_gguf_f16_cpu,md2_gguf_q4_cpu,同一独立旧GGUF，llama CPU同参数,coco_room_zh,ok,ok,True,True, The person standing in the living room is a woman., The image shows a woman standing in a living room.
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,dog_en,ok,ok,True,True,dog,dog
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,dog_zh,ok,ok,True,True,It is a white dog sitting on grass with its tongue out.,It is a white dog sitting on grass with its tongue out.
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,astronaut_en,ok,ok,True,True,An orange spacesuit with a helmet and patches.,An orange spacesuit with a NASA patch and a black helmet.
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,astronaut_zh,ok,ok,False,False,短文回答：她是周莫，周莫呢。,简短回答: 科学员，爱国人物。
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,coffee_en,ok,ok,True,True,coffee,coffee
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,coffee_zh,ok,ok,False,False,糖糖。,糖糖。
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,chelsea_en,ok,ok,True,True,cat,cat
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,chelsea_zh,ok,ok,True,True,Cat,Cat
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,rocket_en,ok,ok,True,True,rocket,rocket
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,rocket_zh,ok,ok,True,True,"A tall, white rocket with a black nose cone is mounted on a tall metal launch tower.","A tall, white rocket with a black nose cone is mounted on a tall metal launch tower."
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,camera_en,ok,ok,True,True,camera,camera
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,camera_zh,ok,ok,True,True,"He is operating a camera mounted on a tripod, pointed towards a distant object or structure.","He is operating a camera mounted on a tripod, pointed towards a distant object or structure."
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,shapes_en,ok,ok,False,False,6,6
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,shapes_zh,ok,ok,False,False,3,3
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,many_en,ok,ok,False,False,16,16
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,many_zh,ok,ok,True,True,12,12
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,ocr_en_en,ok,ok,True,True,OPEN 09:30,OPEN 09:30
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,ocr_en_zh,ok,ok,True,True,OPEN 09:30,OPEN 09:30
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,ocr_zh_en,ok,ok,False,False,今天間天,今天間天
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,ocr_zh_zh,ok,ok,False,False,天然天,天然天
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,chart_en,ok,ok,True,True,3,3
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,chart_zh,ok,ok,True,True,3,3
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,table_en,ok,ok,True,True,2,2
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,table_zh,ok,ok,True,True,2,2
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,spatial_en,ok,ok,True,True,red,red
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,spatial_zh,ok,ok,True,True,红,红
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,absent_en,ok,ok,True,True,no,no
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,absent_zh,ok,ok,False,False,图中有大象吗？回答有或没有。图中有大象吗？回答有,图中有大象吗？回答有或没有。图中有大象吗？回答有
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,detail_en,ok,ok,True,True,B7K9,B7K9
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,detail_zh,ok,ok,True,True,B7K9,B7K9
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,traffic_en,ok,ok,True,True,green,green
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,traffic_zh,ok,ok,False,False,Red,Red
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,coco_cats_en,ok,ok,True,True,2,2
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,coco_cats_zh,ok,ok,True,True,2,2
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,coco_room_en,ok,ok,True,True,standing,standing
+md31_q8_cpu,md31_q6_cpu,同3.1源，Sky同参数；仅专家量化格式变化,coco_room_zh,ok,ok,False,False,这是简短回答。,这是简短回答。
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,dog_en,ok,ok,True,True,dog,dog
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,dog_zh,ok,ok,True,True,It is a white dog sitting on grass with its tongue out.,图中是什么动物？简短回答。It is a white dog sitting on grass with its tongue out.
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,astronaut_en,ok,ok,True,True,An orange spacesuit with a helmet and patches.,An orange spacesuit with a NASA patch and a black helmet.
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,astronaut_zh,ok,ok,False,True,短文回答：她是周莫，周莫呢。,The person in the image is wearing an orange NASA spacesuit.
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,coffee_en,ok,ok,True,True,coffee,coffee
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,coffee_zh,ok,ok,False,False,糖糖。,糖糖，深煎。
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,chelsea_en,ok,ok,True,True,cat,cat
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,chelsea_zh,ok,ok,True,True,Cat,Cat
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,rocket_en,ok,ok,True,True,rocket,a rocket
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,rocket_zh,ok,ok,True,True,"A tall, white rocket with a black nose cone is mounted on a tall metal launch tower.","A tall, white rocket with a black nose cone is mounted on a tall, metal launch tower."
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,camera_en,ok,ok,True,True,camera,camera
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,camera_zh,ok,ok,True,True,"He is operating a camera mounted on a tripod, pointed towards a distant object or structure.","He is holding a camera on a tripod, looking through it while standing on a grassy field."
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,shapes_en,ok,ok,False,False,6,6
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,shapes_zh,ok,ok,False,False,3,3
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,many_en,ok,ok,False,False,16,16
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,many_zh,ok,ok,True,True,12,12
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,ocr_en_en,ok,ok,True,True,OPEN 09:30,OPEN 09:30
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,ocr_en_zh,ok,ok,True,True,OPEN 09:30,OPEN 09:30
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,ocr_zh_en,ok,ok,False,False,今天間天,今天間天
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,ocr_zh_zh,ok,ok,False,False,天然天,天然天
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,chart_en,ok,ok,True,True,3,3
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,chart_zh,ok,ok,True,True,3,3
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,table_en,ok,ok,True,True,2,2
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,table_zh,ok,ok,True,True,2,2
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,spatial_en,ok,ok,True,True,red,red
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,spatial_zh,ok,ok,True,True,红,红
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,absent_en,ok,ok,True,True,no,no
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,absent_zh,ok,ok,False,False,图中有大象吗？回答有或没有。图中有大象吗？回答有,图中有大象吗？回答有没有。图中有大象吗？回答有�
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,detail_en,ok,ok,True,True,B7K9,B7K9
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,detail_zh,ok,ok,True,True,B7K9,B7K9
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,traffic_en,ok,ok,True,True,green,green
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,traffic_zh,ok,ok,False,False,Red,黑
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,coco_cats_en,ok,ok,True,True,2,2
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,coco_cats_zh,ok,ok,True,True,2,2
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,coco_room_en,ok,ok,True,True,standing,standing
+md31_q8_cpu,md31_q4_cpu,同3.1源，Sky同参数；仅专家量化格式变化,coco_room_zh,ok,ok,False,False,这是简短回答。,这是坐着。

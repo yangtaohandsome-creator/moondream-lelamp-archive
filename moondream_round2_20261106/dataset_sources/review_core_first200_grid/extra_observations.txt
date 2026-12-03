@@ -1,0 +1,104 @@
+96|stand,look|catch,run|baseball_bat,baseball_glove,sports_ball|Pitcher/fielding player has extended glove and wide stride. Ball contact/catching and running cannot be certified from this pose alone; no invented catch success.
+97|look,throw||frisbee|Disc visible in air in front of extended release arm; throwing supported.
+98|hold,stand,look,hit||baseball_bat,baseball_glove,chair|Batter swinging through with bat; broad hitting action supported, exact ball contact not visible.
+99|hold,sit,smile||bottle,bowl,broccoli,chair,cup,dining_table,spoon|Smiling seated woman holds beer glass away from mouth.
+100|sit,work_on_computer||book,chair,clock,couch,cup,laptop,remote,tv|Man mostly behind sofa, target crop shows hands using small laptop.
+101|stand|walk|backpack,handbag,suitcase,truck|Red-shirted target stands among crowd with feet planted; walk ambiguous in this frame.
+102|hold,run||bench,sports_ball,tennis_racket|Small tennis player runs holding racket.
+103|look,jump,skateboard||skateboard|Aerial skateboard jump shown in multi-exposure/composite sequence, not a pristine single person snapshot. Keep media condition separate.
+104|sit,ride,carry||backpack,bicycle,car,handbag,traffic_light|Back-facing cyclist with large bag, riding among crowd.
+105|stand,look,raise_hand|catch|frisbee,potted_plant|Boy reaches toward incoming disc by pool; catch completion not shown. Multi-panel sequence composite should be tagged separately.
+106|hold,stand,smile|throw|car,frisbee|Woman holds disc extended in preparation, no release visible.
+107|hold,stand,look,hit||chair,clock,sports_ball,tennis_racket|Small blurred tennis serving/overhead-swing pose; broad racket hit/serve, contact not independently visible.
+108|hold,sit,look,read||book,chair,cup,umbrella|Beach chair reader looks into open book.
+109|hold,sit,talk_on_phone|lay,work_on_computer|book,chair,couch,laptop,tv|Man seated forward with phone/hand at ear. Nearby laptop is not evidence of operating it; reclined/lying not shown.
+110|hold,stand,look|walk|backpack,bus,clock,suitcase,truck,camera|Tourist holds camera to face while feet planted; camera visible although not COCO80 category.
+111|look,run||bottle,cup,fire_hydrant,traffic_light|Runner passes spraying hydrant.
+112|look,jump,skateboard||skateboard|Airborne skater over stairs with board under feet.
+113|stand,walk,look,carry||backpack,bicycle,handbag,motorcycle,suitcase,train|Backpack tourist takes step along street next to tourist train.
+114|stand,look,raise_hand|catch|frisbee|Child reaches toward green disc still above hands; no successful catch observed.
+115|hold,stand,look|throw|backpack,dog,frisbee|Woman holds two discs, one at chest and one to side; no disc release in frame.
+116|hold,stand,look,raise_hand|hit|chair,sports_ball,tennis_racket|Tennis serve preparation with ball-toss arm overhead and racket extended before strike. Exact hitting not visible.
+117|sit,ride||car,chair,dining_table,fire_hydrant,motorcycle,potted_plant,traffic_light,umbrella|Helmeted person rides motorcycle; separate wheelie rider nearby.
+118|sit,look,work_on_computer||cell_phone,chair,clock,laptop,mouse,tv|Woman at desk has hands at keyboard/controls and looks toward monitor.
+119|stand,walk||car,handbag,traffic_light|Small back-facing pedestrian steps near crosswalk.
+120|stand,run||baseball_glove|Baseball runner moving along baseline with arms/legs in stride.
+121|jump,skateboard||skateboard|Skater airborne/inverted over bowl wall, board visible.
+122|hold,stand,walk,carry||handbag,suitcase,umbrella|Target walks across striped pavement holding umbrella and bag.
+123|look,jump,raise_hand|hold,catch|frisbee|Both feet airborne and hands reaching toward disc slightly above them; secure catch/hold not yet shown.
+124|hold,stand,look|throw|frisbee|Red-shirted player holds disc at side in preparatory throwing stance, no release visible.
+125|hold,stand,look,raise_hand|hit|bench,chair,sports_ball,tennis_racket|Tennis player tosses/prepares serve before racket strike; contact not shown.
+126|sit||chair,handbag,umbrella|Small reclining beach visitor sits on lounge chair.
+127|sit,look,lay,work_on_computer|hold|book,couch,laptop,tv|Person reclines with laptop above torso/lap, looking at and using computer. Whether hands actively hold it is not clear.
+128|stand,walk,look||car,sports_ball|Target is blue-shirted background man walking by sideline, not foreground soccer child.
+129|hold,stand,look,run|jump|sports_ball,tennis_racket|White tennis player strides/lunges holding racket; both-feet airborne evidence too weak to certify jump.
+130|hold,look,jump,ski||skis|Inverted aerial skier with skis/poles, clear airborne action.
+131|hold,stand,walk,carry,use_phone||backpack,cell_phone,handbag,potted_plant,suitcase|Red-dressed pedestrian walks looking down at handheld phone/device.
+132|stand,look,jump,raise_hand|catch,run|bench,frisbee|Blue-shirted boy airborne reaching overhead; secure disc contact and running phase not visible.
+133|stand,look,throw||frisbee|Shirtless man's arm extended toward released disc visible in flight.
+134|hold,stand,look|hit|baseball_bat,baseball_glove,bench|Baseball batter holds bat behind shoulder in ready stance; not yet swinging/hitting.
+135|hold,sit,look||bicycle,bottle,bowl,chair,cup,dining_table,motorcycle,potted_plant,sports_ball,surfboard,wine_glass,camera|Seated photographer holds camera to face; other diners behind.
+136|sit,look,work_on_computer||backpack,bench,cell_phone,dining_table,handbag,laptop|Woman seated at long table with hand at laptop keyboard.
+137|stand,walk||backpack,bicycle,car,handbag,motorcycle,tie,traffic_light|White-shirted pedestrian steps across busy intersection.
+138|stand,run||car,frisbee,truck|Green-clad player runs on field, arms/legs in stride.
+139|look,skateboard|jump|skateboard|Skater with raised knee and tilted board at platform; feet/board ground separation too ambiguous to certify full jump.
+140|hold,stand,walk,carry||backpack,handbag,suitcase,train|Traveler walks along station platform pulling bag.
+141|stand,jump,raise_hand|catch|frisbee|Two players leap reaching overhead; disc/secure catch near cropped top edge is not visible enough.
+142|stand,look,throw,run||frisbee|Player's extended arm follows release toward disc visibly in flight, moving stride.
+143|hold,stand,look|hit|baseball_bat,baseball_glove|Baseball player holds bat over shoulder ready/warm-up; ball contact absent.
+144|sit,hold,drink||bowl,chair,cup,dining_table,umbrella|Street diner has cup at mouth; sitting and drinking supported beyond source sit-only label.
+145||work_on_computer|bottle,chair,couch,cup,keyboard,laptop,remote|Target is mostly cropped upper arm/torso behind laptop; hand/keyboard interaction not visible enough to determine action. Explicitly action_determinable=false for marked target, not an automatic consequence of missing source labels.
+146|hold,stand|walk|handbag,suitcase,umbrella|Airport target stands with small item/strap, feet planted rather than walking.
+147|stand,run||frisbee,umbrella|Woman on sports field running, hand near side of face; exact secondary hand action uncertain.
+148|look,jump,skateboard||bench,skateboard|Airborne skateboarder, fisheye/circular lens rendering.
+149|hold,stand,walk,carry||backpack,bus,car,handbag,suitcase,traffic_light,truck,umbrella|Pink-clad pedestrian walks with umbrella and handbag.
+150|stand,look,raise_hand|catch|frisbee|Beach player reaches for disc still distant overhead; secure catch not shown.
+151|stand,throw||frisbee,tennis_racket|Disc in flight just in front of man after low arm release; throwing visible.
+152|hold,hit||baseball_bat,baseball_glove|Batter extends bat through swing; hitting/swinging supported, exact contact not shown.
+153|sit||chair,laptop,tie|Seminar attendee seated facing presentation.
+154|sit,look,work_on_computer||book,chair,cup,laptop,mouse|Man at computer with one hand on controls and other near mouth, looking at screen.
+155|stand,walk||clock,bicycle|Blue-shirted pedestrian walks next to bicycle in crowd.
+156|stand,look,run||car,fire_hydrant,potted_plant,traffic_light,truck|Runner crosses street, both feet/legs in running stride.
+157|hold,look,jump,skateboard||backpack,skateboard|Skater airborne grabbing skateboard with hand.
+158|hold,stand,walk,carry||surfboard|Beach surfer carries board toward water.
+159|stand,walk,look|catch,run|tree|Man steps through wooded disc-golf scene with arm extended. No secure disc contact visible; walking rather than certifiable running.
+160|stand,look,throw||frisbee|Disc visibly in flight away from target after release in yard.
+161|hold,stand,look,hit||baseball_bat,baseball_glove,sports_ball|Batter follows through with bat after swing.
+162|sit||chair,cup,dining_table,handbag,surfboard|Back-facing woman seated at waterside bar, separate paddleboarder foreground.
+163|hold|work_on_computer|keyboard,laptop,cd|Only hand holding optical disc in front of laptop; keyboard use not visible, classify holding rather than force computer-operation label.
+164|stand,walk,ski||car,handbag,skis,traffic_light|Black-clad skier moves on snowy street with skis/poles.
+165|stand,look,run||sports_ball|Black/yellow football player runs while tracking ball.
+166|look,jump,skateboard||car,skateboard,truck|Airborne skater, skateboard separated from ground beneath feet.
+167|hold,stand,carry|look|backpack,bus,handbag,suitcase|Uniformed woman carries shopping bag by bus, viewed from rear; specific gaze not clear.
+168|stand,look,raise_hand|jump,catch|frisbee|Person reaches overhead for disc above hand; legs hidden in tall grass, no secure catch or airborne feet certified.
+169|hold,stand,look|throw|frisbee|Child holds blue disc beside body in preparation, not released.
+170|hold,stand,look,hit||car,handbag,sports_ball,tennis_racket|Child swings racket toward nearby ball in multi-panel tennis collage; keep media condition separate.
+171|sit,ride,look||backpack,chair,handbag,laptop,train|Seated passenger visible through strongly reflected/blurred train window.
+172|stand,walk||backpack,bicycle,clock,handbag,tie,umbrella|Back-facing man walks up station/urban steps.
+173|look,run||bench,car,frisbee|Blue-shirted player runs tracking disc in front.
+174|stand,look,jump,skateboard||skateboard|Skateboarding sequence composite shows jump over curb; repeated same person are not independent people/samples.
+175|stand,walk,carry|hold|car,handbag,traffic_light,truck,umbrella|Rainy street pedestrian partly hidden behind pole, walking with bag; exact hand-held object obscured.
+176|hold,stand,look|hit|sports_ball,tennis_racket,umbrella|Child holds racket across body in ready position as ball approaches; hit/contact not visible.
+177|hold,sit,look||book,chair,dining_table,handbag,potted_plant,vase,laptop|Woman seated holding stack of books/papers above laptop; gaze sideways rather than reading.
+178|stand,snowboard|walk|skis,snowboard|Person stands sideways on snowboard, not clearly walking with fixed board.
+179|stand,look,run||road|Back-facing runner in black among road-race participants.
+180|look,jump,snowboard||snowboard|Snowboarder airborne off snow lip.
+181|hold,stand,walk,look,carry||handbag,suitcase|Worker carries/pulls luggage down store aisle.
+182|hold,stand,look|hit|baseball_bat,baseball_glove,sports_ball|Batter extends bat in bunt/ready position as pitch approaches; precise contact uncertain.
+183|sit,look|hold|backpack,book,bottle,chair,couch,cup,dog,handbag,potted_plant,vase|Man sits leaning forward on couch, nearby dog; exact held object unclear in lap.
+184|stand,walk||backpack,bicycle,handbag,suitcase|Man walks along bridge beside river.
+185|hold,stand,run||bus,truck|Helmeted soldier/security person runs while holding long weapon. Weapon is visible but outside COCO80 object list.
+186|stand,look,jump,skateboard||bicycle,skateboard|Skater performs small elevated/twisting board move on sidewalk, arms raised for balance.
+187|hold,stand,walk,carry||bus,car,suitcase,traffic_light,truck|White-clad pedestrian walks carrying/pulling luggage through street crowd.
+188|hold,stand,look,raise_hand|hit|backpack,bench,sports_ball,tennis_racket|Woman tosses ball and prepares overhead serve; no racket contact yet.
+189|work_on_computer|sit|cup,dining_table,donut,keyboard,laptop|Close hands over laptop keyboard; full seated posture not visible in crop, computer interaction more supportable than whole-body sit label.
+190|hold,stand,walk,ski||bus,skis|Skier steps with poles on snow, skis beneath feet.
+191|stand,look,run||frisbee|Field player runs looking to side.
+192|look,jump,skateboard||backpack,bicycle,skateboard|Skater airborne at sunset, board separated from ground.
+193|hold,stand,carry,look|walk|bicycle,bus,car,clock,handbag,motorcycle,suitcase,traffic_light,truck|Masked woman stands checking hand-held item/bag, feet planted; walk not evident.
+194|hold,stand,look,hit||sports_ball,tennis_racket|Tennis overhead serve/swing with racket in motion; broad hit/serve, exact contact not independently visible.
+195|hold,sit||book,chair,couch,remote|Person reclines on chair/sofa holding reading material; specific reading gaze not certified.
+196|stand|walk|banana,truck|Tiny child largely occluded by tree; leg stride/walking not observable.
+197|stand,look,run||frisbee|Barefoot field player running/tracking action.
+198|hold,look,jump,snowboard||snowboard|Airborne snowboarder holds/grabs board.
+199|hold,stand,walk,carry||car,surfboard|Surfers walk carrying boards; photo has visible border/framed presentation, tag media condition.

@@ -1,0 +1,3192 @@
+[
+  {
+    "video_id": "6ALEL",
+    "selection_action": "Someone is dressing",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "dress"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "raise_hand",
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "dress",
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "dress",
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "dress",
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Red/pink outer garment is being put on/adjusted, then worn. Broad dressing, not evidence for a specific coat category.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_12.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.370798+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "49QXY",
+    "selection_action": "Someone is undressing",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "undress"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "undress",
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Plaid shirt is worn at frame0 and removed by frame1; later shirtless standing. Do not label every shirtless frame as undressing.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_12.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.370826+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "U5CDS",
+    "selection_action": "Someone is going from standing to sitting",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "sit_down"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Standing at table becomes seated on stool between frames2/3.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_12.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.370840+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "U6KQ7",
+    "selection_action": "Someone is standing up from somewhere",
+    "sequence_target_visible": null,
+    "target_visibility_status": "ambiguous_or_insufficient",
+    "sequence_observed_actions": [
+      "stand",
+      "walk"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "walk"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "walk"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Main black-shirted person is already standing in frame0 and walks to doorway. Other people partly occluded; sit-to-stand transition not clearly sampled.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_12.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.370851+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "DPBID",
+    "selection_action": "Fixing their hair",
+    "sequence_target_visible": null,
+    "target_visibility_status": "ambiguous_or_insufficient",
+    "sequence_observed_actions": [
+      "sit",
+      "read",
+      "hand_near_face"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "sit",
+          "read"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "sit",
+          "read"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "sit",
+          "hand_near_face"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "sit",
+          "read"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "sit",
+          "read"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Seated person with book/paper, hand briefly near temple/eyeglasses. Cannot distinguish hair-fixing from touching glasses at this scale.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_13.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.370863+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "VWFJA",
+    "selection_action": "Talking on a phone/camera",
+    "sequence_target_visible": null,
+    "target_visibility_status": "ambiguous_or_insufficient",
+    "sequence_observed_actions": [
+      "stand",
+      "open_refrigerator"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand",
+          "open_refrigerator"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand",
+          "open_refrigerator"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand",
+          "open_refrigerator"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand",
+          "open_refrigerator"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand",
+          "open_refrigerator"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Dark hooded person opens refrigerator. Phone/talking is not visually distinguishable in sampled frames; do not infer from annotation.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_13.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.370872+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "ODM20",
+    "selection_action": "Drinking from a cup/glass/bottle",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "drink"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "sit",
+          "drink"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "sit",
+          "drink"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "sit",
+          "drink"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "sit",
+          "drink"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "sit",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Red mug clearly at mouth in frames0-3, lowered at4.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_13.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.370883+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "C9HLB",
+    "selection_action": "Working/Playing on a laptop",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "work_on_computer"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "sit",
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "sit",
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "sit",
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "sit",
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "sit",
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Laptop on lap with hands at keyboard and gaze at screen throughout.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_13.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.370923+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "1TAMK",
+    "selection_action": "Someone is running somewhere",
+    "sequence_target_visible": null,
+    "target_visibility_status": "ambiguous_or_insufficient",
+    "sequence_observed_actions": [
+      "hold",
+      "stand"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "First2 frames empty doorway; then close upper body holding broom. Legs/gait not visible, so running cannot be certified from these samples.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_14.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.370933+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "N30A9",
+    "selection_action": "Washing their hands",
+    "sequence_target_visible": null,
+    "target_visibility_status": "ambiguous_or_insufficient",
+    "sequence_observed_actions": [
+      "stand",
+      "bend",
+      "sink_interaction"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand",
+          "sink_interaction"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand",
+          "sink_interaction"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "bend",
+          "sink_interaction"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand",
+          "sink_interaction"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Person at sink, hands mostly hidden; could be washing hands/face/objects. Source-specific handwashing lacks clear hand/water detail.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_14.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.370942+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "MSCYV",
+    "selection_action": "Someone is awakening somewhere",
+    "sequence_target_visible": null,
+    "target_visibility_status": "ambiguous_or_insufficient",
+    "sequence_observed_actions": [
+      "sit",
+      "recline"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "sit",
+          "recline"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "sit",
+          "recline"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "sit",
+          "recline"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Reclined chair posture changes toward upright; actual sleep/awakening is not visually established.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_14.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.370951+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "GT43R",
+    "selection_action": "Someone is sneezing",
+    "sequence_target_visible": null,
+    "target_visibility_status": "ambiguous_or_insufficient",
+    "sequence_observed_actions": [
+      "stand",
+      "hand_near_face"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand",
+          "hand_near_face"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand",
+          "hand_near_face"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Face/arm covering movement by sink could be sneeze, cough or wiping. Exact sneeze not identifiable from sparse stills.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_14.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.370962+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "LU3SU",
+    "selection_action": "Someone is dressing",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "dress"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand",
+          "dress"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand",
+          "dress"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Lifts black long-sleeved outer garment and inserts arms. Broad dressing; do not require coat label.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_15.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.370970+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "X6B0P",
+    "selection_action": "Someone is undressing",
+    "sequence_target_visible": false,
+    "target_visibility_status": "not_visible_in_sample",
+    "sequence_observed_actions": [
+      "stand",
+      "bend",
+      "hold",
+      "sit"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "bend",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "sit",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "sit",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Already shirtless at first sampled frame; bends to pick up gray clothing and sits holding it. No clothing removal shown in this five-frame subset.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_15.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.370982+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "E51QT",
+    "selection_action": "Someone is going from standing to sitting",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "sit_down"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "lay"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "lay"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Red-shirted person appears standing then sits on couch and reclines; another person already reclines.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_15.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.370992+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "D2VU8",
+    "selection_action": "Someone is standing up from somewhere",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "stand_up"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand_up"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Woman seated on couch rises between1/2 then stands/turns.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_15.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371009+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "QX89T",
+    "selection_action": "Fixing their hair",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "fix_hair"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "sit",
+          "touch_head"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "sit",
+          "touch_head"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "sit",
+          "touch_head"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "sit",
+          "touch_head"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "sit",
+          "touch_head"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Seated facing mirror repeatedly places hands on/behind hair; hair adjustment visible. Not rubbing eyes.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_16.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371018+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "HC5JH",
+    "selection_action": "Talking on a phone/camera",
+    "sequence_target_visible": null,
+    "target_visibility_status": "ambiguous_or_insufficient",
+    "sequence_observed_actions": [
+      "stand",
+      "hold"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Person by glass doors holds small item around torso; exact phone/camera talking cannot be certified, including possible offscreen partner.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_16.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371026+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "6YGBD",
+    "selection_action": "Drinking from a cup/glass/bottle",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "drink"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "sit",
+          "drink"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "sit",
+          "drink"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "sit",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "sit",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "sit",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Glass at mouth in0/1, lowered while looking toward laptop2-4.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_16.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371034+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "MUAR4",
+    "selection_action": "Working/Playing on a laptop",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "work_on_computer"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "sit",
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "sit",
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "sit",
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "sit",
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "sit",
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Seated at desk with hands extended toward keyboard/screens. Computer use clear; laptop versus desktop must not be over-specified.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_16.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371045+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "QXEWB",
+    "selection_action": "Someone is running somewhere",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "run",
+      "bend"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "walk"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "run"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "run"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "run"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Person bends by low table then moves away with bent arms and running posture across samples. Sparse frames still limit cadence evidence.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_17.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371055+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "ZNH10",
+    "selection_action": "Washing their hands",
+    "sequence_target_visible": false,
+    "target_visibility_status": "not_visible_in_sample",
+    "sequence_observed_actions": [
+      "lay"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "lay"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "lay"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "lay"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "lay"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "lay"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "All5 frames show person lying on bed under/next to cloth. No sink or handwashing; sampled source target is unsupported.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_17.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371063+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "80E3X",
+    "selection_action": "Someone is awakening somewhere",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "wake_up",
+      "sit_up"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "lay"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "lay",
+          "raise_hand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "sit_up"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Under blanket on bed, moves from lying to sitting on bed edge. Operational observable meaning is getting up from rest, not proof of prior sleep state.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_17.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371071+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "IJZI1",
+    "selection_action": "Someone is sneezing",
+    "sequence_target_visible": null,
+    "target_visibility_status": "ambiguous_or_insufficient",
+    "sequence_observed_actions": [
+      "stand",
+      "hold",
+      "hand_near_face",
+      "bend"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand",
+          "hand_near_face"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "White tissue near nose at1, later lowered/bending. Sneeze versus nose wiping/blowing cannot be distinguished.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_17.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371081+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "WZDXS",
+    "selection_action": "Someone is dressing",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "dress"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand",
+          "raise_hand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand",
+          "dress"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand",
+          "dress"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Black outer garment goes over red shirt and is worn by2 onward. Broad dress; no need to call it a coat.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_18.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371090+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "95HQC",
+    "selection_action": "Someone is undressing",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "undress"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand",
+          "undress"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand",
+          "undress"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand",
+          "undress"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Dark T-shirt lifted over head across1-3, removed by4.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_18.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371101+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "YQ2M5",
+    "selection_action": "Someone is going from standing to sitting",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "sit_down"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Person on stairs lowers to sit on step by3/4.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_18.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371111+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "STYTN",
+    "selection_action": "Someone is standing up from somewhere",
+    "sequence_target_visible": null,
+    "target_visibility_status": "ambiguous_or_insufficient",
+    "sequence_observed_actions": [
+      "sit",
+      "get_up_from_floor"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "get_up_from_floor"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Person seated on floor begins pushing up; last2 frames no person in view. Completed standing not visible; cannot certify stand_up.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_18.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371120+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "Q7RK6",
+    "selection_action": "Fixing their hair",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "fix_hair"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand",
+          "touch_head"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand",
+          "hand_near_face"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "At2 hand reaches hair/head before lowering. Supports touching/fixing hair, but precise grooming motion weak and no eye-rubbing evidence.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_19.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371128+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "V5XKZ",
+    "selection_action": "Talking on a phone/camera",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "talk_on_phone"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand",
+          "talk_on_phone"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand",
+          "talk_on_phone"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand",
+          "talk_on_phone"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand",
+          "talk_on_phone"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand",
+          "hand_near_face"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Device held at ear in first4 frames, on staircase.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_19.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371135+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "SR8IK",
+    "selection_action": "Drinking from a cup/glass/bottle",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "drink"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "sit",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "sit",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "sit",
+          "drink"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "sit",
+          "drink"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "sit",
+          "drink"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Small seated person brings cup to mouth. Also inspected original SR8IK_03.jpg to verify cup/mouth relation; not just hand-near-face.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_19.jpg",
+    "additional_review_artifacts": [
+      "/media/yangyue/新加卷/moondream_round2_20261106/images/charades/SR8IK_03.jpg"
+    ],
+    "reviewed_at": "2026-11-06T10:33:15.371143+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "VDK6L",
+    "selection_action": "Working/Playing on a laptop",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "work_on_computer"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "sit",
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "sit",
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "sit",
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "sit",
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "sit",
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Seated woman works on laptop in lap; separate standing man looks at handheld item. Attribute computer action to seated woman.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_19.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371152+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "VS2RI",
+    "selection_action": "Someone is running somewhere",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "run"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand",
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "run"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "run"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "run"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Boy leaves window/couch area with running posture and bent arms by2-4.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_20.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371163+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "ORD96",
+    "selection_action": "Washing their hands",
+    "sequence_target_visible": null,
+    "target_visibility_status": "ambiguous_or_insufficient",
+    "sequence_observed_actions": [
+      "sink_interaction",
+      "stand"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand",
+          "sink_interaction"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand",
+          "sink_interaction"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand",
+          "sink_interaction"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand",
+          "sink_interaction"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand",
+          "sink_interaction"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Hands reach basin near metal dishes and bowls. Exact washing hands versus handling dishes ambiguous at sheet scale.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_20.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371171+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "KKONU",
+    "selection_action": "Someone is awakening somewhere",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "wake_up",
+      "sit_up"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "lay",
+          "raise_hand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "lay"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "sit_up"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Person under blanket raises arm then sits up. Treat awakening as visible get-up-from-rest proxy, not mental-state claim.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_20.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371181+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "974TA",
+    "selection_action": "Someone is sneezing",
+    "sequence_target_visible": null,
+    "target_visibility_status": "ambiguous_or_insufficient",
+    "sequence_observed_actions": [
+      "stand",
+      "hold",
+      "hand_near_face"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand",
+          "hand_near_face"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand",
+          "raise_hand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand",
+          "hand_near_face"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Hand/arm moves near face while holding item by cabinet. Sneeze cannot be distinguished from ordinary face movement.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_20.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371189+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "QOYH2",
+    "selection_action": "Someone is dressing",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "dress"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand",
+          "dress"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand",
+          "dress"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand",
+          "dress"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Blue outer garment fitted over shirt; adjusts sleeves/front. Broad dressing.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_21.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371202+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "RYDUK",
+    "selection_action": "Someone is undressing",
+    "sequence_target_visible": false,
+    "target_visibility_status": "not_visible_in_sample",
+    "sequence_observed_actions": [
+      "stand",
+      "hold",
+      "bend"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "bend",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Dark purple top remains on in all5 frames; gray cloth already held at first and put away. No visible undressing event sampled.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_21.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371210+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "EYZXC",
+    "selection_action": "Someone is going from standing to sitting",
+    "sequence_target_visible": null,
+    "target_visibility_status": "ambiguous_or_insufficient",
+    "sequence_observed_actions": [
+      "stand",
+      "hold"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Torso/lower-body partly cropped while handling patterned cloth by chair. No clear end seated posture; sit-down direction cannot be verified.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_21.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371219+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "6BXG4",
+    "selection_action": "Someone is standing up from somewhere",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "stand_up"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "sit",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "sit",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand_up",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Seated man holding mug rises between1/2 and walks toward sink.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_21.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371229+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "2CJC9",
+    "selection_action": "Fixing their hair",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "fix_hair"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand",
+          "touch_head"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand",
+          "touch_head"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Facing mirror, hand on top of hair at2/3. Reflection is not a second person.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_22.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371239+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "TWZA4",
+    "selection_action": "Talking on a phone/camera",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "talk_on_phone"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand",
+          "use_phone"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand",
+          "use_phone"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand",
+          "talk_on_phone"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand",
+          "talk_on_phone"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand",
+          "talk_on_phone"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Looks at phone0/1, raises phone to ear by2-4.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_22.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371248+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "1WWJZ",
+    "selection_action": "Drinking from a cup/glass/bottle",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "drink"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand",
+          "drink"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Cup raised to mouth at2 in kitchen, then lowered.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_22.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371256+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "S591U",
+    "selection_action": "Working/Playing on a laptop",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "work_on_computer"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "sit",
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "sit",
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Seated on bed with dark laptop/keyboard in lap, hands working and gaze down at1/3. At other samples looking away or hand repositioning, do not force frame labels.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_22.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371264+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "75HWR",
+    "selection_action": "Someone is running somewhere",
+    "sequence_target_visible": null,
+    "target_visibility_status": "ambiguous_or_insufficient",
+    "sequence_observed_actions": [
+      "walk",
+      "carry"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "walk",
+          "carry"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "walk",
+          "carry"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "walk",
+          "carry"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Man crosses room carrying tray. Sparse views do not distinguish fast walking from running; woman stays looking at phone.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_23.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371276+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "RCA3E",
+    "selection_action": "Washing their hands",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "wash_hands"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "wash_hands"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "wash_hands"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "wash_hands"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "wash_hands"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Close hands under running tap, rubbing/rinsing sequence clear; torso sometimes cropped.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_23.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371286+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "K801K",
+    "selection_action": "Someone is awakening somewhere",
+    "sequence_target_visible": null,
+    "target_visibility_status": "ambiguous_or_insufficient",
+    "sequence_observed_actions": [
+      "lay"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "lay"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "lay"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "lay"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "lay",
+          "hand_near_face"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "lay",
+          "hand_near_face"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Person remains lying on couch all5; slight hand/head movement does not establish awakening.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_23.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371294+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "R55C1",
+    "selection_action": "Someone is sneezing",
+    "sequence_target_visible": null,
+    "target_visibility_status": "ambiguous_or_insufficient",
+    "sequence_observed_actions": [
+      "sit",
+      "hand_near_face"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "sit",
+          "hand_near_face"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "sit",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "sit",
+          "hand_near_face"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "sit",
+          "hand_near_face"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Seated at table with tissue/hand near nose/mouth intermittently; sneeze versus wiping/blowing nose ambiguous without denser motion/audio.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_23.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371301+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "YJQO3",
+    "selection_action": "Someone is dressing",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "dress",
+      "adjust_tie"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand",
+          "adjust_tie"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand",
+          "adjust_tie"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand",
+          "adjust_tie"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand",
+          "adjust_tie"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand",
+          "adjust_tie"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Already wearing shirt, adjusting/tying necktie through sequence. Broad getting dressed supported; not putting on shirt or coat.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_24.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371311+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "S3FY2",
+    "selection_action": "Someone is undressing",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "undress"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand",
+          "raise_hand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand",
+          "undress"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand",
+          "undress"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Light overshirt present1/2, removed to reveal red/black sleeveless top3/4. Do not use green cloth held overhead as proof of shirt removal in frame0.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_24.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371319+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "4Y8FU",
+    "selection_action": "Someone is going from standing to sitting",
+    "sequence_target_visible": true,
+    "target_visibility_status": "visible",
+    "sequence_observed_actions": [
+      "sit_down"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "kneel"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "sit",
+          "raise_hand"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Man standing by bed climbs/kneels then settles sitting on bed3/4.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_24.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371327+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  },
+  {
+    "video_id": "BDNMB",
+    "selection_action": "Someone is standing up from somewhere",
+    "sequence_target_visible": false,
+    "target_visibility_status": "not_visible_in_sample",
+    "sequence_observed_actions": [
+      "stand",
+      "hold"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": "Visible posture only; source clip label not inherited."
+      }
+    ],
+    "notes": "Child already standing holding box throughout; no seated-to-standing transition in five sampled images.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_24.jpg",
+    "additional_review_artifacts": [],
+    "reviewed_at": "2026-11-06T10:33:15.371337+00:00",
+    "review_scope": "Five ordered sampled frames only; no audio, continuous video, or model answers inspected."
+  }
+]

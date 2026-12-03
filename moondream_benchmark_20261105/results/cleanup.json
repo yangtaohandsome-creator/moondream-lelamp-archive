@@ -1,0 +1,17 @@
+{
+  "at": 1793908237.8988152,
+  "state": "complete",
+  "owned_pipeline_pids_exited": [
+    278977,
+    278983,
+    279251,
+    294382,
+    294708,
+    281980
+  ],
+  "remaining_benchmark_model_processes": [],
+  "original_9b_reused_without_redownload": true,
+  "weights_exports_and_reports_retained": true,
+  "production_defaults_changed": false,
+  "temporary_inhibitor_note": "Original pipeline inhibitor exited. The bounded finalization inhibitor is released automatically when this command returns."
+}

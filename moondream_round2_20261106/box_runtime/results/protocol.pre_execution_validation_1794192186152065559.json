@@ -1,0 +1,209 @@
+{
+  "version": 2,
+  "manifest_sha256": "647c0888018ec7806750df65a987d497172c794196cae56a5b3989dbb7abf683",
+  "predicate_manifest_sha256": "bad1d7eae21b9bf425a3abfd3897c0d16d2065003843beb04f77208526e6e1f2",
+  "ontology_sha256": "933a50d24d41c7cb9fb26ff6f96607ff6be0e7c5830320dfe486f9c526fe8355",
+  "core_dev_scenes": 80,
+  "core_test_scenes": 320,
+  "core_errata_sha256": "ab23b770ca45c6b9f0a03d4a3b13818abcca38248b6af706de00ded8607e63d5",
+  "disputed_dev_questions_excluded": [],
+  "test_errata_policy": "primary sealed test unchanged; independent root sensitivity excludes disputed question IDs",
+  "reviewed_predicate_dev_n": 51,
+  "reviewed_predicate_test_n": 109,
+  "candidates": [
+    {
+      "id": "box_md2_legacy_f16_cpu_12g",
+      "engine": "box_llama",
+      "quant": "f16",
+      "profile": "cpu",
+      "threads": 6,
+      "memory_gib": 12,
+      "cohort": "legacy Moondream2 GGUF; distinct base from April/June native 2B"
+    },
+    {
+      "id": "box_md2_legacy_f16_amd-vulkan_12g",
+      "engine": "box_llama",
+      "quant": "f16",
+      "profile": "amd-vulkan",
+      "threads": 6,
+      "memory_gib": 12,
+      "cohort": "legacy Moondream2 GGUF; distinct base from April/June native 2B"
+    },
+    {
+      "id": "box_md2_legacy_q8_cpu_12g",
+      "engine": "box_llama",
+      "quant": "q8",
+      "profile": "cpu",
+      "threads": 6,
+      "memory_gib": 12,
+      "cohort": "legacy Moondream2 GGUF; distinct base from April/June native 2B"
+    },
+    {
+      "id": "box_md2_legacy_q8_amd-vulkan_12g",
+      "engine": "box_llama",
+      "quant": "q8",
+      "profile": "amd-vulkan",
+      "threads": 6,
+      "memory_gib": 12,
+      "cohort": "legacy Moondream2 GGUF; distinct base from April/June native 2B"
+    },
+    {
+      "id": "box_md2_legacy_q4_cpu_12g",
+      "engine": "box_llama",
+      "quant": "q4",
+      "profile": "cpu",
+      "threads": 6,
+      "memory_gib": 12,
+      "cohort": "legacy Moondream2 GGUF; distinct base from April/June native 2B"
+    },
+    {
+      "id": "box_md2_legacy_q4_amd-vulkan_12g",
+      "engine": "box_llama",
+      "quant": "q4",
+      "profile": "amd-vulkan",
+      "threads": 6,
+      "memory_gib": 12,
+      "cohort": "legacy Moondream2 GGUF; distinct base from April/June native 2B"
+    },
+    {
+      "id": "box_md31_q4_cpu_12g",
+      "engine": "box_sky",
+      "file": "moondream3.1-q4k.gguf",
+      "profile": "cpu",
+      "threads": 6,
+      "memory_gib": 12
+    },
+    {
+      "id": "box_md31_q4_amd-vulkan_12g",
+      "engine": "box_sky",
+      "file": "moondream3.1-q4k.gguf",
+      "profile": "amd-vulkan",
+      "threads": 6,
+      "memory_gib": 12
+    },
+    {
+      "id": "box_md31_q6_cpu_12g",
+      "engine": "box_sky",
+      "file": "moondream3.1-q6k.gguf",
+      "profile": "cpu",
+      "threads": 6,
+      "memory_gib": 12
+    },
+    {
+      "id": "box_md31_q6_amd-vulkan_12g",
+      "engine": "box_sky",
+      "file": "moondream3.1-q6k.gguf",
+      "profile": "amd-vulkan",
+      "threads": 6,
+      "memory_gib": 12
+    },
+    {
+      "id": "box_md31_q8_cpu_12g",
+      "engine": "box_sky",
+      "file": "moondream3.1-q8_0.gguf",
+      "profile": "cpu",
+      "threads": 6,
+      "memory_gib": 12
+    },
+    {
+      "id": "box_md31_q8_amd-vulkan_12g",
+      "engine": "box_sky",
+      "file": "moondream3.1-q8_0.gguf",
+      "profile": "amd-vulkan",
+      "threads": 6,
+      "memory_gib": 12
+    },
+    {
+      "id": "box_native_int8_cpu_12g",
+      "engine": "box_native",
+      "key": "int8",
+      "profile": "cpu",
+      "threads": 6,
+      "memory_gib": 12
+    },
+    {
+      "id": "box_native_md2_apr_cpu_12g",
+      "engine": "box_native",
+      "key": "md2_apr",
+      "profile": "cpu",
+      "threads": 6,
+      "memory_gib": 12
+    },
+    {
+      "id": "box_native_md2_jun_cpu_12g",
+      "engine": "box_native",
+      "key": "md2_jun",
+      "profile": "cpu",
+      "threads": 6,
+      "memory_gib": 12
+    },
+    {
+      "id": "box_native_md2_apr_qat4_cpu_12g",
+      "engine": "box_native",
+      "key": "md2_apr_qat4",
+      "profile": "cpu",
+      "threads": 6,
+      "memory_gib": 12
+    },
+    {
+      "id": "box_native_md2_apr_ptq4_cpu_12g",
+      "engine": "box_native",
+      "key": "md2_apr_ptq4",
+      "profile": "cpu",
+      "threads": 6,
+      "memory_gib": 12
+    },
+    {
+      "id": "box_native_md2_apr_ptq8_cpu_12g",
+      "engine": "box_native",
+      "key": "md2_apr_ptq8",
+      "profile": "cpu",
+      "threads": 6,
+      "memory_gib": 12
+    }
+  ],
+  "screen_scenes": 30,
+  "prune_latency": {
+    "minimum_fresh_samples": 5,
+    "median_over_s": 30
+  },
+  "sampling": "seeded hash order, round robin by source dataset/person-area stratum; add reviewed predicates with both truth states",
+  "thread_trials": [
+    2,
+    4,
+    6,
+    8,
+    12
+  ],
+  "ubatch_trials": [
+    64,
+    128,
+    256
+  ],
+  "output_caps": [
+    8,
+    16,
+    32,
+    48
+  ],
+  "input_strategies": [
+    "full378",
+    "full756",
+    "actual_HOG_detector_on_original_up_to756_then_ROI378_max4_people_for_global_actions"
+  ],
+  "selection": "reviewed positive+negative binary-action both-class macro-F1; coverage>=80%; five-point F1/open-action-recall and FPR constraints; balanced F1/sqrt(seconds); positive-only core F1 is never selection accuracy",
+  "fresh_speed": {
+    "independent_images": 30,
+    "repeats_each": 5,
+    "warmup": true
+  },
+  "continuous_public_video_wall_seconds_per_candidate": 1800,
+  "memory_gib": [
+    12,
+    10
+  ],
+  "device_policy": "no NVIDIA; CPU or AMD-only RADV UUID; CPU+DRM resident conservative sampled memory watchdog",
+  "test_seal": "test320 is run only after dev80 selection and winners.freeze.json",
+  "scorer_sha256": "ed51868dd295c70334a442b54799318f1b932fd82b51893d35e95c87d3614acc",
+  "controller_sha256": "fa9b39743232de71155f7e655d230cf0d3f6a31577c91ce5fb736f971341bc74"
+}

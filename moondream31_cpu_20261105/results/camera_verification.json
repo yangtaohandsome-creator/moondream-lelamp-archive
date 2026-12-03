@@ -1,0 +1,26 @@
+{
+  "at": "2026-11-06T10:59:18+0800",
+  "unit_tests": 9,
+  "public_dog_model_ids": [
+    "md2_apr_cpu",
+    "md2_apr_ptq4_cuda",
+    "md2_apr_qat4_cpu",
+    "md2_apr_qat4_cuda",
+    "md2_gguf_q8_cuda",
+    "md31_original_cpu",
+    "md31_q4_cpu",
+    "md31_q6_cpu"
+  ],
+  "all_smoke_answers_dog": true,
+  "cache_reuse": true,
+  "changed_image_reencoded": true,
+  "masked_cuda_failed_without_fallback": true,
+  "files": {
+    "camera_app.py": "ee1b723967651309c1fd27cc21ae7d1987d051ddb53336034727667f6c5f61a7",
+    "camera_models.py": "020cbd850916ebb44a346701e2f7e522d3287341ccdba67098cf5796646e794f",
+    "camera_inference.py": "3a4d1cd51e4110ce7a9e708bc06e70242144901ef35746900e5e4e3f92f6683a",
+    "camera_model_worker.py": "ff7e91ab7d78841ffd615f6e703111b12cc600ed1ec01419c8f027396b2b2a7d",
+    "camera_runtime/adapters.py": "1ee3f236fbaad8325a19d29d891ab45203f263620c78db713254325a710fd29f",
+    "camera_runtime/native_worker.py": "c72616cd2bded6337305d01ea8c90a747a0b3e7eb11d7e499147433e2e708385"
+  }
+}

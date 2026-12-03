@@ -1,0 +1,912 @@
+{
+  "at": 1794008492.5641346,
+  "models_reused_no_duplicate_download": true,
+  "first_round_root": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105",
+  "data_root": "/media/yangyue/新加卷/moondream_round2_20261106",
+  "fingerprints": {
+    "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/APPROVED_PLAN.txt": "b72c388ff826fcaf772056eccc083affcb12be66813fbbd2150977f9d652b06b",
+    "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/results/manifest.json": "81eebed5c33246605ae0616a5d57207d46137d14abe93e716f0eab1a4728a7f1",
+    "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/results/asset_integrity_end.json": "ead39e534b5e29e8d3192fbbdd89c404a3dc722ba71e972df6ff13d4ccbb5d8c",
+    "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/runtime/adapters.py": "27637ddca97de7198f88fc8d8fc4c30a806eadc744afcd3a4cbc49278a2e1ef5",
+    "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/runtime/native_worker.py": "3f49eb63a810bc56e19dee094deae18925d1dde64c8a7734d923b11ff98bee7f",
+    "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/runner.py": "400652b6c7b487f1e620bee39a261b40c07987d2fd146713aaf9e46429304c9c",
+    "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/pipeline.py": "377d03147648f1a42fa08cc2dd7fdec79c8662a6ee33064f22cceb73b84a4bca"
+  },
+  "matrix_plan": "13 configurations; actual runnable matrix frozen after 3-question per-config smoke",
+  "decode": {
+    "temperature": 0,
+    "reasoning": false,
+    "default_max_tokens": 48,
+    "objects_max_tokens": 64
+  },
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "platform": "Linux-7.0.0-42-generic-x86_64-with-glibc2.39",
+  "independent_scoring": "Published source annotations retained; primary reviewed answers use separate assistant visual audit; no new human label claim",
+  "simulation": "32GiB physical host, process tree10/12GiB + no swap; AMD driver page accounting audited separately; not identical to real16GiB hardware",
+  "continuations": [
+    {
+      "at": 1794189731.8372445,
+      "reason": "User resumed 2026-11-09; core completed while agents unavailable, boundary annotation freeze pending",
+      "fingerprints": {
+        "runner.py": "f35c87f245eb1b3c524265f840af12be15c395ed3034d7c0e9608b6de377f730",
+        "runtime/native_worker.py": "5b1fc96ce2d062402312c0c39df50ac66611bcd97b07131183364a658896647b",
+        "pipeline.py": "5fc62c252e033b5f523566d4a9cd84855ccd9e0c6f0b9c33eb4f151c5581b991",
+        "process_cleanup.py": "7cb6369085fd348d0fb407bb752d9b9ce8e2b60276d656a7943fa9bf0c91090c",
+        "finalize_round2.py": "ec1b950afca5e6b5b5c677324778ea4faf885fa1c1ac69c593c900fd3a208cf4",
+        "report_analysis.py": "2e77b66cb9813d429a571c660040269bc4500882d25b4286306591f0d3203723",
+        "temporal_fusion.py": "c3c480452de97d37b727e0a60d2f06a0bad708c4194a4e933dbc88250070f1f1"
+      }
+    },
+    {
+      "at": 1794191393.982666,
+      "reason": "Finalized immutable boundary880 and temporal971, validated guarded box controller, root completed interrupted agent code; numeric model kernels unchanged",
+      "fingerprints": {
+        "runner.py": "585477f76ca1bfc4d742480a1238892bcd1b46bc256b197277c5f9d2f8805d49",
+        "runtime/adapters.py": "27637ddca97de7198f88fc8d8fc4c30a806eadc744afcd3a4cbc49278a2e1ef5",
+        "runtime/native_worker.py": "5b1fc96ce2d062402312c0c39df50ac66611bcd97b07131183364a658896647b",
+        "pipeline.py": "5fc62c252e033b5f523566d4a9cd84855ccd9e0c6f0b9c33eb4f151c5581b991",
+        "process_cleanup.py": "7cb6369085fd348d0fb407bb752d9b9ce8e2b60276d656a7943fa9bf0c91090c",
+        "finalize_round2.py": "98cce4d99dd73ab813faef412653a39b5bf2b3261a2f7f7d806441b617b461e5",
+        "report_analysis.py": "db39ff38134b0a35fc16ce72268040fd3a125c74341ee381faa2105a5bb31a77",
+        "box_report.py": "576f9f578a05fde6e68a435ac3701b318dad5a0dbfd089277c74fdffc8e323b5",
+        "temporal_fusion.py": "c3c480452de97d37b727e0a60d2f06a0bad708c4194a4e933dbc88250070f1f1",
+        "evaluation/score.py": "71a015b7bd0fdebdfab833e28f177ac959771935c01d4d41ac2c6636ca506113",
+        "box_runtime/benchmark_box.py": "9ac95b3b99404f9c50ea144db4e253ab8cf1f9b101adc9c839e9224d11ef903b",
+        "box_runtime/box_run.py": "b124906a4d7462ce24dd989ba1ea52bafdc07032f51da79df5a68e03badd0fe2",
+        "box_runtime/engines.py": "ed3d76d234cf7ab365fe5ffd69ff8a80b2de7897f51bb97dee53b48aad33d644"
+      },
+      "unit_tests": "34 passed; frozen box protocol --validate-only passed, no extra model loaded"
+    },
+    {
+      "at": 1794195453.8912997,
+      "reason": "User requested abandoning uncompetitive April2B torchao PTQ8 CPU route. Retain all1200 completed core outputs, skip all future workers and box jobs. No active9B worker interrupted, no frozen inputs/model kernels changed.",
+      "fingerprints": {
+        "execution_policy.py": "10d8816544b6aab7ff9c292a6b7d82bc6f798484c468e8b6ec6983f0fab51de5",
+        "execution_scope_amendment.json": "3eab981465d7541f23aec58a1bcc9353bfd478d6ece110a6976dbf7e05bd109e",
+        "runner.py": "fc25cc7718be100aadf5c5689acbc9ea75131f367d40228becab8408d2823f1f",
+        "finalize_round2.py": "81c2fabfb10fd27c64069617cb5dbdd554285c08ffeaaa737e0d69d980d1f000",
+        "box_runtime/engines.py": "8885c22181b3864dd93073a9d23bfc6ca09c81e1c13b5594fd3e941850f3cc91",
+        "box_runtime/benchmark_box.py": "dce44ca6752cf71231f70f30c193aeed62b8ce491a98eff3296af7329dc0fb01",
+        "test_runner.py": "198e18398cca4bafd68a50c1eaef0bff30ab82a9e2230892060cb0af0f9bd27e"
+      },
+      "scope_amendment": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/execution_scope_amendment.json",
+      "unit_tests": "38 model-free tests passed; guarded box validate-only passed; zero box models loaded"
+    },
+    {
+      "at": 1794207846.9928253,
+      "authorization": "对于红框题目，应该也做一下取消红框的对比，看看没有红框模型还能不能认出来。",
+      "supplement": "cue_ablation",
+      "n_source_scenes": 80,
+      "n_questions_per_config": 320,
+      "n_configurations": 12,
+      "n_expected_answers": 3840,
+      "frozen_existing_suites_unchanged": true,
+      "active_boundary_worker_not_restarted": true,
+      "stage_order": "boundary -> cue_ablation -> temporal -> box -> report",
+      "note": "Temporal supervisor is a fresh process and reads updated runner dispatch; existing long-running pipeline itself is not restarted. One heavy model at a time.",
+      "planning_additional_hours": [
+        15,
+        30
+      ],
+      "eta_limit": "Projection from core query/token costs and80–160 expected grounded tokens, not an actual supplement result; 9B original CPU long structured outputs dominate. Earlier ETA excluded this new scope.",
+      "fingerprints": {
+        "cue_ablation.py": "0198766353b32902e3b8fe6e0cb7f5fd6d62f16d1cd2b6876605147b041068e4",
+        "test_cue_ablation.py": "dfb337015d2c04673226fef5dab9a2de23f7708d5568e6d38498df5a077168ca",
+        "runner.py": "155800746b4f9e141a834abb0c90e53a68ec08de6403ca5710daad7fe66fe48f",
+        "finalize_round2.py": "f4266e7c488258737a48027e38e18175cedd934ec3583ac5e7c466a998003db7",
+        "frozen/cue_ablation.questions.jsonl": "60bd6e83390426f1a58515185e476804ec341333715c2bf9de2ce488adcbff8b",
+        "frozen/cue_ablation.freeze.json": "ed47d294d809e9ab9455b2e425d3cd2015919aa9328584fea630fd989cb6485d",
+        "dataset_sources/cue_ablation.pixel_checks.json": "03d6388bfefa1bfd6f04cfcc6e473aa48b6de18357c0e36ede47016a67f80463"
+      }
+    },
+    {
+      "at": 1794365701.6356738,
+      "reason": "User expected P to pause after current question. Released legacy worker only after current answer persisted; parent pipeline/supervisor remain gated. Future runner workers now cooperatively pause outside query timing.",
+      "fingerprints": {
+        "runner.py": "f117018bd447f2957f29fad55537beee8c110ef90a51a0d7612fefc6efd59b4d",
+        "question_pause.py": "e33cbc78634112c0370e6011f0e550488d84eaf57a95f41b2bd9edb026f972f1",
+        "pause_after_question.py": "6e79641aaf87c6aaaf6f74dc558cc09cd02efa9424ef7aac70e9f29b9151e109",
+        "progress_terminal.py": "133f5f570b46d82d0c0794a27c54ea575dac9b6eedd108bf51b3013216e7f5c1"
+      },
+      "last_saved_question": "coco2014_000000484351__cue_ablation__marked__grounded",
+      "original9b_completed": 262,
+      "pause_state": "paused",
+      "future_box_pause_granularity": "whole guarded job, unchanged"
+    },
+    {
+      "at": 1794367376.1045375,
+      "reason": "User explicitly narrowed work: finish cue comparison, run small temporal feasibility pilot, then stop awaiting requested analysis. Full temporal, box optimization and automatic report/analysis deferred.",
+      "pilot_sources": [
+        "49QXY",
+        "95HQC",
+        "LU3SU",
+        "EDXBD",
+        "ITJIY"
+      ],
+      "pilot_sources_all_development": true,
+      "n_independent_clips": 5,
+      "questions_per_model": 30,
+      "n_configs": 7,
+      "n_expected_pilot_answers": 210,
+      "conditions": [
+        "forward",
+        "reverse",
+        "repeat_first",
+        "repeat_last",
+        "single_first",
+        "single_last"
+      ],
+      "model_selection": "Four validated fast2B CUDA configurations, original April/June2B CPU,9BQ4CPU reference. No0.5B None-only route, no very slow original9BCPU or redundant9BQ6/Q8 pilot.",
+      "no_five_frame_action_union": true,
+      "no_native_video_claim": true,
+      "no_quality_analysis_or_auto_expansion": true,
+      "controller_pid": 17986,
+      "old_controller_replaced_after_cooperative_pause": true,
+      "fingerprints": {
+        "pipeline.py": "cf368180eb18f0ecd508c80414a228e5f75642def9f68141a54554a18e2355a9",
+        "runner.py": "5fb8b57694349142766ff2955e65dadf25c2d7412d1291bc9bc54aa2dd9f6401",
+        "temporal_pilot.py": "b90fdd145b6d1d9352236b2a304cfa66ad7202c286d1106d1655c660818d543c",
+        "progress_terminal.py": "97712491e08ce06379642faa99379358256fe1d6bbd817daa642b3ed531479da",
+        "box_runtime/benchmark_box.py": "f194b44a699a7052cbef654e38517d17137ad5c82d08be860d508c355e0a1b41",
+        "run_scope.json": "0b1634985c8f44017f822681e435168d8ef7b12a99628fe86f1c4edc8e4fc896",
+        "frozen/temporal_pilot.questions.jsonl": "b833d91684cb9038ce98498610ccbbcf9971aeb5b5c3ab70ca97d77e4d418607",
+        "frozen/temporal_pilot.freeze.json": "cf94225fa9d7187fd9e8e7f642763fc8bea9610bd58fff01227efe864827dc91"
+      },
+      "deferred_box_protocol_note": "Box controller gained explicit user-scope guard; pre-execution protocol hash will need audited refresh if user later reauthorizes box jobs. No box jobs started."
+    }
+  ],
+  "frozen_suites": {
+    "core": {
+      "schema_version": "round2-core-freeze-v2",
+      "revision": 2,
+      "previous_manifest_sha256": "725d81baf7c2a47ce45880a4f19eae9d99586c3a4f71d63a00ac398658425b50",
+      "revision_reason": "Replace unsupported arbitrary COCO-person target diagnostics with independently reviewed unmarked presence/count; issue discovered by source/audit inspection, no model answers consulted. Initial smoke fully archived separately.",
+      "revised_arbitrary_target_question_ids": [
+        "coco2014_000000036494__target_action",
+        "coco2014_000000485580__target_action",
+        "coco2014_000000441293__target_action",
+        "coco2014_000000229267__target_action",
+        "coco2014_000000105786__target_action",
+        "coco2014_000000065948__target_action",
+        "coco2014_000000356280__target_action",
+        "coco2014_000000113757__target_action",
+        "coco2014_000000156846__target_action",
+        "coco2014_000000540253__target_action",
+        "coco2014_000000226412__target_action",
+        "coco2014_000000106113__target_action",
+        "coco2014_000000462904__target_action",
+        "coco2014_000000031296__target_action",
+        "coco2014_000000117089__target_action",
+        "coco2014_000000171360__target_action",
+        "coco2014_000000580542__target_action",
+        "coco2014_000000576385__target_action",
+        "coco2014_000000321968__target_action",
+        "coco2014_000000256630__target_action",
+        "coco2014_000000198415__target_action",
+        "coco2014_000000360170__target_action",
+        "coco2014_000000020935__target_action",
+        "coco2014_000000469859__target_action",
+        "coco2014_000000088436__target_action",
+        "coco2014_000000491008__target_action",
+        "coco2014_000000568148__target_action",
+        "coco2014_000000571718__target_action",
+        "coco2014_000000457718__target_action",
+        "coco2014_000000278822__target_action",
+        "coco2014_000000458137__target_action",
+        "coco2014_000000289392__target_action",
+        "coco2014_000000546091__target_action",
+        "coco2014_000000010705__target_action",
+        "coco2014_000000162829__target_action",
+        "coco2014_000000050975__target_action",
+        "coco2014_000000564352__target_action",
+        "coco2014_000000270515__target_action",
+        "coco2014_000000054628__target_action",
+        "coco2014_000000160933__target_action",
+        "coco2014_000000350267__target_action",
+        "coco2014_000000306127__target_action",
+        "coco2014_000000266601__target_action",
+        "coco2014_000000067616__target_action",
+        "coco2014_000000470924__target_action"
+      ],
+      "frozen_at": "2026-11-06T23:44:44.196887+00:00",
+      "manifest_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/core.questions.jsonl",
+      "manifest_sha256": "647c0888018ec7806750df65a987d497172c794196cae56a5b3989dbb7abf683",
+      "ontology_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/ontology.json",
+      "ontology_sha256": "933a50d24d41c7cb9fb26ff6f96607ff6be0e7c5830320dfe486f9c526fe8355",
+      "audit_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/core.visual_audits.json",
+      "audit_sha256": "c9788abb3d0fb3f671e970f837e7f9e318cb570b05a2f0297734e4540b39088e",
+      "audit_source_files": {
+        "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/audits_root.json": "9bdea29ea4db0d558428b1290c8eb4dce8b896000a22dfa414abf68ff4124ec9",
+        "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/audits_extra_eval.json": "9d5130da3ff73ce725db3aa8ba8bf25cdc9fa93da49876e163c166428f90a0f1",
+        "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/core_audits_eval.json": "4c51e60cfc26370eaa3e55e8dab4e56f598a42409219df4d97bcc132f85d5c99",
+        "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/core_negative_audits.json": "321cdf34d951de717947121bba77a6f77419a42fb57933b92bb4d15d61bd34bd"
+      },
+      "n_scenes": 400,
+      "n_questions": 1200,
+      "n_scoring_eligible": 1183,
+      "n_excluded_primary_questions": 17,
+      "primary_exclusions": [
+        {
+          "question_id": "coco2014_000000272242__global_actions",
+          "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+        },
+        {
+          "question_id": "coco2014_000000242427__global_actions",
+          "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+        },
+        {
+          "question_id": "coco2014_000000242427__person_presence",
+          "reason": "Independent review could not establish strict global person presence/absence; do not score source absence as negative."
+        },
+        {
+          "question_id": "coco2014_000000229267__global_actions",
+          "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+        },
+        {
+          "question_id": "coco2014_000000229267__target_action",
+          "reason": "Independent review could not establish strict global person presence/absence; do not score source absence as negative."
+        },
+        {
+          "question_id": "coco2014_000000544322__global_actions",
+          "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+        },
+        {
+          "question_id": "coco2014_000000544322__person_presence",
+          "reason": "Independent review could not establish strict global person presence/absence; do not score source absence as negative."
+        },
+        {
+          "question_id": "coco2014_000000029709__global_actions",
+          "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+        },
+        {
+          "question_id": "coco2014_000000029709__person_presence",
+          "reason": "Independent review could not establish strict global person presence/absence; do not score source absence as negative."
+        },
+        {
+          "question_id": "coco2014_000000416991__global_actions",
+          "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+        },
+        {
+          "question_id": "coco2014_000000416991__person_presence",
+          "reason": "Independent review could not establish strict global person presence/absence; do not score source absence as negative."
+        },
+        {
+          "question_id": "coco2014_000000472904__global_actions",
+          "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+        },
+        {
+          "question_id": "coco2014_000000472904__person_presence",
+          "reason": "Independent review could not establish strict global person presence/absence; do not score source absence as negative."
+        },
+        {
+          "question_id": "coco2014_000000159269__global_actions",
+          "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+        },
+        {
+          "question_id": "coco2014_000000159269__person_presence",
+          "reason": "Independent review could not establish strict global person presence/absence; do not score source absence as negative."
+        },
+        {
+          "question_id": "coco2014_000000232931__global_actions",
+          "reason": "No independently certified visible action label; person presence or action determinability is ambiguous. Preserve raw answer and source proxy separately."
+        },
+        {
+          "question_id": "coco2014_000000232931__person_presence",
+          "reason": "Independent review could not establish strict global person presence/absence; do not score source absence as negative."
+        }
+      ],
+      "n_source_proxy_eligible": 1051,
+      "n_changed_answer_specs": 1200,
+      "task_counts": {
+        "action": 720,
+        "objects": 400,
+        "binary": 36,
+        "count": 36,
+        "uncertainty": 8
+      },
+      "condition_counts": {
+        "unmarked_full_378": 880,
+        "target_marked_378": 320
+      },
+      "split_scenes": {
+        "dev": 80,
+        "test": 320
+      },
+      "validation": {
+        "ok": true,
+        "n_questions": 1200,
+        "n_unique_scenes": 400,
+        "n_source_groups": 400,
+        "core_dev_scenes": 80,
+        "core_test_scenes": 320,
+        "audit_counts": {
+          "visual_verified": 1200
+        },
+        "errors": [],
+        "warnings": []
+      },
+      "important_limits": [
+        "All400 scenes actually visually inspected by independent assistant reviewers; zero local human reviews claimed.",
+        "Main open action/object scores are verified-positive subset recall, not exhaustive accuracy, precision or F1. Unknown extra claims remain unresolved.",
+        "Published source26 action negatives are only in source_answer_spec and keep proxy provenance; not promoted by a scene visual check.",
+        "Images are physically reduced to longestedge378 after target marking, with original/actual hashes and dimensions recorded.",
+        "Target-marked diagnosis reduces localization difficulty and is not native whole-image detection accuracy.",
+        "This freeze was made before examining any candidate model answers to these questions."
+      ]
+    },
+    "boundary": {
+      "status": "frozen",
+      "manifest_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/boundary.questions.jsonl",
+      "manifest_sha256": "bad1d7eae21b9bf425a3abfd3897c0d16d2065003843beb04f77208526e6e1f2",
+      "ontology_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/boundary.ontology.json",
+      "ontology_sha256": "3f21391acd8c602d2f298febc2fa69be786a9eb1bb9987c9b5b9037efb35261d",
+      "validation": {
+        "ok": true,
+        "n_questions": 880,
+        "n_unique_scenes": 158,
+        "n_source_groups": 156,
+        "core_dev_scenes": 0,
+        "core_test_scenes": 0,
+        "audit_counts": {
+          "visual_verified": 880
+        },
+        "errors": [],
+        "warnings": []
+      },
+      "generation_script": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/build_extended_suites.py",
+      "generation_script_sha256": "77e2db5be1428488e0f403d3218c088cb095f4b4f61daad3ca8ba2f1292f21c7",
+      "paired_source_scenes": 80,
+      "paired_dev_sources": 16,
+      "paired_test_sources": 64,
+      "n_unique_source_scenes_total": 158,
+      "n_unique_subject_groups_total": 156,
+      "n_predicate_questions": 160,
+      "predicate_manifest_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/questions.predicates.proposed.jsonl",
+      "predicate_manifest_sha256": "f01cfbaa232d8abe0b5b4055e625ff1206129a3eeb5e9e3972076dba598314d3",
+      "n_variants_per_paired_source": 8,
+      "n_localization_tasks_per_paired_source": 1,
+      "conditions": [
+        "full_378",
+        "full_756",
+        "oracle_roi_378",
+        "shrink_0p5_canvas378",
+        "blur_sigma1p5_378",
+        "brightness0p35_378",
+        "occlude_top0p20_378",
+        "occlude_top0p40_378",
+        "unmarked_localization_378",
+        "verified_binary_predicate"
+      ],
+      "source_core_manifest_sha256": "647c0888018ec7806750df65a987d497172c794196cae56a5b3989dbb7abf683",
+      "caveats": [
+        "Variants do not add independent samples",
+        "Ground-truth ROI is oracle and cannot count as deployment result",
+        "Degraded input determinability not re-audited: recognition retention and coverage only",
+        "Target A cue aids location in every condition, so this is action/detail diagnostic, not localization",
+        "No inference/model outputs were used in source or transform selection"
+      ]
+    },
+    "temporal": {
+      "status": "frozen",
+      "manifest_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/temporal.questions.jsonl",
+      "manifest_sha256": "557883adff2372ded21ba30ca85836c1baa38deb168a78e3b220bd78bc418d44",
+      "ontology_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/temporal.ontology.json",
+      "ontology_sha256": "3f21391acd8c602d2f298febc2fa69be786a9eb1bb9987c9b5b9037efb35261d",
+      "validation": {
+        "ok": true,
+        "n_questions": 971,
+        "n_unique_scenes": 157,
+        "n_source_groups": 110,
+        "core_dev_scenes": 0,
+        "core_test_scenes": 0,
+        "audit_counts": {
+          "visual_verified": 971
+        },
+        "errors": [],
+        "warnings": []
+      },
+      "generation_script": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/build_extended_suites.py",
+      "generation_script_sha256": "9ce53a36f04acddf6bef158e1c78a7aa7bceab698efd6d3b15be6b080195816b",
+      "primary_clips": 100,
+      "primary_unique_subjects": 100,
+      "supplemental_clips": 57,
+      "n_conditions_per_clip": 3,
+      "n_primary_independent_frame_questions": 500,
+      "n_unique_source_videos_total": 155,
+      "n_unique_subject_groups_total": 110,
+      "supplemental_video_ids_also_in_primary": [
+        "1KFLX",
+        "FO035"
+      ],
+      "sequence_ground_truth_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal.sequence_ground_truth.jsonl",
+      "sequence_ground_truth_sha256": "cac186e96b1ac136d1092221b8220e60092478160cb6fb467c10af7ad887e7da",
+      "caveats": [
+        "Source frames visually reviewed; reduced-size montage visibility not independently re-certified",
+        "Sequence source_action_retention, not optimal abstention accuracy on downscaled panels",
+        "Special supplements share subject groups with primary suite and never add independent people to N",
+        "Montage is not a native video API; five-panel resolution is a shared total pixel budget",
+        "Independent-frame fusion proposals are separate, require summing five complete costs"
+      ]
+    },
+    "cue_ablation": {
+      "status": "frozen",
+      "at": 1794207455.2830684,
+      "manifest_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/cue_ablation.questions.jsonl",
+      "manifest_sha256": "60bd6e83390426f1a58515185e476804ec341333715c2bf9de2ce488adcbff8b",
+      "ontology_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/boundary.ontology.json",
+      "ontology_sha256": "3f21391acd8c602d2f298febc2fa69be786a9eb1bb9987c9b5b9037efb35261d",
+      "validation": {
+        "ok": true,
+        "n_questions": 320,
+        "n_unique_scenes": 80,
+        "n_source_groups": 80,
+        "core_dev_scenes": 0,
+        "core_test_scenes": 0,
+        "audit_counts": {
+          "visual_verified": 320
+        },
+        "errors": [],
+        "warnings": []
+      },
+      "source_boundary_manifest_sha256": "bad1d7eae21b9bf425a3abfd3897c0d16d2065003843beb04f77208526e6e1f2",
+      "n_source_scenes": 80,
+      "n_dev_sources": 16,
+      "n_test_sources": 64,
+      "conditions": [
+        "cue_marked",
+        "cue_unmarked"
+      ],
+      "probe_modes": [
+        "global",
+        "grounded"
+      ],
+      "max_tokens_by_probe": {
+        "global_action_phrases": 48,
+        "grounded_person_json": 192
+      },
+      "pixel_checks_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/cue_ablation.pixel_checks.json",
+      "pixel_checks_sha256": "03d6388bfefa1bfd6f04cfcc6e473aa48b6de18357c0e36ede47016a67f80463",
+      "generator_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/cue_ablation.py",
+      "generator_sha256": "0198766353b32902e3b8fe6e0cb7f5fd6d62f16d1cd2b6876605147b041068e4",
+      "user_authorization": "对于红框题目，应该也做一下取消红框的对比，看看没有红框模型还能不能认出来。",
+      "scheduled": "Before temporal main suite, under the same serial heavy.lock; no active worker restart",
+      "caveats": [
+        "80 paired sources, not320 independent images; same people/dev-test split as prior freeze",
+        "Global action mention cannot establish which person performed it",
+        "Grounded JSON separates schema compliance, selected-target IoU hit and action recall",
+        "Only selected known target is scored; no exhaustive all-person precision claim",
+        "Up to5 output people/192-token cap is a separate diagnostic, not the48-token main table",
+        "Model-free pixels/labels frozen before any supplement inference; prior freezes and results unchanged"
+      ]
+    },
+    "temporal_pilot": {
+      "status": "frozen",
+      "at": 1794367099.23023,
+      "manifest_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/temporal_pilot.questions.jsonl",
+      "manifest_sha256": "b833d91684cb9038ce98498610ccbbcf9971aeb5b5c3ab70ca97d77e4d418607",
+      "ontology_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/temporal.ontology.json",
+      "ontology_sha256": "3f21391acd8c602d2f298febc2fa69be786a9eb1bb9987c9b5b9037efb35261d",
+      "validation": {
+        "ok": true,
+        "n_questions": 30,
+        "n_unique_scenes": 5,
+        "n_source_groups": 5,
+        "core_dev_scenes": 0,
+        "core_test_scenes": 0,
+        "audit_counts": {
+          "visual_verified": 30
+        },
+        "errors": [],
+        "warnings": []
+      },
+      "configs": [
+        "md2_apr_qat4_cuda",
+        "md2_apr_ptq4_cuda",
+        "md2_gguf_q4_cuda",
+        "md2_gguf_q8_cuda",
+        "md2_apr_cpu",
+        "md2_jun_cpu",
+        "md31_q4_cpu"
+      ],
+      "n_clips": 5,
+      "n_questions_per_config": 30,
+      "n_expected_answers": 210,
+      "cases": [
+        {
+          "video_id": "49QXY",
+          "kind": "clothing",
+          "forward_expected": "taking_off",
+          "split": "dev"
+        },
+        {
+          "video_id": "95HQC",
+          "kind": "clothing",
+          "forward_expected": "taking_off",
+          "split": "dev"
+        },
+        {
+          "video_id": "LU3SU",
+          "kind": "clothing",
+          "forward_expected": "putting_on",
+          "split": "dev"
+        },
+        {
+          "video_id": "EDXBD",
+          "kind": "posture",
+          "forward_expected": "standing_up",
+          "split": "dev"
+        },
+        {
+          "video_id": "ITJIY",
+          "kind": "posture",
+          "forward_expected": "standing_up",
+          "split": "dev"
+        }
+      ],
+      "source_manifest_sha256": "557883adff2372ded21ba30ca85836c1baa38deb168a78e3b220bd78bc418d44",
+      "generator_sha256": "b90fdd145b6d1d9352236b2a304cfa66ad7202c286d1106d1655c660818d543c",
+      "stop_after": true,
+      "automatic_analysis": false,
+      "automatic_expansion": false,
+      "box_deferred": true,
+      "caveats": [
+        "Exploratory feasibility only: five independent source groups, no stable model ranking",
+        "All development sources; forward/reverse are paired and do not add independent samples",
+        "Reversed panels are a synthetic temporal-order diagnostic, not natural backwards video",
+        "Repeated panels are deterministic no-change controls; single frames retain their original visible-action truth",
+        "Clothing/posture transitions only; this pilot does not validate repeated eye-rubbing or all continuous actions",
+        "Single-frame378px vs montage total756px/252px panels is explicitly different preprocessing",
+        "No5-independent-frame action union, no native-video or tracking claim; no inference output used for selection"
+      ]
+    }
+  },
+  "models_reused_metadata_source": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/results/manifest.json",
+  "box_runtime_sources": {
+    "build-vulkan.json": {
+      "created_at": "2026-11-06T10:33:23.602047+00:00",
+      "tag": "b11756",
+      "commit": "d80619397c2ba5cf1366c29f7d43699ca3a159b9",
+      "tag_verified_from": "https://api.github.com/repos/ggml-org/llama.cpp/git/ref/tags/b11756",
+      "archive_url": "https://codeload.github.com/ggml-org/llama.cpp/tar.gz/d80619397c2ba5cf1366c29f7d43699ca3a159b9",
+      "source": "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/llama.cpp-d80619397c2ba5cf1366c29f7d43699ca3a159b9",
+      "build": "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/build-b11756-vulkan",
+      "backend": "vulkan",
+      "jobs": 2,
+      "private_only": true,
+      "commands": [
+        [
+          "cmake",
+          "-S",
+          "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/llama.cpp-d80619397c2ba5cf1366c29f7d43699ca3a159b9",
+          "-B",
+          "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/build-b11756-vulkan",
+          "-DCMAKE_BUILD_TYPE=Release",
+          "-DGGML_NATIVE=ON",
+          "-DGGML_CUDA=OFF",
+          "-DGGML_HIP=OFF",
+          "-DGGML_METAL=OFF",
+          "-DGGML_VULKAN=ON",
+          "-DGGML_BLAS=OFF",
+          "-DLLAMA_CURL=OFF",
+          "-DLLAMA_BUILD_TESTS=OFF",
+          "-DLLAMA_BUILD_EXAMPLES=OFF",
+          "-DLLAMA_BUILD_SERVER=ON",
+          "-DLLAMA_BUILD_TOOLS=ON"
+        ],
+        [
+          "cmake",
+          "--build",
+          "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/build-b11756-vulkan",
+          "--target",
+          "llama-server",
+          "--parallel",
+          "2"
+        ]
+      ],
+      "archive_bytes": 38386503,
+      "archive_sha256": "91a8c1a325b544634faaa71778782fa2680af36526af9f5791e145ceb2de3394",
+      "status": "built",
+      "binary": "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/build-b11756-vulkan/bin/llama-server",
+      "binary_sha256": "7abe66dc3e570a136a35bbfa2640c042482a843ea7983c0e5c9dd637d9a47e86",
+      "runtime_files": {
+        "bin/libggml-base.so.0.27.0": {
+          "bytes": 930344,
+          "sha256": "182462ec0327aee13e14d9cd823e8d9b1a8eae1fca7c0ce595ae93c2e4d683d5"
+        },
+        "bin/libggml-cpu.so.0.27.0": {
+          "bytes": 1401928,
+          "sha256": "c75dec1de17e4bfd72c39834e4e5d5cae3eefc4bbe65bd7965a0e25b68d36a36"
+        },
+        "bin/libggml-vulkan.so.0.27.0": {
+          "bytes": 32879080,
+          "sha256": "c998bc2e91f105c2825e83ba3747a1d55e3f60b43eec0448af1051db15ac8d1f"
+        },
+        "bin/libggml.so.0.27.0": {
+          "bytes": 56208,
+          "sha256": "3412a61d07c8537a47343772cb2b188e494321e4883dbfe624b1e783f07fd651"
+        },
+        "bin/libllama-common.so.0.7.0": {
+          "bytes": 6553448,
+          "sha256": "e2fda5bcb9fe2396bc2a3dbf7b9efc8bb43de1e6f4fff0a7ecc1d5e52e094b55"
+        },
+        "bin/libllama-server-impl.so": {
+          "bytes": 7575568,
+          "sha256": "d33254707f1623f254e80b76d92fd431751823424b887ad548d1f06182234aea"
+        },
+        "bin/libllama.so.0.7.0": {
+          "bytes": 5266112,
+          "sha256": "6ad32084e8e31afb16b2861e62fabf3321c8103e781763c51b8c70faf5af502f"
+        },
+        "bin/libmtmd.so.0.7.0": {
+          "bytes": 2087632,
+          "sha256": "2dd4f5b7e317b0b113b34e8b65983bc98570c60dbf2394ec902898334487a1b1"
+        },
+        "bin/llama-server": {
+          "bytes": 17880,
+          "sha256": "7abe66dc3e570a136a35bbfa2640c042482a843ea7983c0e5c9dd637d9a47e86"
+        }
+      },
+      "fingerprinted_at": "2026-11-06T10:40:51.852146+00:00"
+    },
+    "sky-vulkan-experimental.json": {
+      "created_at": "2026-11-06T10:32:15.495819+00:00",
+      "status": "validated_screen_not_full_equivalence",
+      "base_source": "/media/yangyue/新加卷/moondream_benchmark_20261105/sources/SkyVision.cpp",
+      "source": "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/SkyVision-vision-vulkan-experimental",
+      "build": "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/build-sky-vision-vulkan",
+      "base_commit": "a4822e5065a08f1198b9d6b1cffc274626172bd1",
+      "ggml_commit": "57e2c2ca2a7cae756b1c4dfafa0cdfef9051d234",
+      "base_benchmark_patch_sha256": "e8698fd8cb07333924b78fb72f1f4ac8b769288f78cfad77c6279f234341f3dc",
+      "patched_file_sha256": {
+        "src/models/moondream/moondream_vision.cpp": "99d4638598169f624c9e27e2031d856c2448027120434a1a865f8ef4ab89fc21",
+        "src/core/runtime/vqa_registry.cpp": "62f6cd287ca96f69342b45be42ae12565bb604138f68c8ad2c809fef45400134",
+        "CMakeLists.txt": "a8d8641cb9b4825404f2dd63b5a1bf99d99d6c4a44700e7238e4c18e62ad957f",
+        "ggml/src/ggml-vulkan/vulkan-shaders/vulkan-shaders-gen.cpp": "14f660a2b23abad588d5547b26c65282c1bcec39dda6407caea9723800108b5b"
+      },
+      "runtime": {
+        "text": "CPU (--cpu, MD_CPU=1)",
+        "vision": "Vulkan0 under RADV-only ICD when MD_VISION_VULKAN=1",
+        "fallback": "none: unsupported Vulkan operations or unavailable backend must fail"
+      },
+      "validation_required": [
+        "same exact crops, positional embedding and patch-bias handling",
+        "per-layer CPU/Vulkan tensor comparison",
+        "projected image embedding comparison",
+        "token/output agreement on independent development examples",
+        "cgroup and DRM client memory reconciliation"
+      ],
+      "model_loaded": true,
+      "operation_support_audit": "every vision graph node checked against explicit Vulkan backend; unsupported node printed and graph rejected",
+      "commands": [
+        [
+          "cmake",
+          "-S",
+          "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/SkyVision-vision-vulkan-experimental",
+          "-B",
+          "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/build-sky-vision-vulkan",
+          "-DCMAKE_BUILD_TYPE=Release",
+          "-DGGML_CUDA=OFF",
+          "-DGGML_VULKAN=ON",
+          "-DGGML_NATIVE=ON",
+          "-DGGML_BLAS=OFF",
+          "-DBUILD_SHARED_LIBS=OFF"
+        ],
+        [
+          "cmake",
+          "--build",
+          "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/build-sky-vision-vulkan",
+          "--target",
+          "vqa-cli",
+          "moondream-vision-test",
+          "moondream-preprocess-test",
+          "--parallel",
+          "2"
+        ],
+        [
+          "cmake",
+          "-S",
+          "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/SkyVision-vision-vulkan-experimental",
+          "-B",
+          "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/build-sky-vision-vulkan",
+          "-DCMAKE_BUILD_TYPE=Release",
+          "-DGGML_CUDA=OFF",
+          "-DGGML_VULKAN=ON",
+          "-DGGML_NATIVE=ON",
+          "-DGGML_BLAS=OFF",
+          "-DBUILD_SHARED_LIBS=OFF"
+        ],
+        [
+          "cmake",
+          "--build",
+          "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/build-sky-vision-vulkan",
+          "--target",
+          "vqa-cli",
+          "moondream-vision-test",
+          "moondream-preprocess-test",
+          "--parallel",
+          "2"
+        ],
+        [
+          "cmake",
+          "-S",
+          "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/SkyVision-vision-vulkan-experimental",
+          "-B",
+          "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/build-sky-vision-vulkan",
+          "-DCMAKE_BUILD_TYPE=Release",
+          "-DGGML_CUDA=OFF",
+          "-DGGML_VULKAN=ON",
+          "-DGGML_NATIVE=ON",
+          "-DGGML_BLAS=OFF",
+          "-DBUILD_SHARED_LIBS=OFF"
+        ],
+        [
+          "cmake",
+          "--build",
+          "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/build-sky-vision-vulkan",
+          "--target",
+          "vqa-cli",
+          "moondream-vision-test",
+          "moondream-preprocess-test",
+          "--parallel",
+          "2"
+        ]
+      ],
+      "binary_sha256": "69d9acb6f0621c943166a23d26910959ee44fdd5049c915cb29e9cdbf3855bba",
+      "previous_numerical_screen": "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/parity/vision-dog-compat-20261107/summary.json",
+      "precision_experiment": "MD_VISION_FORCE_F32_PREC=1 requests F32 accumulation + at-least-F16 src1, prevents internal Q8. Full F32 src1 was explicitly unsupported by AMD MUL_MAT and is logged separately.",
+      "diagnostic_dump_fix": "mark each requested intermediate output live so graph allocator cannot reuse it before the dump",
+      "passed_screen_summary": "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/parity/vision-dog-f32acc-f16min-20261107/summary.json",
+      "validation_scope": "one v1 public dog image, same 2 crops, per-layer 0/1/27 plus all live intermediates and projection; full model and multiple-image output agreement still pending"
+    },
+    "build-cpu.json": {
+      "created_at": "2026-11-06T10:35:36.288293+00:00",
+      "tag": "b11756",
+      "commit": "d80619397c2ba5cf1366c29f7d43699ca3a159b9",
+      "tag_verified_from": "https://api.github.com/repos/ggml-org/llama.cpp/git/ref/tags/b11756",
+      "archive_url": "https://codeload.github.com/ggml-org/llama.cpp/tar.gz/d80619397c2ba5cf1366c29f7d43699ca3a159b9",
+      "source": "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/llama.cpp-d80619397c2ba5cf1366c29f7d43699ca3a159b9",
+      "build": "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/build-b11756-cpu",
+      "backend": "cpu",
+      "jobs": 2,
+      "private_only": true,
+      "commands": [
+        [
+          "cmake",
+          "-S",
+          "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/llama.cpp-d80619397c2ba5cf1366c29f7d43699ca3a159b9",
+          "-B",
+          "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/build-b11756-cpu",
+          "-DCMAKE_BUILD_TYPE=Release",
+          "-DGGML_NATIVE=ON",
+          "-DGGML_CUDA=OFF",
+          "-DGGML_HIP=OFF",
+          "-DGGML_METAL=OFF",
+          "-DGGML_VULKAN=OFF",
+          "-DGGML_BLAS=OFF",
+          "-DLLAMA_CURL=OFF",
+          "-DLLAMA_BUILD_TESTS=OFF",
+          "-DLLAMA_BUILD_EXAMPLES=OFF",
+          "-DLLAMA_BUILD_SERVER=ON",
+          "-DLLAMA_BUILD_TOOLS=ON"
+        ],
+        [
+          "cmake",
+          "--build",
+          "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/build-b11756-cpu",
+          "--target",
+          "llama-server",
+          "--parallel",
+          "2"
+        ]
+      ],
+      "archive_bytes": 38386503,
+      "archive_sha256": "91a8c1a325b544634faaa71778782fa2680af36526af9f5791e145ceb2de3394",
+      "status": "built",
+      "binary": "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/build-b11756-cpu/bin/llama-server",
+      "binary_sha256": "5d74dc6ff8e390025989d0d50101c980c359562e0e1df5e61fe4835a2a3274e1",
+      "runtime_files": {
+        "bin/libggml-base.so.0.27.0": {
+          "bytes": 930344,
+          "sha256": "182462ec0327aee13e14d9cd823e8d9b1a8eae1fca7c0ce595ae93c2e4d683d5"
+        },
+        "bin/libggml-cpu.so.0.27.0": {
+          "bytes": 1401928,
+          "sha256": "072c59c6c69999b27b90759b409c3a9fb6c79364857280ec94d6c05b782d364e"
+        },
+        "bin/libggml.so.0.27.0": {
+          "bytes": 60648,
+          "sha256": "3baf1d49a51215244ece60051627dee260998e6489a2226db67f9e181879d4b1"
+        },
+        "bin/libllama-common.so.0.7.0": {
+          "bytes": 6553448,
+          "sha256": "0279e1ff2589fa23f7e2c495595e65b49305e5e8aefdf36da0323411538a5865"
+        },
+        "bin/libllama-server-impl.so": {
+          "bytes": 4288080,
+          "sha256": "5af6935dedefefe72a502d0d3b598e5df9baa13044e21eb24467ec479bf375f0"
+        },
+        "bin/libllama.so.0.7.0": {
+          "bytes": 5266112,
+          "sha256": "929c9ab854e39c8783adf7e2e0f13a0a673e0ad533aedd1a39c83c73b85179b7"
+        },
+        "bin/libmtmd.so.0.7.0": {
+          "bytes": 2087632,
+          "sha256": "296da725bc8421309c4967b8bb82eed2b0bec422d2b16025049eedb675d20f25"
+        },
+        "bin/llama-server": {
+          "bytes": 17880,
+          "sha256": "5d74dc6ff8e390025989d0d50101c980c359562e0e1df5e61fe4835a2a3274e1"
+        }
+      },
+      "fingerprinted_at": "2026-11-06T10:40:51.800668+00:00"
+    }
+  },
+  "current_finalized_code_fingerprints": {
+    "runner.py": "5fb8b57694349142766ff2955e65dadf25c2d7412d1291bc9bc54aa2dd9f6401",
+    "process_cleanup.py": "7cb6369085fd348d0fb407bb752d9b9ce8e2b60276d656a7943fa9bf0c91090c",
+    "finalize_round2.py": "f4266e7c488258737a48027e38e18175cedd934ec3583ac5e7c466a998003db7",
+    "report_analysis.py": "a8257db300ff9d465bed9f43eaf6396327fafb5408214447ad940c0eef6b0927",
+    "box_report.py": "c9df86ff0a0929c8e559536ac6bb8b5b882eb2f5e00102b43948f37868cfdddc",
+    "temporal_fusion.py": "c3c480452de97d37b727e0a60d2f06a0bad708c4194a4e933dbc88250070f1f1",
+    "evaluation/score.py": "891144d3409b978d287374c9ae4323261730935076624b9ac0fe81b86f6a03a4",
+    "box_runtime/benchmark_box.py": "f194b44a699a7052cbef654e38517d17137ad5c82d08be860d508c355e0a1b41",
+    "box_runtime/box_run.py": "b124906a4d7462ce24dd989ba1ea52bafdc07032f51da79df5a68e03badd0fe2",
+    "box_runtime/engines.py": "8885c22181b3864dd93073a9d23bfc6ca09c81e1c13b5594fd3e941850f3cc91",
+    "execution_policy.py": "10d8816544b6aab7ff9c292a6b7d82bc6f798484c468e8b6ec6983f0fab51de5",
+    "execution_scope_amendment.json": "3eab981465d7541f23aec58a1bcc9353bfd478d6ece110a6976dbf7e05bd109e",
+    "test_runner.py": "198e18398cca4bafd68a50c1eaef0bff30ab82a9e2230892060cb0af0f9bd27e",
+    "cue_ablation.py": "0198766353b32902e3b8fe6e0cb7f5fd6d62f16d1cd2b6876605147b041068e4",
+    "test_cue_ablation.py": "dfb337015d2c04673226fef5dab9a2de23f7708d5568e6d38498df5a077168ca",
+    "frozen/cue_ablation.questions.jsonl": "60bd6e83390426f1a58515185e476804ec341333715c2bf9de2ce488adcbff8b",
+    "frozen/cue_ablation.freeze.json": "ed47d294d809e9ab9455b2e425d3cd2015919aa9328584fea630fd989cb6485d",
+    "dataset_sources/cue_ablation.pixel_checks.json": "03d6388bfefa1bfd6f04cfcc6e473aa48b6de18357c0e36ede47016a67f80463",
+    "question_pause.py": "e33cbc78634112c0370e6011f0e550488d84eaf57a95f41b2bd9edb026f972f1",
+    "pause_after_question.py": "6e79641aaf87c6aaaf6f74dc558cc09cd02efa9424ef7aac70e9f29b9151e109",
+    "progress_terminal.py": "97712491e08ce06379642faa99379358256fe1d6bbd817daa642b3ed531479da",
+    "pipeline.py": "cf368180eb18f0ecd508c80414a228e5f75642def9f68141a54554a18e2355a9",
+    "temporal_pilot.py": "b90fdd145b6d1d9352236b2a304cfa66ad7202c286d1106d1655c660818d543c",
+    "run_scope.json": "0b1634985c8f44017f822681e435168d8ef7b12a99628fe86f1c4edc8e4fc896",
+    "frozen/temporal_pilot.questions.jsonl": "b833d91684cb9038ce98498610ccbbcf9971aeb5b5c3ab70ca97d77e4d418607",
+    "frozen/temporal_pilot.freeze.json": "cf94225fa9d7187fd9e8e7f642763fc8bea9610bd58fff01227efe864827dc91"
+  },
+  "continued_at": 1794191712.8063462,
+  "implementation_checks": "35 tests passed; core/boundary/temporal independent manifest validation; box protocol/actual code hashes match",
+  "final_code_snapshot_at": 1794192262.0665293,
+  "effective_matrix_plan": "13 completed core configurations retained;12 future boundary/temporal configurations;17 box screening candidates. April2B torchao PTQ8 CPU user-pruned, not failed/unsupported.",
+  "current_execution_scope": {
+    "version": 1,
+    "mode": "pilot_then_stop",
+    "at": 1794366829.7780828,
+    "user_instruction": "完成当前对比测试和后续连续动作少量验证后停止，等待用户要求分析；盒子部署优化暂缓。",
+    "allowed_stages": [
+      "smoke",
+      "core_dev",
+      "core_test",
+      "boundary",
+      "cue_ablation",
+      "temporal_pilot"
+    ],
+    "deferred_stages": [
+      "temporal",
+      "box",
+      "report"
+    ],
+    "stop_state": "awaiting_user_analysis",
+    "auto_analyze": false,
+    "auto_expand": false,
+    "pilot_configs": [
+      "md2_apr_qat4_cuda",
+      "md2_apr_ptq4_cuda",
+      "md2_gguf_q4_cuda",
+      "md2_gguf_q8_cuda",
+      "md2_apr_cpu",
+      "md2_jun_cpu",
+      "md31_q4_cpu"
+    ],
+    "pilot_clips": 5,
+    "pilot_questions_per_config": 30,
+    "pilot_expected_answers": 210,
+    "pilot_manifest_sha256": "b833d91684cb9038ce98498610ccbbcf9971aeb5b5c3ab70ca97d77e4d418607",
+    "note": "No training/fine-tuning; inference evaluation only. Complete current cue comparison, collect small pilot raw outputs, then stop for human-requested analysis."
+  }
+}

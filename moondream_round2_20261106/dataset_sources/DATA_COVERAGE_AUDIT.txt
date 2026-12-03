@@ -1,0 +1,29 @@
+第二轮冻结题库覆盖审计（不读取任何模型答案）
+
+Core的独立单位是COCO源照片，不是已识别跨照片人物；Charades用subject合组。
+以下阳性是冻结的可见动作标签覆盖；unknown不转阴性。动作序列阴性候选未自动变闭集评分题。
+
+动作 | Core源照片组 | 主100主体 | 补充主体(与主组可能重合) | 时序合并主体 | 距20阳性缺口
+stretch | 0 | 0 | 13 | 13 | 7
+raise_hand | 13 | 2 | 24 | 26 | 0
+rub_eyes | 0 | 0 | 4 | 4 | 16
+touch_head_or_fix_hair | 0 | 6 | 4 | 10 | 10
+talk_on_phone | 17 | 5 | 0 | 5 | 15
+use_phone_in_hand | 3 | 0 | 2 | 2 | 18
+work_on_computer | 21 | 8 | 1 | 9 | 11
+drink | 8 | 10 | 10 | 20 | 0
+sit_stand_transitions | 0 | 18 | 4 | 22 | 0
+bend | 2 | 12 | 3 | 15 | 5
+walk_or_run | 82 | 8 | 0 | 8 | 12
+exercise | 0 | 0 | 0 | 0 | 20
+dress_or_undress | 0 | 11 | 20 | 28 | 0
+
+闭集视觉谓词（独立于宽泛动作，不把这些阴性转成stretch等动作阴性）：
+hand_above_head: 16阳/24阴；独立源组16阳/24阴
+phone_against_ear: 20阳/20阴；独立源组20阳/20阴
+seated_or_reclining: 20阳/20阴；独立源组20阳/20阴
+vessel_at_mouth: 20阳/20阴；独立源组20阳/20阴
+
+严格20阳+20难阴并未对所有优先细动作达到；尤其揉眼、伸展、运动、穿脱细类的闭集阴性仍不足，必须据实报告，不能凭source0、未标或重复QB52补足。
+当前已显式审成False的序列negative候选有 7 个；仅对应所审采样窗口，未自动用于整段动作误报/小时评分。
+source clip原始标签可错；有core.errata.json保留独立源图复核纠错，现有core冻结不改。

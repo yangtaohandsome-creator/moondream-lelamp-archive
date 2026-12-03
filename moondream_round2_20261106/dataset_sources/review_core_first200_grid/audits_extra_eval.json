@@ -1,0 +1,3113 @@
+[
+  {
+    "scene_id": "coco2014_000000293811",
+    "local_index": 96,
+    "verified_positive_actions": [
+      "stand",
+      "look"
+    ],
+    "unclear_source_actions": [
+      "catch",
+      "run"
+    ],
+    "global_visible_actions": [
+      "stand",
+      "look"
+    ],
+    "visible_objects": [
+      "baseball_bat",
+      "baseball_glove",
+      "sports_ball"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Pitcher/fielding player has extended glove and wide stride. Ball contact/catching and running cannot be certified from this pose alone; no invented catch success.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_12.jpg",
+    "source_image_sha256": "060baf6eb54cf041fd4412c7420cd7d0968e23502daeb2c58fd5e469dbe44493",
+    "reviewed_at": "2026-11-06T23:36:49.423250+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000094033",
+    "local_index": 97,
+    "verified_positive_actions": [
+      "look",
+      "throw"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "look",
+      "throw"
+    ],
+    "visible_objects": [
+      "frisbee"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Disc visible in air in front of extended release arm; throwing supported.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_12.jpg",
+    "source_image_sha256": "c4a70556ec1071f34ecb6af56d07f607572dd10fa508cafcef011cdbbc59c894",
+    "reviewed_at": "2026-11-06T23:36:49.423281+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000257992",
+    "local_index": 98,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "look",
+      "hit"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "look",
+      "hit"
+    ],
+    "visible_objects": [
+      "baseball_bat",
+      "baseball_glove",
+      "chair"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Batter swinging through with bat; broad hitting action supported, exact ball contact not visible.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_12.jpg",
+    "source_image_sha256": "eec1c1e0f0213eca9a3bdd4b9459a638781a38fd5b6699d7b6ce9c18b18232a6",
+    "reviewed_at": "2026-11-06T23:36:49.423295+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000524333",
+    "local_index": 99,
+    "verified_positive_actions": [
+      "hold",
+      "sit",
+      "smile"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "hold",
+      "sit",
+      "smile"
+    ],
+    "visible_objects": [
+      "bottle",
+      "bowl",
+      "broccoli",
+      "chair",
+      "cup",
+      "dining_table",
+      "spoon"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Smiling seated woman holds beer glass away from mouth.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_12.jpg",
+    "source_image_sha256": "541e3b81fd421d24d810a1e03eab2de779f5c6c1a49e2c8d3de27d867cff5f0c",
+    "reviewed_at": "2026-11-06T23:36:49.423308+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000548962",
+    "local_index": 100,
+    "verified_positive_actions": [
+      "sit",
+      "work_on_computer"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "sit",
+      "work_on_computer"
+    ],
+    "visible_objects": [
+      "book",
+      "chair",
+      "clock",
+      "couch",
+      "cup",
+      "laptop",
+      "remote",
+      "tv"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Man mostly behind sofa, target crop shows hands using small laptop.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_12.jpg",
+    "source_image_sha256": "e7a373eb2147e4d5a63bd6795eed47f7d3956e744db18d939d81f0ee3874242c",
+    "reviewed_at": "2026-11-06T23:36:49.423320+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000290248",
+    "local_index": 101,
+    "verified_positive_actions": [
+      "stand"
+    ],
+    "unclear_source_actions": [
+      "walk"
+    ],
+    "global_visible_actions": [
+      "stand"
+    ],
+    "visible_objects": [
+      "backpack",
+      "handbag",
+      "suitcase",
+      "truck"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Red-shirted target stands among crowd with feet planted; walk ambiguous in this frame.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_12.jpg",
+    "source_image_sha256": "41f023e930039ac0be9173952f0942cf96be532cc5500f53a8bec2e9ef86bcd8",
+    "reviewed_at": "2026-11-06T23:36:49.423329+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000534734",
+    "local_index": 102,
+    "verified_positive_actions": [
+      "hold",
+      "run"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "hold",
+      "run"
+    ],
+    "visible_objects": [
+      "bench",
+      "sports_ball",
+      "tennis_racket"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Small tennis player runs holding racket.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_12.jpg",
+    "source_image_sha256": "c90b8e9ae45fe46278082e5a8128a8bd023a946f004c42c5fef58aaad21b0be4",
+    "reviewed_at": "2026-11-06T23:36:49.423339+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000410614",
+    "local_index": 103,
+    "verified_positive_actions": [
+      "look",
+      "jump",
+      "skateboard"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "look",
+      "jump",
+      "skateboard"
+    ],
+    "visible_objects": [
+      "skateboard"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Aerial skateboard jump shown in multi-exposure/composite sequence, not a pristine single person snapshot. Keep media condition separate.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_12.jpg",
+    "source_image_sha256": "f44da94e0fde8b34a70d7601ef4170aefbfa0747f4081f3903da87ef6e1ab1a5",
+    "reviewed_at": "2026-11-06T23:36:49.423348+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance.",
+    "media_type": "multi_panel_or_exposure_composite"
+  },
+  {
+    "scene_id": "coco2014_000000163412",
+    "local_index": 104,
+    "verified_positive_actions": [
+      "sit",
+      "ride",
+      "carry"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "sit",
+      "ride",
+      "carry"
+    ],
+    "visible_objects": [
+      "backpack",
+      "bicycle",
+      "car",
+      "handbag",
+      "traffic_light"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Back-facing cyclist with large bag, riding among crowd.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_13.jpg",
+    "source_image_sha256": "173d8f64a79d20abeb21c722999600656b6d2f3765447fac8dd7fbc834979ab1",
+    "reviewed_at": "2026-11-06T23:36:49.423356+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000488756",
+    "local_index": 105,
+    "verified_positive_actions": [
+      "stand",
+      "look",
+      "raise_hand"
+    ],
+    "unclear_source_actions": [
+      "catch"
+    ],
+    "global_visible_actions": [
+      "stand",
+      "look",
+      "raise_hand"
+    ],
+    "visible_objects": [
+      "frisbee",
+      "potted_plant"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Boy reaches toward incoming disc by pool; catch completion not shown. Multi-panel sequence composite should be tagged separately.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_13.jpg",
+    "source_image_sha256": "62f70fd51f8c66e7e5c34efd196b3fb492f4aebb7da1d427f0837b9fe655518d",
+    "reviewed_at": "2026-11-06T23:36:49.423365+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance.",
+    "media_type": "multi_panel_or_exposure_composite"
+  },
+  {
+    "scene_id": "coco2014_000000442746",
+    "local_index": 106,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "smile"
+    ],
+    "unclear_source_actions": [
+      "throw"
+    ],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "smile"
+    ],
+    "visible_objects": [
+      "car",
+      "frisbee"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Woman holds disc extended in preparation, no release visible.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_13.jpg",
+    "source_image_sha256": "a94c822ddd934183bc868b4a03c61c809a87bb1cb0bb90ccf1c5c06531bf94fc",
+    "reviewed_at": "2026-11-06T23:36:49.423373+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000358293",
+    "local_index": 107,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "look",
+      "hit"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "look",
+      "hit"
+    ],
+    "visible_objects": [
+      "chair",
+      "clock",
+      "sports_ball",
+      "tennis_racket"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Small blurred tennis serving/overhead-swing pose; broad racket hit/serve, contact not independently visible.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_13.jpg",
+    "source_image_sha256": "7eb0244fe18f0bc9deb5b6544c18f83a92d1cdc8b2ed90a47b918ed9b4473cce",
+    "reviewed_at": "2026-11-06T23:36:49.423385+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000207844",
+    "local_index": 108,
+    "verified_positive_actions": [
+      "hold",
+      "sit",
+      "look",
+      "read"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "hold",
+      "sit",
+      "look",
+      "read"
+    ],
+    "visible_objects": [
+      "book",
+      "chair",
+      "cup",
+      "umbrella"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Beach chair reader looks into open book.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_13.jpg",
+    "source_image_sha256": "2bed1ff1a283312893ad8c2918b04e6c80a3fdfaacd873124e9479469c53edb8",
+    "reviewed_at": "2026-11-06T23:36:49.423394+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000255691",
+    "local_index": 109,
+    "verified_positive_actions": [
+      "hold",
+      "sit",
+      "talk_on_phone"
+    ],
+    "unclear_source_actions": [
+      "lay",
+      "work_on_computer"
+    ],
+    "global_visible_actions": [
+      "hold",
+      "sit",
+      "talk_on_phone"
+    ],
+    "visible_objects": [
+      "book",
+      "chair",
+      "couch",
+      "laptop",
+      "tv"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Man seated forward with phone/hand at ear. Nearby laptop is not evidence of operating it; reclined/lying not shown.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_13.jpg",
+    "source_image_sha256": "d6d78bc4bda44c9a4a5dbe7c71c706b61d8e9b3089344751393ecc66ee93b2c7",
+    "reviewed_at": "2026-11-06T23:36:49.423404+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000356358",
+    "local_index": 110,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "look"
+    ],
+    "unclear_source_actions": [
+      "walk"
+    ],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "look"
+    ],
+    "visible_objects": [
+      "backpack",
+      "bus",
+      "clock",
+      "suitcase",
+      "truck",
+      "camera"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Tourist holds camera to face while feet planted; camera visible although not COCO80 category.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_13.jpg",
+    "source_image_sha256": "1202b5ee6dc5ca7aa92a0a338eb82d508ed5da36f201355c1ae34f2caaad6372",
+    "reviewed_at": "2026-11-06T23:36:49.423415+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000315195",
+    "local_index": 111,
+    "verified_positive_actions": [
+      "look",
+      "run"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "look",
+      "run"
+    ],
+    "visible_objects": [
+      "bottle",
+      "cup",
+      "fire_hydrant",
+      "traffic_light"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Runner passes spraying hydrant.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_13.jpg",
+    "source_image_sha256": "b37e5154ab6409066719cc1a8f3aae9dfda82cf154c2babe3537993c8318e1e8",
+    "reviewed_at": "2026-11-06T23:36:49.423425+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000357109",
+    "local_index": 112,
+    "verified_positive_actions": [
+      "look",
+      "jump",
+      "skateboard"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "look",
+      "jump",
+      "skateboard"
+    ],
+    "visible_objects": [
+      "skateboard"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Airborne skater over stairs with board under feet.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_14.jpg",
+    "source_image_sha256": "7cd9e361e4e05d284feee98694dfb83b7cd0c0c5ec2d018c82486228e1a4d86c",
+    "reviewed_at": "2026-11-06T23:36:49.423434+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000227399",
+    "local_index": 113,
+    "verified_positive_actions": [
+      "stand",
+      "walk",
+      "look",
+      "carry"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "stand",
+      "walk",
+      "look",
+      "carry"
+    ],
+    "visible_objects": [
+      "backpack",
+      "bicycle",
+      "handbag",
+      "motorcycle",
+      "suitcase",
+      "train"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Backpack tourist takes step along street next to tourist train.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_14.jpg",
+    "source_image_sha256": "8215d52085a5c93de3aeb09ee0a8be74c2b7af3c49f3c8068d72edd745809773",
+    "reviewed_at": "2026-11-06T23:36:49.423443+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000070258",
+    "local_index": 114,
+    "verified_positive_actions": [
+      "stand",
+      "look",
+      "raise_hand"
+    ],
+    "unclear_source_actions": [
+      "catch"
+    ],
+    "global_visible_actions": [
+      "stand",
+      "look",
+      "raise_hand"
+    ],
+    "visible_objects": [
+      "frisbee"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Child reaches toward green disc still above hands; no successful catch observed.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_14.jpg",
+    "source_image_sha256": "9379ce23e4311109a5a4b87141aea4ac4a7661e3f64a51a4c3a0af4cbfd9bc85",
+    "reviewed_at": "2026-11-06T23:36:49.423453+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000489944",
+    "local_index": 115,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "look"
+    ],
+    "unclear_source_actions": [
+      "throw"
+    ],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "look"
+    ],
+    "visible_objects": [
+      "backpack",
+      "dog",
+      "frisbee"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Woman holds two discs, one at chest and one to side; no disc release in frame.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_14.jpg",
+    "source_image_sha256": "03dc41e4ff8b7c5e3fbb312b9f50f2370b618c9c4f59f65dc3334ad7fb5ddaef",
+    "reviewed_at": "2026-11-06T23:36:49.423461+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000083172",
+    "local_index": 116,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "look",
+      "raise_hand"
+    ],
+    "unclear_source_actions": [
+      "hit"
+    ],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "look",
+      "raise_hand"
+    ],
+    "visible_objects": [
+      "chair",
+      "sports_ball",
+      "tennis_racket"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Tennis serve preparation with ball-toss arm overhead and racket extended before strike. Exact hitting not visible.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_14.jpg",
+    "source_image_sha256": "1dd4184fea36118ad4cfae383fe057efa4c76acae104e18f9018b9a533351dad",
+    "reviewed_at": "2026-11-06T23:36:49.423472+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000253964",
+    "local_index": 117,
+    "verified_positive_actions": [
+      "sit",
+      "ride"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "sit",
+      "ride"
+    ],
+    "visible_objects": [
+      "car",
+      "chair",
+      "dining_table",
+      "fire_hydrant",
+      "motorcycle",
+      "potted_plant",
+      "traffic_light",
+      "umbrella"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Helmeted person rides motorcycle; separate wheelie rider nearby.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_14.jpg",
+    "source_image_sha256": "02b64a71b4aae277fffb7c8bddf351bdf6b1b95cdb9f75317dde5d199600ec36",
+    "reviewed_at": "2026-11-06T23:36:49.423480+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000354976",
+    "local_index": 118,
+    "verified_positive_actions": [
+      "sit",
+      "look",
+      "work_on_computer"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "sit",
+      "look",
+      "work_on_computer"
+    ],
+    "visible_objects": [
+      "cell_phone",
+      "chair",
+      "clock",
+      "laptop",
+      "mouse",
+      "tv"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Woman at desk has hands at keyboard/controls and looks toward monitor.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_14.jpg",
+    "source_image_sha256": "e84aee3a69993d612808cac364fe5f04c759696306baa974f381b0ab9029edbd",
+    "reviewed_at": "2026-11-06T23:36:49.423488+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000090616",
+    "local_index": 119,
+    "verified_positive_actions": [
+      "stand",
+      "walk"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "stand",
+      "walk"
+    ],
+    "visible_objects": [
+      "car",
+      "handbag",
+      "traffic_light"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Small back-facing pedestrian steps near crosswalk.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_14.jpg",
+    "source_image_sha256": "bf8e9d7f90e2df46f664af6f4298c605cb2c21a8e8bd7054d9500d05d9557220",
+    "reviewed_at": "2026-11-06T23:36:49.423495+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000332930",
+    "local_index": 120,
+    "verified_positive_actions": [
+      "stand",
+      "run"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "stand",
+      "run"
+    ],
+    "visible_objects": [
+      "baseball_glove"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Baseball runner moving along baseline with arms/legs in stride.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_15.jpg",
+    "source_image_sha256": "982643cb994e2ab8d9fc6bb95325b3f508fe193e49c759ac30ba63c5ae643b99",
+    "reviewed_at": "2026-11-06T23:36:49.423508+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000322629",
+    "local_index": 121,
+    "verified_positive_actions": [
+      "jump",
+      "skateboard"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "jump",
+      "skateboard"
+    ],
+    "visible_objects": [
+      "skateboard"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Skater airborne/inverted over bowl wall, board visible.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_15.jpg",
+    "source_image_sha256": "ed314792f2f716eacd95c81ad4cde06b7fbd7b6b0349263fbd308b17ffc8894b",
+    "reviewed_at": "2026-11-06T23:36:49.423519+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000191845",
+    "local_index": 122,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "walk",
+      "carry"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "walk",
+      "carry"
+    ],
+    "visible_objects": [
+      "handbag",
+      "suitcase",
+      "umbrella"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Target walks across striped pavement holding umbrella and bag.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_15.jpg",
+    "source_image_sha256": "2b3697e31367d0698f6edb4bbed5b7fb25db0831bda2406ea7e65c327f3fe4d5",
+    "reviewed_at": "2026-11-06T23:36:49.423528+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000028676",
+    "local_index": 123,
+    "verified_positive_actions": [
+      "look",
+      "jump",
+      "raise_hand"
+    ],
+    "unclear_source_actions": [
+      "hold",
+      "catch"
+    ],
+    "global_visible_actions": [
+      "look",
+      "jump",
+      "raise_hand"
+    ],
+    "visible_objects": [
+      "frisbee"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Both feet airborne and hands reaching toward disc slightly above them; secure catch/hold not yet shown.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_15.jpg",
+    "source_image_sha256": "6a160505e2d61c163ee75bb6b81e813bb0c15410fc0bdf516efb33d99c36a5d4",
+    "reviewed_at": "2026-11-06T23:36:49.423536+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000340508",
+    "local_index": 124,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "look"
+    ],
+    "unclear_source_actions": [
+      "throw"
+    ],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "look"
+    ],
+    "visible_objects": [
+      "frisbee"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Red-shirted player holds disc at side in preparatory throwing stance, no release visible.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_15.jpg",
+    "source_image_sha256": "6366877011d902651a964cbe5efbb599032edefe3662109d9ef2d7dc2262f160",
+    "reviewed_at": "2026-11-06T23:36:49.423543+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000289842",
+    "local_index": 125,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "look",
+      "raise_hand"
+    ],
+    "unclear_source_actions": [
+      "hit"
+    ],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "look",
+      "raise_hand"
+    ],
+    "visible_objects": [
+      "bench",
+      "chair",
+      "sports_ball",
+      "tennis_racket"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Tennis player tosses/prepares serve before racket strike; contact not shown.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_15.jpg",
+    "source_image_sha256": "e83e6ca66f9028ade8a0d5d126d48aff36662114da554357a408ca7578542f15",
+    "reviewed_at": "2026-11-06T23:36:49.423551+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000360494",
+    "local_index": 126,
+    "verified_positive_actions": [
+      "sit"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "sit"
+    ],
+    "visible_objects": [
+      "chair",
+      "handbag",
+      "umbrella"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Small reclining beach visitor sits on lounge chair.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_15.jpg",
+    "source_image_sha256": "ffd47ea1c4bdcf00826ea12e2fbd91cb7899f8d60aad4c0a4c5a1344165094e4",
+    "reviewed_at": "2026-11-06T23:36:49.423558+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000113058",
+    "local_index": 127,
+    "verified_positive_actions": [
+      "sit",
+      "look",
+      "lay",
+      "work_on_computer"
+    ],
+    "unclear_source_actions": [
+      "hold"
+    ],
+    "global_visible_actions": [
+      "sit",
+      "look",
+      "lay",
+      "work_on_computer"
+    ],
+    "visible_objects": [
+      "book",
+      "couch",
+      "laptop",
+      "tv"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Person reclines with laptop above torso/lap, looking at and using computer. Whether hands actively hold it is not clear.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_15.jpg",
+    "source_image_sha256": "6bd900b74225bf4e09a7b1554c83e3a4867e6e82226c58909bdb574ca3758ca7",
+    "reviewed_at": "2026-11-06T23:36:49.423566+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000144243",
+    "local_index": 128,
+    "verified_positive_actions": [
+      "stand",
+      "walk",
+      "look"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "stand",
+      "walk",
+      "look"
+    ],
+    "visible_objects": [
+      "car",
+      "sports_ball"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Target is blue-shirted background man walking by sideline, not foreground soccer child.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_16.jpg",
+    "source_image_sha256": "0f7b5a8a90f3bc6c7229727a1126e3478618404d1469ecff3b48e41cb8efe086",
+    "reviewed_at": "2026-11-06T23:36:49.423574+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000007260",
+    "local_index": 129,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "look",
+      "run"
+    ],
+    "unclear_source_actions": [
+      "jump"
+    ],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "look",
+      "run"
+    ],
+    "visible_objects": [
+      "sports_ball",
+      "tennis_racket"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "White tennis player strides/lunges holding racket; both-feet airborne evidence too weak to certify jump.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_16.jpg",
+    "source_image_sha256": "0b1d07936c0574a5b2ffe406f9b9ab908e6ecdcb2c7d18e77f094519d3e9c5f8",
+    "reviewed_at": "2026-11-06T23:36:49.423584+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000542127",
+    "local_index": 130,
+    "verified_positive_actions": [
+      "hold",
+      "look",
+      "jump",
+      "ski"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "hold",
+      "look",
+      "jump",
+      "ski"
+    ],
+    "visible_objects": [
+      "skis"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Inverted aerial skier with skis/poles, clear airborne action.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_16.jpg",
+    "source_image_sha256": "5a0086f9f1cf9ba806022f5c766e3991ba07cbd816b65f64fa5ad8a7a3734abc",
+    "reviewed_at": "2026-11-06T23:36:49.423599+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000375286",
+    "local_index": 131,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "walk",
+      "carry",
+      "use_phone"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "walk",
+      "carry",
+      "use_phone"
+    ],
+    "visible_objects": [
+      "backpack",
+      "cell_phone",
+      "handbag",
+      "potted_plant",
+      "suitcase"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Red-dressed pedestrian walks looking down at handheld phone/device.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_16.jpg",
+    "source_image_sha256": "04649846a65d78ecf6e5389a3df976b8d399663f623445068c35e09c6d49e8f7",
+    "reviewed_at": "2026-11-06T23:36:49.423611+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000015846",
+    "local_index": 132,
+    "verified_positive_actions": [
+      "stand",
+      "look",
+      "jump",
+      "raise_hand"
+    ],
+    "unclear_source_actions": [
+      "catch",
+      "run"
+    ],
+    "global_visible_actions": [
+      "stand",
+      "look",
+      "jump",
+      "raise_hand"
+    ],
+    "visible_objects": [
+      "bench",
+      "frisbee"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Blue-shirted boy airborne reaching overhead; secure disc contact and running phase not visible.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_16.jpg",
+    "source_image_sha256": "8cb4640da0d358c926109c9c5a1dc52e15e2808727c3d537f4e39fdc7b293d46",
+    "reviewed_at": "2026-11-06T23:36:49.423619+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000082986",
+    "local_index": 133,
+    "verified_positive_actions": [
+      "stand",
+      "look",
+      "throw"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "stand",
+      "look",
+      "throw"
+    ],
+    "visible_objects": [
+      "frisbee"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Shirtless man's arm extended toward released disc visible in flight.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_16.jpg",
+    "source_image_sha256": "e7f137f0d3721b27156871278f6f1b9309541444d2dc8095f109e46cf013e8aa",
+    "reviewed_at": "2026-11-06T23:36:49.423627+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000344878",
+    "local_index": 134,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "look"
+    ],
+    "unclear_source_actions": [
+      "hit"
+    ],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "look"
+    ],
+    "visible_objects": [
+      "baseball_bat",
+      "baseball_glove",
+      "bench"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Baseball batter holds bat behind shoulder in ready stance; not yet swinging/hitting.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_16.jpg",
+    "source_image_sha256": "68d8810a1b539834d1ce8d10f3607b85bfe246c44ccc630b680b426a4b79c493",
+    "reviewed_at": "2026-11-06T23:36:49.423634+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000070744",
+    "local_index": 135,
+    "verified_positive_actions": [
+      "hold",
+      "sit",
+      "look"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "hold",
+      "sit",
+      "look"
+    ],
+    "visible_objects": [
+      "bicycle",
+      "bottle",
+      "bowl",
+      "chair",
+      "cup",
+      "dining_table",
+      "motorcycle",
+      "potted_plant",
+      "sports_ball",
+      "surfboard",
+      "wine_glass",
+      "camera"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Seated photographer holds camera to face; other diners behind.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_16.jpg",
+    "source_image_sha256": "9884bf6573059aa5412fa554868b3c6f13a86b854dde8bdf8091487d269619ad",
+    "reviewed_at": "2026-11-06T23:36:49.423642+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000577614",
+    "local_index": 136,
+    "verified_positive_actions": [
+      "sit",
+      "look",
+      "work_on_computer"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "sit",
+      "look",
+      "work_on_computer"
+    ],
+    "visible_objects": [
+      "backpack",
+      "bench",
+      "cell_phone",
+      "dining_table",
+      "handbag",
+      "laptop"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Woman seated at long table with hand at laptop keyboard.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_17.jpg",
+    "source_image_sha256": "e0cf1c9dab4ed05887eb46bcba1405f92f1d42d76f1d225cd7ed3bbfdc26226b",
+    "reviewed_at": "2026-11-06T23:36:49.423650+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000576650",
+    "local_index": 137,
+    "verified_positive_actions": [
+      "stand",
+      "walk"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "stand",
+      "walk"
+    ],
+    "visible_objects": [
+      "backpack",
+      "bicycle",
+      "car",
+      "handbag",
+      "motorcycle",
+      "tie",
+      "traffic_light"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "White-shirted pedestrian steps across busy intersection.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_17.jpg",
+    "source_image_sha256": "6d1fcba6cb62482a0088d45464f2b0048c064fdeb9d10e9f2d1f8c03f0c32484",
+    "reviewed_at": "2026-11-06T23:36:49.423660+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000130699",
+    "local_index": 138,
+    "verified_positive_actions": [
+      "stand",
+      "run"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "stand",
+      "run"
+    ],
+    "visible_objects": [
+      "car",
+      "frisbee",
+      "truck"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Green-clad player runs on field, arms/legs in stride.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_17.jpg",
+    "source_image_sha256": "d03e2319292a5fbaca1008059647103325ead81a3088dafabf4665cf9e79c48d",
+    "reviewed_at": "2026-11-06T23:36:49.423668+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000133386",
+    "local_index": 139,
+    "verified_positive_actions": [
+      "look",
+      "skateboard"
+    ],
+    "unclear_source_actions": [
+      "jump"
+    ],
+    "global_visible_actions": [
+      "look",
+      "skateboard"
+    ],
+    "visible_objects": [
+      "skateboard"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Skater with raised knee and tilted board at platform; feet/board ground separation too ambiguous to certify full jump.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_17.jpg",
+    "source_image_sha256": "a42d590e4f5492a3710413657f59bb1c1045d1043ad559a15d72e005e29b4e23",
+    "reviewed_at": "2026-11-06T23:36:49.423675+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000068128",
+    "local_index": 140,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "walk",
+      "carry"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "walk",
+      "carry"
+    ],
+    "visible_objects": [
+      "backpack",
+      "handbag",
+      "suitcase",
+      "train"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Traveler walks along station platform pulling bag.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_17.jpg",
+    "source_image_sha256": "8a8234d3c4f088bb26090aefb7f2a63719b68f342c8752107cf66729a0d8a867",
+    "reviewed_at": "2026-11-06T23:36:49.423685+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000312783",
+    "local_index": 141,
+    "verified_positive_actions": [
+      "stand",
+      "jump",
+      "raise_hand"
+    ],
+    "unclear_source_actions": [
+      "catch"
+    ],
+    "global_visible_actions": [
+      "stand",
+      "jump",
+      "raise_hand"
+    ],
+    "visible_objects": [
+      "frisbee"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Two players leap reaching overhead; disc/secure catch near cropped top edge is not visible enough.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_17.jpg",
+    "source_image_sha256": "5aeb841cb9a46892f6c63c7e1e301360970a9ba8b694daec8be21a1e2cff95f1",
+    "reviewed_at": "2026-11-06T23:36:49.423694+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000529806",
+    "local_index": 142,
+    "verified_positive_actions": [
+      "stand",
+      "look",
+      "throw",
+      "run"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "stand",
+      "look",
+      "throw",
+      "run"
+    ],
+    "visible_objects": [
+      "frisbee"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Player's extended arm follows release toward disc visibly in flight, moving stride.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_17.jpg",
+    "source_image_sha256": "51369b502fa63123b858021c9e9ae1059acc1e4ecaabe3b0a20433a242defeb4",
+    "reviewed_at": "2026-11-06T23:36:49.423702+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000562622",
+    "local_index": 143,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "look"
+    ],
+    "unclear_source_actions": [
+      "hit"
+    ],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "look"
+    ],
+    "visible_objects": [
+      "baseball_bat",
+      "baseball_glove"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Baseball player holds bat over shoulder ready/warm-up; ball contact absent.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_17.jpg",
+    "source_image_sha256": "b41a279a155e62f54b135b96f8967c6955b8ee11f65083735cf0ba78b4b44c0a",
+    "reviewed_at": "2026-11-06T23:36:49.423710+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000106909",
+    "local_index": 144,
+    "verified_positive_actions": [
+      "sit",
+      "hold",
+      "drink"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "sit",
+      "hold",
+      "drink"
+    ],
+    "visible_objects": [
+      "bowl",
+      "chair",
+      "cup",
+      "dining_table",
+      "umbrella"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Street diner has cup at mouth; sitting and drinking supported beyond source sit-only label.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_18.jpg",
+    "source_image_sha256": "58f4291419c4dd16dbdf53aa0ea8b09b13c4ec22bb5e589407b5e0c0020eb8ec",
+    "reviewed_at": "2026-11-06T23:36:49.423717+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000272242",
+    "local_index": 145,
+    "verified_positive_actions": [],
+    "unclear_source_actions": [
+      "work_on_computer"
+    ],
+    "global_visible_actions": [],
+    "visible_objects": [
+      "bottle",
+      "chair",
+      "couch",
+      "cup",
+      "keyboard",
+      "laptop",
+      "remote"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Target is mostly cropped upper arm/torso behind laptop; hand/keyboard interaction not visible enough to determine action. Explicitly action_determinable=false for marked target, not an automatic consequence of missing source labels.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_18.jpg",
+    "source_image_sha256": "38650f670a7d752632d84050a03a721fcaab6eb2f294f503cfde8ca8edfb43fa",
+    "reviewed_at": "2026-11-06T23:36:49.423727+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance.",
+    "action_determinable": false
+  },
+  {
+    "scene_id": "coco2014_000000139749",
+    "local_index": 146,
+    "verified_positive_actions": [
+      "hold",
+      "stand"
+    ],
+    "unclear_source_actions": [
+      "walk"
+    ],
+    "global_visible_actions": [
+      "hold",
+      "stand"
+    ],
+    "visible_objects": [
+      "handbag",
+      "suitcase",
+      "umbrella"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Airport target stands with small item/strap, feet planted rather than walking.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_18.jpg",
+    "source_image_sha256": "3333bf6f5230f0a954e4f0ce9c9eed64fab6315c97dad27caab48a0372d4f419",
+    "reviewed_at": "2026-11-06T23:36:49.423738+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000042979",
+    "local_index": 147,
+    "verified_positive_actions": [
+      "stand",
+      "run"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "stand",
+      "run"
+    ],
+    "visible_objects": [
+      "frisbee",
+      "umbrella"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Woman on sports field running, hand near side of face; exact secondary hand action uncertain.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_18.jpg",
+    "source_image_sha256": "4565851433377b4e2096c5863d7692ccd276034d64d9be054711d817e13a7201",
+    "reviewed_at": "2026-11-06T23:36:49.423746+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000001176",
+    "local_index": 148,
+    "verified_positive_actions": [
+      "look",
+      "jump",
+      "skateboard"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "look",
+      "jump",
+      "skateboard"
+    ],
+    "visible_objects": [
+      "bench",
+      "skateboard"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Airborne skateboarder, fisheye/circular lens rendering.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_18.jpg",
+    "source_image_sha256": "0b5ae73cb718a897db43cc2e2f8f53039bd7941d515e0b191ed714943e5fb0fa",
+    "reviewed_at": "2026-11-06T23:36:49.423753+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000277291",
+    "local_index": 149,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "walk",
+      "carry"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "walk",
+      "carry"
+    ],
+    "visible_objects": [
+      "backpack",
+      "bus",
+      "car",
+      "handbag",
+      "suitcase",
+      "traffic_light",
+      "truck",
+      "umbrella"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Pink-clad pedestrian walks with umbrella and handbag.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_18.jpg",
+    "source_image_sha256": "e3f0e8c7d2fd2e3afebfef670f876604b9d856f52df4eff0ba1b48e43253e10f",
+    "reviewed_at": "2026-11-06T23:36:49.423761+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000496768",
+    "local_index": 150,
+    "verified_positive_actions": [
+      "stand",
+      "look",
+      "raise_hand"
+    ],
+    "unclear_source_actions": [
+      "catch"
+    ],
+    "global_visible_actions": [
+      "stand",
+      "look",
+      "raise_hand"
+    ],
+    "visible_objects": [
+      "frisbee"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Beach player reaches for disc still distant overhead; secure catch not shown.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_18.jpg",
+    "source_image_sha256": "330c72003d259356a01d18a751f50fa979a26ac527697f7a09098a09be6c533a",
+    "reviewed_at": "2026-11-06T23:36:49.423770+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000287402",
+    "local_index": 151,
+    "verified_positive_actions": [
+      "stand",
+      "throw"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "stand",
+      "throw"
+    ],
+    "visible_objects": [
+      "frisbee",
+      "tennis_racket"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Disc in flight just in front of man after low arm release; throwing visible.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_18.jpg",
+    "source_image_sha256": "8892dd4fa01ddd65d2aded7248b338963d1ec3b75b2965fdf8f2a4f4ceb6b6b1",
+    "reviewed_at": "2026-11-06T23:36:49.423780+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000320524",
+    "local_index": 152,
+    "verified_positive_actions": [
+      "hold",
+      "hit"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "hold",
+      "hit"
+    ],
+    "visible_objects": [
+      "baseball_bat",
+      "baseball_glove"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Batter extends bat through swing; hitting/swinging supported, exact contact not shown.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_19.jpg",
+    "source_image_sha256": "8c584791c5c32def5da7ac6da7f2aa78da49a032a1feeabee5d46262440eb67a",
+    "reviewed_at": "2026-11-06T23:36:49.423787+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000165225",
+    "local_index": 153,
+    "verified_positive_actions": [
+      "sit"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "sit"
+    ],
+    "visible_objects": [
+      "chair",
+      "laptop",
+      "tie"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Seminar attendee seated facing presentation.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_19.jpg",
+    "source_image_sha256": "730b718d49a2b13be65047fd73bfd1ec13aaef972592feef284168988b30d27c",
+    "reviewed_at": "2026-11-06T23:36:49.423799+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000257421",
+    "local_index": 154,
+    "verified_positive_actions": [
+      "sit",
+      "look",
+      "work_on_computer"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "sit",
+      "look",
+      "work_on_computer"
+    ],
+    "visible_objects": [
+      "book",
+      "chair",
+      "cup",
+      "laptop",
+      "mouse"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Man at computer with one hand on controls and other near mouth, looking at screen.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_19.jpg",
+    "source_image_sha256": "da7ab470c551e08f48f2c76a1ec5e7f5b8315e17cf32471ac7aede00655a19fd",
+    "reviewed_at": "2026-11-06T23:36:49.423809+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000527248",
+    "local_index": 155,
+    "verified_positive_actions": [
+      "stand",
+      "walk"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "stand",
+      "walk"
+    ],
+    "visible_objects": [
+      "clock",
+      "bicycle"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Blue-shirted pedestrian walks next to bicycle in crowd.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_19.jpg",
+    "source_image_sha256": "8327f66a001447883b436d163f62b1ac9d59e75375b0e11b73d3af01b24bf4b2",
+    "reviewed_at": "2026-11-06T23:36:49.423816+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000506489",
+    "local_index": 156,
+    "verified_positive_actions": [
+      "stand",
+      "look",
+      "run"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "stand",
+      "look",
+      "run"
+    ],
+    "visible_objects": [
+      "car",
+      "fire_hydrant",
+      "potted_plant",
+      "traffic_light",
+      "truck"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Runner crosses street, both feet/legs in running stride.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_19.jpg",
+    "source_image_sha256": "9d87715b8b975dea8a3657d829410ee608ae23f9ee1a044d53f2bd22229ba324",
+    "reviewed_at": "2026-11-06T23:36:49.423824+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000362005",
+    "local_index": 157,
+    "verified_positive_actions": [
+      "hold",
+      "look",
+      "jump",
+      "skateboard"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "hold",
+      "look",
+      "jump",
+      "skateboard"
+    ],
+    "visible_objects": [
+      "backpack",
+      "skateboard"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Skater airborne grabbing skateboard with hand.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_19.jpg",
+    "source_image_sha256": "f76e4d7d0253570f02af674255f36ae1c9cd82a86774a3cfe55bdee56b4d63db",
+    "reviewed_at": "2026-11-06T23:36:49.423831+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000005476",
+    "local_index": 158,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "walk",
+      "carry"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "walk",
+      "carry"
+    ],
+    "visible_objects": [
+      "surfboard"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Beach surfer carries board toward water.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_19.jpg",
+    "source_image_sha256": "94fe409c5de506e1d91c8ffe2ea74ddc7ef5be7a08c394da41a328da57b1efe8",
+    "reviewed_at": "2026-11-06T23:36:49.423838+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000317018",
+    "local_index": 159,
+    "verified_positive_actions": [
+      "stand",
+      "walk",
+      "look"
+    ],
+    "unclear_source_actions": [
+      "catch",
+      "run"
+    ],
+    "global_visible_actions": [
+      "stand",
+      "walk",
+      "look"
+    ],
+    "visible_objects": [
+      "tree"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Man steps through wooded disc-golf scene with arm extended. No secure disc contact visible; walking rather than certifiable running.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_19.jpg",
+    "source_image_sha256": "10ab58c3ce0416ca94148003915a68de6c36c1b269b9be3e8c6375321a00628f",
+    "reviewed_at": "2026-11-06T23:36:49.423846+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000428218",
+    "local_index": 160,
+    "verified_positive_actions": [
+      "stand",
+      "look",
+      "throw"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "stand",
+      "look",
+      "throw"
+    ],
+    "visible_objects": [
+      "frisbee"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Disc visibly in flight away from target after release in yard.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_20.jpg",
+    "source_image_sha256": "b53032a3f28959b625d5bf40339468edfe7cfaea28e5ceb61d5b99db04f89c03",
+    "reviewed_at": "2026-11-06T23:36:49.423857+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000466840",
+    "local_index": 161,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "look",
+      "hit"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "look",
+      "hit"
+    ],
+    "visible_objects": [
+      "baseball_bat",
+      "baseball_glove",
+      "sports_ball"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Batter follows through with bat after swing.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_20.jpg",
+    "source_image_sha256": "6e8dbd9b9c0d5741006c799d93b95350eac69d913e73e8c40f59d8daf7d154b5",
+    "reviewed_at": "2026-11-06T23:36:49.423867+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000195750",
+    "local_index": 162,
+    "verified_positive_actions": [
+      "sit"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "sit"
+    ],
+    "visible_objects": [
+      "chair",
+      "cup",
+      "dining_table",
+      "handbag",
+      "surfboard"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Back-facing woman seated at waterside bar, separate paddleboarder foreground.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_20.jpg",
+    "source_image_sha256": "2edc4d5827d1d859ebc40b6a6fd5e6e348777751bf579db7f1c249cc8698db18",
+    "reviewed_at": "2026-11-06T23:36:49.423877+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000181499",
+    "local_index": 163,
+    "verified_positive_actions": [
+      "hold"
+    ],
+    "unclear_source_actions": [
+      "work_on_computer"
+    ],
+    "global_visible_actions": [
+      "hold"
+    ],
+    "visible_objects": [
+      "keyboard",
+      "laptop",
+      "cd"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Only hand holding optical disc in front of laptop; keyboard use not visible, classify holding rather than force computer-operation label.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_20.jpg",
+    "source_image_sha256": "81c0c82b9532e32aa55cc9d8b8bc28d07c8cd83e44221fc85facb020f7d39423",
+    "reviewed_at": "2026-11-06T23:36:49.423885+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000002890",
+    "local_index": 164,
+    "verified_positive_actions": [
+      "stand",
+      "walk",
+      "ski"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "stand",
+      "walk",
+      "ski"
+    ],
+    "visible_objects": [
+      "car",
+      "handbag",
+      "skis",
+      "traffic_light"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Black-clad skier moves on snowy street with skis/poles.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_20.jpg",
+    "source_image_sha256": "32cb46d54d230c65da3152adbf274a9db331d2fd20f7cfe80f9826d1d323672c",
+    "reviewed_at": "2026-11-06T23:36:49.423892+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000574282",
+    "local_index": 165,
+    "verified_positive_actions": [
+      "stand",
+      "look",
+      "run"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "stand",
+      "look",
+      "run"
+    ],
+    "visible_objects": [
+      "sports_ball"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Black/yellow football player runs while tracking ball.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_20.jpg",
+    "source_image_sha256": "5d972f5585eef506c73f3f6f45ec1476b81d2a1513321354388f2df59b7a195b",
+    "reviewed_at": "2026-11-06T23:36:49.423902+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000434746",
+    "local_index": 166,
+    "verified_positive_actions": [
+      "look",
+      "jump",
+      "skateboard"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "look",
+      "jump",
+      "skateboard"
+    ],
+    "visible_objects": [
+      "car",
+      "skateboard",
+      "truck"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Airborne skater, skateboard separated from ground beneath feet.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_20.jpg",
+    "source_image_sha256": "96dd3ba7e85ed7d93de880a7333dffda3d239bbd6a9a75f8e72d170b77162539",
+    "reviewed_at": "2026-11-06T23:36:49.423909+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000449432",
+    "local_index": 167,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "carry"
+    ],
+    "unclear_source_actions": [
+      "look"
+    ],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "carry"
+    ],
+    "visible_objects": [
+      "backpack",
+      "bus",
+      "handbag",
+      "suitcase"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Uniformed woman carries shopping bag by bus, viewed from rear; specific gaze not clear.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_20.jpg",
+    "source_image_sha256": "8f9aded677bac57da1d4b55e370dbc97456b332ccfb5620d4cd20917843aa830",
+    "reviewed_at": "2026-11-06T23:36:49.423917+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000259097",
+    "local_index": 168,
+    "verified_positive_actions": [
+      "stand",
+      "look",
+      "raise_hand"
+    ],
+    "unclear_source_actions": [
+      "jump",
+      "catch"
+    ],
+    "global_visible_actions": [
+      "stand",
+      "look",
+      "raise_hand"
+    ],
+    "visible_objects": [
+      "frisbee"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Person reaches overhead for disc above hand; legs hidden in tall grass, no secure catch or airborne feet certified.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_21.jpg",
+    "source_image_sha256": "23acc13dba72469607a7e61b6c2fd6e0e2c73dfa33fff340424bd6c805ac8cfc",
+    "reviewed_at": "2026-11-06T23:36:49.423925+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000179584",
+    "local_index": 169,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "look"
+    ],
+    "unclear_source_actions": [
+      "throw"
+    ],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "look"
+    ],
+    "visible_objects": [
+      "frisbee"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Child holds blue disc beside body in preparation, not released.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_21.jpg",
+    "source_image_sha256": "6402dd1f5e4ea9b07d3959c6d3b22d36f85daaf3bc96bb2d4e216fe54c900353",
+    "reviewed_at": "2026-11-06T23:36:49.423932+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000261487",
+    "local_index": 170,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "look",
+      "hit"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "look",
+      "hit"
+    ],
+    "visible_objects": [
+      "car",
+      "handbag",
+      "sports_ball",
+      "tennis_racket"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Child swings racket toward nearby ball in multi-panel tennis collage; keep media condition separate.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_21.jpg",
+    "source_image_sha256": "a47c1aa8df98efa857d91c156c5c22833ea718e09c935970c21c19df707a87e4",
+    "reviewed_at": "2026-11-06T23:36:49.423944+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance.",
+    "media_type": "multi_panel_or_exposure_composite"
+  },
+  {
+    "scene_id": "coco2014_000000456730",
+    "local_index": 171,
+    "verified_positive_actions": [
+      "sit",
+      "ride",
+      "look"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "sit",
+      "ride",
+      "look"
+    ],
+    "visible_objects": [
+      "backpack",
+      "chair",
+      "handbag",
+      "laptop",
+      "train"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Seated passenger visible through strongly reflected/blurred train window.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_21.jpg",
+    "source_image_sha256": "ded6ce253984bca903b64c330e58b596e5fab447bd5cf6f26061eada256043b2",
+    "reviewed_at": "2026-11-06T23:36:49.423979+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000294176",
+    "local_index": 172,
+    "verified_positive_actions": [
+      "stand",
+      "walk"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "stand",
+      "walk"
+    ],
+    "visible_objects": [
+      "backpack",
+      "bicycle",
+      "clock",
+      "handbag",
+      "tie",
+      "umbrella"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Back-facing man walks up station/urban steps.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_21.jpg",
+    "source_image_sha256": "c5bf48a6bde4361b77e7566c938c2e66884363facb1e7b28ee14c809bfed869c",
+    "reviewed_at": "2026-11-06T23:36:49.423988+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000328668",
+    "local_index": 173,
+    "verified_positive_actions": [
+      "look",
+      "run"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "look",
+      "run"
+    ],
+    "visible_objects": [
+      "bench",
+      "car",
+      "frisbee"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Blue-shirted player runs tracking disc in front.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_21.jpg",
+    "source_image_sha256": "4a1df599794aa34b171b68694bb18a269178caa2f2e80cf0a0d424ccb2942b60",
+    "reviewed_at": "2026-11-06T23:36:49.423996+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000146397",
+    "local_index": 174,
+    "verified_positive_actions": [
+      "stand",
+      "look",
+      "jump",
+      "skateboard"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "stand",
+      "look",
+      "jump",
+      "skateboard"
+    ],
+    "visible_objects": [
+      "skateboard"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Skateboarding sequence composite shows jump over curb; repeated same person are not independent people/samples.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_21.jpg",
+    "source_image_sha256": "3fb31041d8bb7c1a0dad2437069d43ecccf5de13590c2f5800bef2d95b177e78",
+    "reviewed_at": "2026-11-06T23:36:49.424013+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance.",
+    "media_type": "multi_panel_or_exposure_composite"
+  },
+  {
+    "scene_id": "coco2014_000000086439",
+    "local_index": 175,
+    "verified_positive_actions": [
+      "stand",
+      "walk",
+      "carry"
+    ],
+    "unclear_source_actions": [
+      "hold"
+    ],
+    "global_visible_actions": [
+      "stand",
+      "walk",
+      "carry"
+    ],
+    "visible_objects": [
+      "car",
+      "handbag",
+      "traffic_light",
+      "truck",
+      "umbrella"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Rainy street pedestrian partly hidden behind pole, walking with bag; exact hand-held object obscured.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_21.jpg",
+    "source_image_sha256": "76c42caf88eeb04e1981dea28c6982401a3487f7f08de663721c67d15839dfae",
+    "reviewed_at": "2026-11-06T23:36:49.424024+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000566651",
+    "local_index": 176,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "look"
+    ],
+    "unclear_source_actions": [
+      "hit"
+    ],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "look"
+    ],
+    "visible_objects": [
+      "sports_ball",
+      "tennis_racket",
+      "umbrella"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Child holds racket across body in ready position as ball approaches; hit/contact not visible.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_22.jpg",
+    "source_image_sha256": "1ab449e83cb0b00977a742f2f31640a73f9396210d9b0397151a55d659364a04",
+    "reviewed_at": "2026-11-06T23:36:49.424032+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000154358",
+    "local_index": 177,
+    "verified_positive_actions": [
+      "hold",
+      "sit",
+      "look"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "hold",
+      "sit",
+      "look"
+    ],
+    "visible_objects": [
+      "book",
+      "chair",
+      "dining_table",
+      "handbag",
+      "potted_plant",
+      "vase",
+      "laptop"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Woman seated holding stack of books/papers above laptop; gaze sideways rather than reading.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_22.jpg",
+    "source_image_sha256": "b3b9728c30e1ca572b359f75c0937f05682e4d4bed9d69bd93ccfbac014493d3",
+    "reviewed_at": "2026-11-06T23:36:49.424042+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000408049",
+    "local_index": 178,
+    "verified_positive_actions": [
+      "stand",
+      "snowboard"
+    ],
+    "unclear_source_actions": [
+      "walk"
+    ],
+    "global_visible_actions": [
+      "stand",
+      "snowboard"
+    ],
+    "visible_objects": [
+      "skis",
+      "snowboard"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Person stands sideways on snowboard, not clearly walking with fixed board.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_22.jpg",
+    "source_image_sha256": "ce312bb6fbecb9a7142eb89c8da050949c606073375f8e8db7990a8385bc06b3",
+    "reviewed_at": "2026-11-06T23:36:49.424052+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000477305",
+    "local_index": 179,
+    "verified_positive_actions": [
+      "stand",
+      "look",
+      "run"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "stand",
+      "look",
+      "run"
+    ],
+    "visible_objects": [
+      "road"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Back-facing runner in black among road-race participants.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_22.jpg",
+    "source_image_sha256": "b05aade9bba52508e39549ac0281fbdb888c19dc30a6555a61a846f3db7fc687",
+    "reviewed_at": "2026-11-06T23:36:49.424060+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000195974",
+    "local_index": 180,
+    "verified_positive_actions": [
+      "look",
+      "jump",
+      "snowboard"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "look",
+      "jump",
+      "snowboard"
+    ],
+    "visible_objects": [
+      "snowboard"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Snowboarder airborne off snow lip.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_22.jpg",
+    "source_image_sha256": "ba44faadc0bf75ad448c1792d8469a6210a6d29201976f67e7d4d0605e971afe",
+    "reviewed_at": "2026-11-06T23:36:49.424069+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000020646",
+    "local_index": 181,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "walk",
+      "look",
+      "carry"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "walk",
+      "look",
+      "carry"
+    ],
+    "visible_objects": [
+      "handbag",
+      "suitcase"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Worker carries/pulls luggage down store aisle.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_22.jpg",
+    "source_image_sha256": "83ab2123040425d6c29c2474ae59858941123181baf719399a15921e21bc187a",
+    "reviewed_at": "2026-11-06T23:36:49.424077+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000485673",
+    "local_index": 182,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "look"
+    ],
+    "unclear_source_actions": [
+      "hit"
+    ],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "look"
+    ],
+    "visible_objects": [
+      "baseball_bat",
+      "baseball_glove",
+      "sports_ball"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Batter extends bat in bunt/ready position as pitch approaches; precise contact uncertain.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_22.jpg",
+    "source_image_sha256": "686dd772c98ba121fae4f9dca775902b42f70bc6a5b6e0a99d76f6af1cb1253a",
+    "reviewed_at": "2026-11-06T23:36:49.424084+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000463290",
+    "local_index": 183,
+    "verified_positive_actions": [
+      "sit",
+      "look"
+    ],
+    "unclear_source_actions": [
+      "hold"
+    ],
+    "global_visible_actions": [
+      "sit",
+      "look"
+    ],
+    "visible_objects": [
+      "backpack",
+      "book",
+      "bottle",
+      "chair",
+      "couch",
+      "cup",
+      "dog",
+      "handbag",
+      "potted_plant",
+      "vase"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Man sits leaning forward on couch, nearby dog; exact held object unclear in lap.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_22.jpg",
+    "source_image_sha256": "816ecbb4466fdedf4ea20cbcdc7502e7a212d778c48adb6589f06eba6b3d3fd1",
+    "reviewed_at": "2026-11-06T23:36:49.424092+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000534784",
+    "local_index": 184,
+    "verified_positive_actions": [
+      "stand",
+      "walk"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "stand",
+      "walk"
+    ],
+    "visible_objects": [
+      "backpack",
+      "bicycle",
+      "handbag",
+      "suitcase"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Man walks along bridge beside river.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_23.jpg",
+    "source_image_sha256": "97c10b57678e37193d9640a117ef55f254d91c775f9aa230b96014b045d9034b",
+    "reviewed_at": "2026-11-06T23:36:49.424100+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000419235",
+    "local_index": 185,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "run"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "run"
+    ],
+    "visible_objects": [
+      "bus",
+      "truck"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Helmeted soldier/security person runs while holding long weapon. Weapon is visible but outside COCO80 object list.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_23.jpg",
+    "source_image_sha256": "6342ed039079188fdbf5cb32ddb129b14b738424812eb8dfbe2356d99358cead",
+    "reviewed_at": "2026-11-06T23:36:49.424107+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000521863",
+    "local_index": 186,
+    "verified_positive_actions": [
+      "stand",
+      "look",
+      "jump",
+      "skateboard"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "stand",
+      "look",
+      "jump",
+      "skateboard"
+    ],
+    "visible_objects": [
+      "bicycle",
+      "skateboard"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Skater performs small elevated/twisting board move on sidewalk, arms raised for balance.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_23.jpg",
+    "source_image_sha256": "c11e1e3500a029b89c32d5a16fc142933f10fd7ec45e573da0a19c247e4c570c",
+    "reviewed_at": "2026-11-06T23:36:49.424119+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000453724",
+    "local_index": 187,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "walk",
+      "carry"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "walk",
+      "carry"
+    ],
+    "visible_objects": [
+      "bus",
+      "car",
+      "suitcase",
+      "traffic_light",
+      "truck"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "White-clad pedestrian walks carrying/pulling luggage through street crowd.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_23.jpg",
+    "source_image_sha256": "d9b769e834fefe1ce6064ef0fe304d2f89a6aa9550cf7fca02c90f2979b88b4f",
+    "reviewed_at": "2026-11-06T23:36:49.424127+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000346934",
+    "local_index": 188,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "look",
+      "raise_hand"
+    ],
+    "unclear_source_actions": [
+      "hit"
+    ],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "look",
+      "raise_hand"
+    ],
+    "visible_objects": [
+      "backpack",
+      "bench",
+      "sports_ball",
+      "tennis_racket"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Woman tosses ball and prepares overhead serve; no racket contact yet.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_23.jpg",
+    "source_image_sha256": "7716062124186cb7294d73d4ea0c0aa3280fb2d3b6eb354f07bfe256a58873c1",
+    "reviewed_at": "2026-11-06T23:36:49.424134+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000487548",
+    "local_index": 189,
+    "verified_positive_actions": [
+      "work_on_computer"
+    ],
+    "unclear_source_actions": [
+      "sit"
+    ],
+    "global_visible_actions": [
+      "work_on_computer"
+    ],
+    "visible_objects": [
+      "cup",
+      "dining_table",
+      "donut",
+      "keyboard",
+      "laptop"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Close hands over laptop keyboard; full seated posture not visible in crop, computer interaction more supportable than whole-body sit label.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_23.jpg",
+    "source_image_sha256": "45d4b64011bcdf22e50a94c6e5537be362a7586b00e98ceea5133c33ebb6746f",
+    "reviewed_at": "2026-11-06T23:36:49.424144+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000437262",
+    "local_index": 190,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "walk",
+      "ski"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "walk",
+      "ski"
+    ],
+    "visible_objects": [
+      "bus",
+      "skis"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Skier steps with poles on snow, skis beneath feet.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_23.jpg",
+    "source_image_sha256": "575d5204f3e633aa427c00ae7f18530702e6f6dd2185f71315ba43df854a72ab",
+    "reviewed_at": "2026-11-06T23:36:49.424155+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000120872",
+    "local_index": 191,
+    "verified_positive_actions": [
+      "stand",
+      "look",
+      "run"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "stand",
+      "look",
+      "run"
+    ],
+    "visible_objects": [
+      "frisbee"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Field player runs looking to side.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_23.jpg",
+    "source_image_sha256": "588145c174b9116839c7d313646959dcf1ade84aee30e0a7990ab9d8ad6584c1",
+    "reviewed_at": "2026-11-06T23:36:49.424163+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000439854",
+    "local_index": 192,
+    "verified_positive_actions": [
+      "look",
+      "jump",
+      "skateboard"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "look",
+      "jump",
+      "skateboard"
+    ],
+    "visible_objects": [
+      "backpack",
+      "bicycle",
+      "skateboard"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Skater airborne at sunset, board separated from ground.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_24.jpg",
+    "source_image_sha256": "d6e7d64034450928727ac679856ac954dd617129144f713e29beb0cf619b5e16",
+    "reviewed_at": "2026-11-06T23:36:49.424171+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000373060",
+    "local_index": 193,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "carry",
+      "look"
+    ],
+    "unclear_source_actions": [
+      "walk"
+    ],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "carry",
+      "look"
+    ],
+    "visible_objects": [
+      "bicycle",
+      "bus",
+      "car",
+      "clock",
+      "handbag",
+      "motorcycle",
+      "suitcase",
+      "traffic_light",
+      "truck"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Masked woman stands checking hand-held item/bag, feet planted; walk not evident.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_24.jpg",
+    "source_image_sha256": "4a0ee2892b6efdf31f9f778c6560f54042d41012f255728db917f2e431a70568",
+    "reviewed_at": "2026-11-06T23:36:49.424178+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000528714",
+    "local_index": 194,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "look",
+      "hit"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "look",
+      "hit"
+    ],
+    "visible_objects": [
+      "sports_ball",
+      "tennis_racket"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Tennis overhead serve/swing with racket in motion; broad hit/serve, exact contact not independently visible.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_24.jpg",
+    "source_image_sha256": "a1aef06b9ec661fe390d69882876072026481a138588d388fcb825e2b9a7ad5d",
+    "reviewed_at": "2026-11-06T23:36:49.424187+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000418692",
+    "local_index": 195,
+    "verified_positive_actions": [
+      "hold",
+      "sit"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "hold",
+      "sit"
+    ],
+    "visible_objects": [
+      "book",
+      "chair",
+      "couch",
+      "remote"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Person reclines on chair/sofa holding reading material; specific reading gaze not certified.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_24.jpg",
+    "source_image_sha256": "5006098d6cba04621c2d232efee2380ed765d00961e9dc84973c0065da7989bf",
+    "reviewed_at": "2026-11-06T23:36:49.424195+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000182314",
+    "local_index": 196,
+    "verified_positive_actions": [
+      "stand"
+    ],
+    "unclear_source_actions": [
+      "walk"
+    ],
+    "global_visible_actions": [
+      "stand"
+    ],
+    "visible_objects": [
+      "banana",
+      "truck"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Tiny child largely occluded by tree; leg stride/walking not observable.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_24.jpg",
+    "source_image_sha256": "4393518e17d63ff55ab7f1472e2831b714f5a40d9d39f5ed7259c81e0eda2294",
+    "reviewed_at": "2026-11-06T23:36:49.424207+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000402499",
+    "local_index": 197,
+    "verified_positive_actions": [
+      "stand",
+      "look",
+      "run"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "stand",
+      "look",
+      "run"
+    ],
+    "visible_objects": [
+      "frisbee"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Barefoot field player running/tracking action.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_24.jpg",
+    "source_image_sha256": "e80397b7f3ed1e2bffb8508c5c4158ae6c5820c39c30058100c805d58fb621d9",
+    "reviewed_at": "2026-11-06T23:36:49.424214+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000425906",
+    "local_index": 198,
+    "verified_positive_actions": [
+      "hold",
+      "look",
+      "jump",
+      "snowboard"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "hold",
+      "look",
+      "jump",
+      "snowboard"
+    ],
+    "visible_objects": [
+      "snowboard"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Airborne snowboarder holds/grabs board.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_24.jpg",
+    "source_image_sha256": "265dbd0519c54710a66ad16130a235b529e539c56a11dcdfac8f15b98124f62a",
+    "reviewed_at": "2026-11-06T23:36:49.424222+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance."
+  },
+  {
+    "scene_id": "coco2014_000000063906",
+    "local_index": 199,
+    "verified_positive_actions": [
+      "hold",
+      "stand",
+      "walk",
+      "carry"
+    ],
+    "unclear_source_actions": [],
+    "global_visible_actions": [
+      "hold",
+      "stand",
+      "walk",
+      "carry"
+    ],
+    "visible_objects": [
+      "car",
+      "surfboard"
+    ],
+    "objects_exhaustive": false,
+    "person_count_verified": false,
+    "notes": "Surfers walk carrying boards; photo has visible border/framed presentation, tag media condition.",
+    "reviewer": "evaluation_protocol",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_24.jpg",
+    "source_image_sha256": "5861e8b31c9f8222d19aa91a209a11acd57461cce25f7812db0065bff86aadda",
+    "reviewed_at": "2026-11-06T23:36:49.424229+00:00",
+    "scope": "Actual view_image inspection of target crop and full image; positive visible subset, no exhaustive negative certification. Source negatives retain proxy provenance.",
+    "media_type": "bordered_photo"
+  }
+]

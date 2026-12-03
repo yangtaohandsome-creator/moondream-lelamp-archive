@@ -1,0 +1,170 @@
+{
+  "frozen_at": 1794009299.5719984,
+  "runnable": [
+    {
+      "id": "md2_apr_qat4_cuda",
+      "engine": "native",
+      "key": "md2_apr_qat4",
+      "device": "cuda"
+    },
+    {
+      "id": "md2_apr_ptq4_cuda",
+      "engine": "native",
+      "key": "md2_apr_ptq4",
+      "device": "cuda"
+    },
+    {
+      "id": "md31_q4_cpu",
+      "engine": "sky",
+      "file": "moondream3.1-q4k.gguf",
+      "device": "cpu"
+    },
+    {
+      "id": "md31_q6_cpu",
+      "engine": "sky",
+      "file": "moondream3.1-q6k.gguf",
+      "device": "cpu"
+    },
+    {
+      "id": "md31_q8_cpu",
+      "engine": "sky",
+      "file": "moondream3.1-q8_0.gguf",
+      "device": "cpu"
+    },
+    {
+      "id": "md2_apr_cpu",
+      "engine": "native",
+      "key": "md2_apr",
+      "device": "cpu"
+    },
+    {
+      "id": "md2_jun_cpu",
+      "engine": "native",
+      "key": "md2_jun",
+      "device": "cpu"
+    },
+    {
+      "id": "md2_gguf_q8_cuda",
+      "engine": "llama",
+      "file": "moondream2-text-q8_0.gguf",
+      "device": "cuda"
+    },
+    {
+      "id": "md2_gguf_q4_cuda",
+      "engine": "llama",
+      "file": "moondream2-text-q4_k_m.gguf",
+      "device": "cuda"
+    },
+    {
+      "id": "md2_gguf_f16_cpu",
+      "engine": "llama",
+      "file": "moondream2-text-model-f16_ct-vicuna.gguf",
+      "device": "cpu"
+    },
+    {
+      "id": "md05_int8_cpu",
+      "engine": "native",
+      "key": "int8",
+      "device": "cpu"
+    },
+    {
+      "id": "md31_original_cpu",
+      "engine": "native",
+      "key": "md31_original",
+      "device": "cpu"
+    }
+  ],
+  "unavailable": [],
+  "source_model_manifest": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/results/manifest.json",
+  "notes": "Unavailable rows remain explicit; no silent CPU fallback. Differences in engine/arithmetic are documented.",
+  "historical_runnable": [
+    {
+      "id": "md2_apr_qat4_cuda",
+      "engine": "native",
+      "key": "md2_apr_qat4",
+      "device": "cuda"
+    },
+    {
+      "id": "md2_apr_ptq4_cuda",
+      "engine": "native",
+      "key": "md2_apr_ptq4",
+      "device": "cuda"
+    },
+    {
+      "id": "md31_q4_cpu",
+      "engine": "sky",
+      "file": "moondream3.1-q4k.gguf",
+      "device": "cpu"
+    },
+    {
+      "id": "md31_q6_cpu",
+      "engine": "sky",
+      "file": "moondream3.1-q6k.gguf",
+      "device": "cpu"
+    },
+    {
+      "id": "md31_q8_cpu",
+      "engine": "sky",
+      "file": "moondream3.1-q8_0.gguf",
+      "device": "cpu"
+    },
+    {
+      "id": "md2_apr_cpu",
+      "engine": "native",
+      "key": "md2_apr",
+      "device": "cpu"
+    },
+    {
+      "id": "md2_jun_cpu",
+      "engine": "native",
+      "key": "md2_jun",
+      "device": "cpu"
+    },
+    {
+      "id": "md2_gguf_q8_cuda",
+      "engine": "llama",
+      "file": "moondream2-text-q8_0.gguf",
+      "device": "cuda"
+    },
+    {
+      "id": "md2_gguf_q4_cuda",
+      "engine": "llama",
+      "file": "moondream2-text-q4_k_m.gguf",
+      "device": "cuda"
+    },
+    {
+      "id": "md2_gguf_f16_cpu",
+      "engine": "llama",
+      "file": "moondream2-text-model-f16_ct-vicuna.gguf",
+      "device": "cpu"
+    },
+    {
+      "id": "md05_int8_cpu",
+      "engine": "native",
+      "key": "int8",
+      "device": "cpu"
+    },
+    {
+      "id": "md31_original_cpu",
+      "engine": "native",
+      "key": "md31_original",
+      "device": "cpu"
+    },
+    {
+      "id": "md2_apr_ptq8_cpu",
+      "engine": "native",
+      "key": "md2_apr_ptq8",
+      "device": "cpu"
+    }
+  ],
+  "user_pruned": [
+    {
+      "ability_config_id": "md2_apr_ptq8_cpu",
+      "native_key": "md2_apr_ptq8",
+      "engine": "native torchao dynamic W8A8 CPU",
+      "reason": "New-image mean 97.403s vs same-base original 9.149s; no statistically stable known-action-recall gain; reduced weight size does not justify remaining runtime."
+    }
+  ],
+  "scope_amendment": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/execution_scope_amendment.json",
+  "amended_at": 1794195392.0647075
+}

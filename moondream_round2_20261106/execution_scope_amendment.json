@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "at": 1794195392.0641143,
+  "local_date": "2026-11-09",
+  "authorization": "用户：这个方式有什么显著的性能优势吗？没有的话完全没必要测试这个啊",
+  "reason": "Stop further evaluation of this uncompetitive implementation after measured regression; preserve completed evidence.",
+  "excluded_future_routes": [
+    {
+      "ability_config_id": "md2_apr_ptq8_cpu",
+      "native_key": "md2_apr_ptq8",
+      "engine": "native torchao dynamic W8A8 CPU",
+      "reason": "New-image mean 97.403s vs same-base original 9.149s; no statistically stable known-action-recall gain; reduced weight size does not justify remaining runtime."
+    }
+  ],
+  "retained_core_ok_answers": 1200,
+  "core_required_configs": 13,
+  "boundary_required_configs": 12,
+  "temporal_required_configs": 12,
+  "excludes_future_worker_invocations": true,
+  "excludes_box_screening_and_tuning": true,
+  "original_matrix": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/results/runtime_matrix.before_user_pruning_20261109.json",
+  "original_matrix_sha256": "985c2a454b59456f2c28a20a4dddc25fa060dda6e6d0ccdb3305f82bda42f864",
+  "diagnosis": "results/ptq8_slow_path_diagnosis.json",
+  "retained_other_int8_routes": [
+    "md2_gguf_q8_cuda",
+    "md31_q8_cpu",
+    "md05_int8_cpu",
+    "box legacy GGUF Q8 CPU/AMD"
+  ],
+  "frozen_questions_and_truth_unchanged": true,
+  "not_a_tested_unsupported_or_oom_result": true
+}

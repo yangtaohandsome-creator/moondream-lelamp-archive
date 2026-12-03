@@ -1,0 +1,60 @@
+{
+  "3.1_original": {
+    "storage": {
+      "F32": {
+        "elements": 5242880,
+        "bytes": 20971520,
+        "tensors": 40
+      },
+      "BF16": {
+        "elements": 1215563368,
+        "bytes": 2431126736,
+        "tensors": 742
+      },
+      "F8_E4M3": {
+        "elements": 8053063680,
+        "bytes": 8053063680,
+        "tensors": 40
+      },
+      "BOOL": {
+        "elements": 48,
+        "bytes": 48,
+        "tensors": 48
+      }
+    },
+    "packed_counts_are_not_true_parameters": false,
+    "bytes": 10505269576
+  },
+  "2B_April": {
+    "storage": {
+      "F16": {
+        "elements": 1927237104,
+        "bytes": 3854474208,
+        "tensors": 592
+      }
+    },
+    "packed_counts_are_not_true_parameters": false,
+    "bytes": 3854538376
+  },
+  "2B_QAT4": {
+    "storage": {
+      "F32": {
+        "elements": 20282368,
+        "bytes": 81129472,
+        "tensors": 306
+      },
+      "BF16": {
+        "elements": 658518512,
+        "bytes": 1317037024,
+        "tensors": 388
+      },
+      "U8": {
+        "elements": 634126336,
+        "bytes": 634126336,
+        "tensors": 102
+      }
+    },
+    "packed_counts_are_not_true_parameters": true,
+    "bytes": 2032380848
+  }
+}

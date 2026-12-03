@@ -1,0 +1,305 @@
+{
+  "_id": "65e60cda4b2e0f45e49dc03d",
+  "id": "vikhyatk/moondream2",
+  "private": false,
+  "pipeline_tag": "image-text-to-text",
+  "library_name": "transformers",
+  "tags": [
+    "transformers",
+    "safetensors",
+    "gguf",
+    "moondream1",
+    "text-generation",
+    "image-text-to-text",
+    "custom_code",
+    "doi:10.57967/hf/6762",
+    "license:apache-2.0",
+    "eval-results",
+    "endpoints_compatible",
+    "region:us"
+  ],
+  "downloads": 2375191,
+  "likes": 1450,
+  "modelId": "vikhyatk/moondream2",
+  "author": "vikhyatk",
+  "sha": "92d3d73b6fd61ab84d9fe093a9c7fd8c04bf2c0d",
+  "lastModified": "2024-08-26T18:17:43.000Z",
+  "gated": false,
+  "disabled": false,
+  "widgetData": [
+    {
+      "text": "Hi, what can you help me with?"
+    },
+    {
+      "text": "What is 84 * 3 / 2?"
+    },
+    {
+      "text": "Tell me an interesting fact about the universe!"
+    },
+    {
+      "text": "Explain quantum computing in simple terms."
+    }
+  ],
+  "model-index": null,
+  "config": {
+    "architectures": [
+      "Moondream"
+    ],
+    "auto_map": {
+      "AutoConfig": "configuration_moondream.MoondreamConfig",
+      "AutoModelForCausalLM": "moondream.Moondream"
+    },
+    "model_type": "moondream1",
+    "tokenizer_config": {
+      "bos_token": "<|endoftext|>",
+      "eos_token": "<|endoftext|>",
+      "unk_token": "<|endoftext|>"
+    }
+  },
+  "cardData": {
+    "license": "apache-2.0",
+    "pipeline_tag": "image-text-to-text"
+  },
+  "transformersInfo": {
+    "auto_model": "AutoModelForCausalLM",
+    "custom_class": "moondream.Moondream",
+    "pipeline_tag": "text-generation"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "e007792f9bd0ac4e989fcbbce7de419c6001d0e6",
+      "size": 1649
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "c6a792dee7ebc77715ba90fc7ad3f2d5dc85eeeb",
+      "size": 1694
+    },
+    {
+      "rfilename": "added_tokens.json",
+      "blobId": "7debb4784a7d53328d4d021fc46314bec4af3833",
+      "size": 1080
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "ae1ab764382e24c65d906c16fba36650b634426a",
+      "size": 319
+    },
+    {
+      "rfilename": "configuration_moondream.py",
+      "blobId": "4b1f9051605c296344c271b6d21c1e2e412a99e8",
+      "size": 3343
+    },
+    {
+      "rfilename": "fourier_features.py",
+      "blobId": "b93162eb8252d2d937a69f17971c76b8be87aedd",
+      "size": 558
+    },
+    {
+      "rfilename": "generation_config.json",
+      "blobId": "619b6765140cdfaa9b9d20619cae17643a28265f",
+      "size": 111
+    },
+    {
+      "rfilename": "handler.py",
+      "blobId": "c8d1fb92080a3c9031dbd04e084eda50a1e0fbc5",
+      "size": 2101
+    },
+    {
+      "rfilename": "merges.txt",
+      "blobId": "226b0752cac7789c48f0cb3ec53eda48b7be36cc",
+      "size": 456318
+    },
+    {
+      "rfilename": "model.safetensors",
+      "blobId": "8dc2923e7d0b9afd44beee04e9896a3e5104d8aa",
+      "size": 3736040266,
+      "lfs": {
+        "sha256": "4bf7aed8ba4325d23fa7cd348d795a27f3b272682536f08aca4cdd62cde79293",
+        "size": 3736040266,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "modeling_phi.py",
+      "blobId": "a4878a2253d32f2dcd950cde16ebedffb9644ae6",
+      "size": 63126
+    },
+    {
+      "rfilename": "moondream.py",
+      "blobId": "923ea295017e96fb15774a11a903f99adff3bd4b",
+      "size": 7201
+    },
+    {
+      "rfilename": "moondream2-mmproj-f16.gguf",
+      "blobId": "499dcb4cf871ee615a69dbb57f8d785261ce3c76",
+      "size": 909777984,
+      "lfs": {
+        "sha256": "4cc1cb3660d87ff56432ebeb7884ad35d67c48c7b9f6b2856f305e39c38eed8f",
+        "size": 909777984,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "moondream2-text-model-f16.gguf",
+      "blobId": "4838e8d231ffe3c4470ba44ef15f77c96ce169cd",
+      "size": 2839534976,
+      "lfs": {
+        "sha256": "4e17e9107fb8781629b3c8ce177de57ffeae90fe14adcf7b99f0eef025889696",
+        "size": 2839534976,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "region_model.py",
+      "blobId": "6ac7b4364eba1fdd1d3981e4669aed01a2b0cec4",
+      "size": 1331
+    },
+    {
+      "rfilename": "requirements.txt",
+      "blobId": "8fdd8e958c4c70dc3688f86ae5a6a990913748d9",
+      "size": 6
+    },
+    {
+      "rfilename": "special_tokens_map.json",
+      "blobId": "0204ed10c186a4c7c68f55dff8f26087a45898d6",
+      "size": 99
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "blobId": "c1148447551675ea739c440ee3e247df9f354d8f",
+      "size": 2114924
+    },
+    {
+      "rfilename": "tokenizer_config.json",
+      "blobId": "5145e0895f2fe7f1ccb3eb9da69ec74ec9c680db",
+      "size": 7339
+    },
+    {
+      "rfilename": "versions.txt",
+      "blobId": "4096142351e3a692b8c92700ec48dc27e97439c8",
+      "size": 88
+    },
+    {
+      "rfilename": "vision_encoder.py",
+      "blobId": "98dd65a59581dac66a3601da9aadd1534f019006",
+      "size": 10214
+    },
+    {
+      "rfilename": "vocab.json",
+      "blobId": "84ef7fb594b5c0979e48bdeddb60a0adef33df0b",
+      "size": 798156
+    }
+  ],
+  "spaces": [
+    "AlekseyCalvin/SLM_Bistro",
+    "vikhyatk/moondream1",
+    "sergiopaniego/vlm_object_understanding",
+    "fffiloni/soft-video-understanding",
+    "reach-vb/2025-ai-timeline",
+    "vikhyatk/contemplative-moondream",
+    "radames/Candle-Moondream-2",
+    "moondream/video-redaction",
+    "fffiloni/music-to-outfit",
+    "Csplk/moondream2-batch-processing",
+    "suayptalha/QwQ-32B-Preview-Vision",
+    "dwb2023/omniscience",
+    "BoltzmannEntropy/vlms",
+    "moondream/content-moderation",
+    "fffiloni/Image-to-Fragrance",
+    "build-small-hackathon/open-to-work-musical",
+    "emanforhelp/model-pulse",
+    "andito/moondream-05",
+    "ModularityAI/AskMoondream",
+    "neonwatty/meme_search",
+    "MrOvkill/moondream-2-multi-interrogation",
+    "dwb2023/model_explorer2",
+    "ItzRoBeerT/pigeon-avatar",
+    "akshit-g/SeeForMe-Live",
+    "makululinux/censor",
+    "ManishThota/Build",
+    "PeepDaSlan9/B2BMGMT_Candle-Moondream-2",
+    "dwb2023/model_explorer4",
+    "Ahmed007/Modarb-AI",
+    "yeshavyas27/moondream-finetuned-demo",
+    "John6666/moondream2-cpu",
+    "ParsaKhaz/promptable-content-moderation",
+    "amogneandualem/amogne-vlm-LLM",
+    "dhwaneet2319/oculus-vision-ai",
+    "kshitijthakkar/daggr-content-pipeline",
+    "kshitijthakkar/daggr-multimodal-pipeline",
+    "kshitijthakkar/daggr-ecommerce-pipeline",
+    "MariyaM552/Pine",
+    "akashsinghal/video-frames-to-text-llm",
+    "amfamf/Yemen-Medical-AI",
+    "ProfessorCEO/Kora-AI",
+    "build-small-hackathon/InsureChat",
+    "jkorstad/forge-visuals",
+    "build-small-hackathon/Indian-Banking-Email-Intelligence",
+    "mmrech/vlm_object_understanding",
+    "jkorstad/daggr-studio",
+    "Omnibus/moondream2",
+    "Kartik2503/ImageToText",
+    "fcole/moondream",
+    "stdgy/mdrm2",
+    "Greatmonkey/image_to_text",
+    "ChrisMofus/BestStoryTeller",
+    "dwb2023/moondream2",
+    "Ivana123/Bakalarska_Praca",
+    "d-delaurier/myAssistant_moondream_v2",
+    "emilios/moondream2",
+    "awacke1/Image-Text-to-Text-with-Moondream2",
+    "rdezwart/FoodIdentifier",
+    "muhtasham/agent",
+    "jbilcke-hf/ai-tube-model-moondream2",
+    "AkashMnd/moondream2",
+    "hypno-ai/moondream2",
+    "Ahmed007/modarb_API",
+    "Yakshaving/moondream2",
+    "jo2456654545/segment",
+    "jo2456654545/detection",
+    "lucy1118/storytelling-backup",
+    "AWeirdDev/moondream-inference",
+    "LukeJacob2023/moondream-webui",
+    "sajid1085/image-text-conv-first",
+    "0xmrmasry/Modarb-AI",
+    "pllara/vikhyatk-moondream2",
+    "Ledenav/vikhyatk-moondream2",
+    "Aleko514/vikhyatk-moondream2",
+    "mvgr/medadviser",
+    "volumetrader/Iris",
+    "akshit-g/SeeForMe-Life",
+    "akshit-g/SeeForMe-Video",
+    "akshit-g/SeeForMe-Image",
+    "eybro/Iris",
+    "lord-reso/scene-understanding",
+    "ParsaKhaz/redact-video-demo",
+    "MrCool552/Icicle",
+    "techdrizzdev/ui_model_eval",
+    "Jamari/promptable-content-moderation",
+    "munnae/moondreambc220",
+    "GF-John/moondream-pointer",
+    "Agents-MCP-Hackathon/moondream-pointer",
+    "nomri/Tadashi-TDS-TA",
+    "ObiJuanCodenobi/vlm_Object_tracking",
+    "sayantan47/Image-Captioner-using-Moondream-2",
+    "AU2003USD2024/ai-street-crossing-assistant",
+    "chalrie987/vision-moondream",
+    "ilyas02828/Object_Detection",
+    "Csplk/lanumba",
+    "jo2004/moondream",
+    "Prosper324/voltron-qwen-1",
+    "KarthiEz/gemmasign",
+    "gabotoxf/analizador-xiro",
+    "evanpetersen919/cv-location-classifier"
+  ],
+  "createdAt": "2024-03-04T18:03:06.000Z",
+  "safetensors": {
+    "parameters": {
+      "BF16": 1927237104
+    },
+    "total": 1927237104
+  },
+  "usedStorage": 129574926217
+}

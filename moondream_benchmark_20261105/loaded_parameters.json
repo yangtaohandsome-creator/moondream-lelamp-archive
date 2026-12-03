@@ -1,0 +1,5623 @@
+[
+  {
+    "target": "vision.pos_emb",
+    "source": "vision_encoder.encoder.model.visual.pos_embed",
+    "dtype": "torch.float32",
+    "shape": [
+      1,
+      729,
+      1152
+    ]
+  },
+  {
+    "target": "vision.patch_emb.weight",
+    "source": "vision_encoder.encoder.model.visual.patch_embed.linear.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      588
+    ]
+  },
+  {
+    "target": "vision.patch_emb.bias",
+    "source": "vision_encoder.encoder.model.visual.patch_embed.linear.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.0.ln1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.0.norm1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.0.ln1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.0.norm1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.0.attn.qkv.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.0.attn.qkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      3456,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.0.attn.qkv.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.0.attn.qkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      3456
+    ]
+  },
+  {
+    "target": "vision.blocks.0.attn.proj.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.0.attn.proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.0.attn.proj.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.0.attn.proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.0.ln2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.0.norm2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.0.ln2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.0.norm2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.0.mlp.fc1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.0.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      4304,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.0.mlp.fc1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.0.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.0.mlp.fc2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.0.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.0.mlp.fc2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.0.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.1.ln1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.1.norm1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.1.ln1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.1.norm1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.1.attn.qkv.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.1.attn.qkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      3456,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.1.attn.qkv.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.1.attn.qkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      3456
+    ]
+  },
+  {
+    "target": "vision.blocks.1.attn.proj.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.1.attn.proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.1.attn.proj.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.1.attn.proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.1.ln2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.1.norm2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.1.ln2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.1.norm2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.1.mlp.fc1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.1.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      4304,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.1.mlp.fc1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.1.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.1.mlp.fc2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.1.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.1.mlp.fc2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.1.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.2.ln1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.2.norm1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.2.ln1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.2.norm1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.2.attn.qkv.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.2.attn.qkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      3456,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.2.attn.qkv.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.2.attn.qkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      3456
+    ]
+  },
+  {
+    "target": "vision.blocks.2.attn.proj.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.2.attn.proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.2.attn.proj.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.2.attn.proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.2.ln2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.2.norm2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.2.ln2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.2.norm2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.2.mlp.fc1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.2.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      4304,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.2.mlp.fc1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.2.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.2.mlp.fc2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.2.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.2.mlp.fc2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.2.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.3.ln1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.3.norm1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.3.ln1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.3.norm1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.3.attn.qkv.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.3.attn.qkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      3456,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.3.attn.qkv.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.3.attn.qkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      3456
+    ]
+  },
+  {
+    "target": "vision.blocks.3.attn.proj.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.3.attn.proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.3.attn.proj.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.3.attn.proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.3.ln2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.3.norm2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.3.ln2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.3.norm2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.3.mlp.fc1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.3.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      4304,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.3.mlp.fc1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.3.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.3.mlp.fc2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.3.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.3.mlp.fc2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.3.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.4.ln1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.4.norm1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.4.ln1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.4.norm1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.4.attn.qkv.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.4.attn.qkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      3456,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.4.attn.qkv.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.4.attn.qkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      3456
+    ]
+  },
+  {
+    "target": "vision.blocks.4.attn.proj.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.4.attn.proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.4.attn.proj.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.4.attn.proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.4.ln2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.4.norm2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.4.ln2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.4.norm2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.4.mlp.fc1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.4.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      4304,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.4.mlp.fc1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.4.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.4.mlp.fc2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.4.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.4.mlp.fc2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.4.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.5.ln1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.5.norm1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.5.ln1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.5.norm1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.5.attn.qkv.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.5.attn.qkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      3456,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.5.attn.qkv.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.5.attn.qkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      3456
+    ]
+  },
+  {
+    "target": "vision.blocks.5.attn.proj.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.5.attn.proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.5.attn.proj.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.5.attn.proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.5.ln2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.5.norm2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.5.ln2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.5.norm2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.5.mlp.fc1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.5.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      4304,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.5.mlp.fc1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.5.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.5.mlp.fc2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.5.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.5.mlp.fc2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.5.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.6.ln1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.6.norm1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.6.ln1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.6.norm1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.6.attn.qkv.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.6.attn.qkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      3456,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.6.attn.qkv.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.6.attn.qkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      3456
+    ]
+  },
+  {
+    "target": "vision.blocks.6.attn.proj.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.6.attn.proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.6.attn.proj.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.6.attn.proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.6.ln2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.6.norm2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.6.ln2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.6.norm2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.6.mlp.fc1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.6.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      4304,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.6.mlp.fc1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.6.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.6.mlp.fc2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.6.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.6.mlp.fc2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.6.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.7.ln1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.7.norm1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.7.ln1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.7.norm1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.7.attn.qkv.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.7.attn.qkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      3456,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.7.attn.qkv.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.7.attn.qkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      3456
+    ]
+  },
+  {
+    "target": "vision.blocks.7.attn.proj.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.7.attn.proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.7.attn.proj.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.7.attn.proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.7.ln2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.7.norm2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.7.ln2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.7.norm2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.7.mlp.fc1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.7.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      4304,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.7.mlp.fc1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.7.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.7.mlp.fc2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.7.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.7.mlp.fc2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.7.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.8.ln1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.8.norm1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.8.ln1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.8.norm1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.8.attn.qkv.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.8.attn.qkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      3456,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.8.attn.qkv.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.8.attn.qkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      3456
+    ]
+  },
+  {
+    "target": "vision.blocks.8.attn.proj.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.8.attn.proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.8.attn.proj.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.8.attn.proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.8.ln2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.8.norm2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.8.ln2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.8.norm2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.8.mlp.fc1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.8.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      4304,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.8.mlp.fc1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.8.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.8.mlp.fc2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.8.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.8.mlp.fc2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.8.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.9.ln1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.9.norm1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.9.ln1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.9.norm1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.9.attn.qkv.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.9.attn.qkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      3456,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.9.attn.qkv.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.9.attn.qkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      3456
+    ]
+  },
+  {
+    "target": "vision.blocks.9.attn.proj.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.9.attn.proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.9.attn.proj.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.9.attn.proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.9.ln2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.9.norm2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.9.ln2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.9.norm2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.9.mlp.fc1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.9.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      4304,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.9.mlp.fc1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.9.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.9.mlp.fc2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.9.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.9.mlp.fc2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.9.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.10.ln1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.10.norm1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.10.ln1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.10.norm1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.10.attn.qkv.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.10.attn.qkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      3456,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.10.attn.qkv.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.10.attn.qkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      3456
+    ]
+  },
+  {
+    "target": "vision.blocks.10.attn.proj.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.10.attn.proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.10.attn.proj.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.10.attn.proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.10.ln2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.10.norm2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.10.ln2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.10.norm2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.10.mlp.fc1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.10.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      4304,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.10.mlp.fc1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.10.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.10.mlp.fc2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.10.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.10.mlp.fc2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.10.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.11.ln1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.11.norm1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.11.ln1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.11.norm1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.11.attn.qkv.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.11.attn.qkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      3456,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.11.attn.qkv.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.11.attn.qkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      3456
+    ]
+  },
+  {
+    "target": "vision.blocks.11.attn.proj.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.11.attn.proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.11.attn.proj.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.11.attn.proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.11.ln2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.11.norm2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.11.ln2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.11.norm2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.11.mlp.fc1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.11.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      4304,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.11.mlp.fc1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.11.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.11.mlp.fc2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.11.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.11.mlp.fc2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.11.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.12.ln1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.12.norm1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.12.ln1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.12.norm1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.12.attn.qkv.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.12.attn.qkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      3456,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.12.attn.qkv.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.12.attn.qkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      3456
+    ]
+  },
+  {
+    "target": "vision.blocks.12.attn.proj.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.12.attn.proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.12.attn.proj.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.12.attn.proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.12.ln2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.12.norm2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.12.ln2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.12.norm2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.12.mlp.fc1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.12.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      4304,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.12.mlp.fc1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.12.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.12.mlp.fc2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.12.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.12.mlp.fc2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.12.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.13.ln1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.13.norm1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.13.ln1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.13.norm1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.13.attn.qkv.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.13.attn.qkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      3456,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.13.attn.qkv.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.13.attn.qkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      3456
+    ]
+  },
+  {
+    "target": "vision.blocks.13.attn.proj.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.13.attn.proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.13.attn.proj.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.13.attn.proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.13.ln2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.13.norm2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.13.ln2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.13.norm2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.13.mlp.fc1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.13.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      4304,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.13.mlp.fc1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.13.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.13.mlp.fc2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.13.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.13.mlp.fc2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.13.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.14.ln1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.14.norm1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.14.ln1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.14.norm1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.14.attn.qkv.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.14.attn.qkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      3456,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.14.attn.qkv.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.14.attn.qkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      3456
+    ]
+  },
+  {
+    "target": "vision.blocks.14.attn.proj.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.14.attn.proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.14.attn.proj.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.14.attn.proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.14.ln2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.14.norm2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.14.ln2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.14.norm2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.14.mlp.fc1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.14.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      4304,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.14.mlp.fc1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.14.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.14.mlp.fc2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.14.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.14.mlp.fc2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.14.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.15.ln1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.15.norm1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.15.ln1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.15.norm1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.15.attn.qkv.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.15.attn.qkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      3456,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.15.attn.qkv.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.15.attn.qkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      3456
+    ]
+  },
+  {
+    "target": "vision.blocks.15.attn.proj.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.15.attn.proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.15.attn.proj.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.15.attn.proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.15.ln2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.15.norm2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.15.ln2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.15.norm2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.15.mlp.fc1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.15.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      4304,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.15.mlp.fc1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.15.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.15.mlp.fc2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.15.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.15.mlp.fc2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.15.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.16.ln1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.16.norm1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.16.ln1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.16.norm1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.16.attn.qkv.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.16.attn.qkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      3456,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.16.attn.qkv.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.16.attn.qkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      3456
+    ]
+  },
+  {
+    "target": "vision.blocks.16.attn.proj.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.16.attn.proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.16.attn.proj.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.16.attn.proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.16.ln2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.16.norm2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.16.ln2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.16.norm2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.16.mlp.fc1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.16.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      4304,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.16.mlp.fc1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.16.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.16.mlp.fc2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.16.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.16.mlp.fc2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.16.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.17.ln1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.17.norm1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.17.ln1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.17.norm1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.17.attn.qkv.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.17.attn.qkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      3456,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.17.attn.qkv.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.17.attn.qkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      3456
+    ]
+  },
+  {
+    "target": "vision.blocks.17.attn.proj.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.17.attn.proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.17.attn.proj.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.17.attn.proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.17.ln2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.17.norm2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.17.ln2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.17.norm2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.17.mlp.fc1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.17.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      4304,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.17.mlp.fc1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.17.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.17.mlp.fc2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.17.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.17.mlp.fc2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.17.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.18.ln1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.18.norm1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.18.ln1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.18.norm1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.18.attn.qkv.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.18.attn.qkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      3456,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.18.attn.qkv.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.18.attn.qkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      3456
+    ]
+  },
+  {
+    "target": "vision.blocks.18.attn.proj.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.18.attn.proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.18.attn.proj.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.18.attn.proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.18.ln2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.18.norm2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.18.ln2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.18.norm2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.18.mlp.fc1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.18.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      4304,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.18.mlp.fc1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.18.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.18.mlp.fc2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.18.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.18.mlp.fc2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.18.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.19.ln1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.19.norm1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.19.ln1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.19.norm1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.19.attn.qkv.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.19.attn.qkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      3456,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.19.attn.qkv.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.19.attn.qkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      3456
+    ]
+  },
+  {
+    "target": "vision.blocks.19.attn.proj.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.19.attn.proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.19.attn.proj.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.19.attn.proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.19.ln2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.19.norm2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.19.ln2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.19.norm2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.19.mlp.fc1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.19.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      4304,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.19.mlp.fc1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.19.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.19.mlp.fc2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.19.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.19.mlp.fc2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.19.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.20.ln1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.20.norm1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.20.ln1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.20.norm1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.20.attn.qkv.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.20.attn.qkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      3456,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.20.attn.qkv.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.20.attn.qkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      3456
+    ]
+  },
+  {
+    "target": "vision.blocks.20.attn.proj.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.20.attn.proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.20.attn.proj.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.20.attn.proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.20.ln2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.20.norm2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.20.ln2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.20.norm2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.20.mlp.fc1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.20.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      4304,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.20.mlp.fc1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.20.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.20.mlp.fc2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.20.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.20.mlp.fc2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.20.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.21.ln1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.21.norm1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.21.ln1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.21.norm1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.21.attn.qkv.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.21.attn.qkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      3456,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.21.attn.qkv.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.21.attn.qkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      3456
+    ]
+  },
+  {
+    "target": "vision.blocks.21.attn.proj.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.21.attn.proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.21.attn.proj.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.21.attn.proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.21.ln2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.21.norm2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.21.ln2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.21.norm2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.21.mlp.fc1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.21.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      4304,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.21.mlp.fc1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.21.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.21.mlp.fc2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.21.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.21.mlp.fc2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.21.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.22.ln1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.22.norm1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.22.ln1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.22.norm1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.22.attn.qkv.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.22.attn.qkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      3456,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.22.attn.qkv.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.22.attn.qkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      3456
+    ]
+  },
+  {
+    "target": "vision.blocks.22.attn.proj.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.22.attn.proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.22.attn.proj.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.22.attn.proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.22.ln2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.22.norm2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.22.ln2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.22.norm2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.22.mlp.fc1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.22.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      4304,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.22.mlp.fc1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.22.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.22.mlp.fc2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.22.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.22.mlp.fc2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.22.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.23.ln1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.23.norm1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.23.ln1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.23.norm1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.23.attn.qkv.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.23.attn.qkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      3456,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.23.attn.qkv.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.23.attn.qkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      3456
+    ]
+  },
+  {
+    "target": "vision.blocks.23.attn.proj.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.23.attn.proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.23.attn.proj.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.23.attn.proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.23.ln2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.23.norm2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.23.ln2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.23.norm2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.23.mlp.fc1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.23.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      4304,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.23.mlp.fc1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.23.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.23.mlp.fc2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.23.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.23.mlp.fc2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.23.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.24.ln1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.24.norm1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.24.ln1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.24.norm1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.24.attn.qkv.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.24.attn.qkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      3456,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.24.attn.qkv.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.24.attn.qkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      3456
+    ]
+  },
+  {
+    "target": "vision.blocks.24.attn.proj.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.24.attn.proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.24.attn.proj.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.24.attn.proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.24.ln2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.24.norm2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.24.ln2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.24.norm2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.24.mlp.fc1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.24.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      4304,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.24.mlp.fc1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.24.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.24.mlp.fc2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.24.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.24.mlp.fc2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.24.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.25.ln1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.25.norm1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.25.ln1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.25.norm1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.25.attn.qkv.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.25.attn.qkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      3456,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.25.attn.qkv.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.25.attn.qkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      3456
+    ]
+  },
+  {
+    "target": "vision.blocks.25.attn.proj.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.25.attn.proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.25.attn.proj.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.25.attn.proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.25.ln2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.25.norm2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.25.ln2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.25.norm2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.25.mlp.fc1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.25.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      4304,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.25.mlp.fc1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.25.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.25.mlp.fc2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.25.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.25.mlp.fc2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.25.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.26.ln1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.26.norm1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.26.ln1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.26.norm1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.26.attn.qkv.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.26.attn.qkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      3456,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.26.attn.qkv.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.26.attn.qkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      3456
+    ]
+  },
+  {
+    "target": "vision.blocks.26.attn.proj.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.26.attn.proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.26.attn.proj.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.26.attn.proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.26.ln2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.26.norm2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.26.ln2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.26.norm2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.26.mlp.fc1.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.26.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      4304,
+      1152
+    ]
+  },
+  {
+    "target": "vision.blocks.26.mlp.fc1.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.26.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.26.mlp.fc2.weight",
+    "source": "vision_encoder.encoder.model.visual.blocks.26.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152,
+      4304
+    ]
+  },
+  {
+    "target": "vision.blocks.26.mlp.fc2.bias",
+    "source": "vision_encoder.encoder.model.visual.blocks.26.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.post_ln.weight",
+    "source": "vision_encoder.encoder.model.visual.norm.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.post_ln.bias",
+    "source": "vision_encoder.encoder.model.visual.norm.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1152
+    ]
+  },
+  {
+    "target": "vision.proj_mlp.fc1.weight",
+    "source": "vision_encoder.projection.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      8192,
+      2304
+    ]
+  },
+  {
+    "target": "vision.proj_mlp.fc1.bias",
+    "source": "vision_encoder.projection.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      8192
+    ]
+  },
+  {
+    "target": "vision.proj_mlp.fc2.weight",
+    "source": "vision_encoder.projection.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "target": "vision.proj_mlp.fc2.bias",
+    "source": "vision_encoder.projection.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.wte",
+    "source": "text_model.transformer.embd.wte.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      51200,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.0.ln.weight",
+    "source": "text_model.transformer.h.0.ln.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.0.ln.bias",
+    "source": "text_model.transformer.h.0.ln.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.0.attn.qkv.weight",
+    "source": "text_model.transformer.h.0.mixer.Wqkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      6144,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.0.attn.qkv.bias",
+    "source": "text_model.transformer.h.0.mixer.Wqkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.0.attn.proj.weight",
+    "source": "text_model.transformer.h.0.mixer.out_proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.0.attn.proj.bias",
+    "source": "text_model.transformer.h.0.mixer.out_proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.0.attn.tau.alpha",
+    "source": "text_model.transformer.h.0.tau_alpha",
+    "dtype": "torch.float32",
+    "shape": [
+      32
+    ]
+  },
+  {
+    "target": "text.blocks.0.attn.tau.wq",
+    "source": "text_model.transformer.h.0.tau_wq",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.0.attn.tau.wv",
+    "source": "text_model.transformer.h.0.tau_wv",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.0.mlp.fc1.weight",
+    "source": "text_model.transformer.h.0.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      8192,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.0.mlp.fc1.bias",
+    "source": "text_model.transformer.h.0.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      8192
+    ]
+  },
+  {
+    "target": "text.blocks.0.mlp.fc2.weight",
+    "source": "text_model.transformer.h.0.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "target": "text.blocks.0.mlp.fc2.bias",
+    "source": "text_model.transformer.h.0.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.1.ln.weight",
+    "source": "text_model.transformer.h.1.ln.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.1.ln.bias",
+    "source": "text_model.transformer.h.1.ln.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.1.attn.qkv.weight",
+    "source": "text_model.transformer.h.1.mixer.Wqkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      6144,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.1.attn.qkv.bias",
+    "source": "text_model.transformer.h.1.mixer.Wqkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.1.attn.proj.weight",
+    "source": "text_model.transformer.h.1.mixer.out_proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.1.attn.proj.bias",
+    "source": "text_model.transformer.h.1.mixer.out_proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.1.attn.tau.alpha",
+    "source": "text_model.transformer.h.1.tau_alpha",
+    "dtype": "torch.float32",
+    "shape": [
+      32
+    ]
+  },
+  {
+    "target": "text.blocks.1.attn.tau.wq",
+    "source": "text_model.transformer.h.1.tau_wq",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.1.attn.tau.wv",
+    "source": "text_model.transformer.h.1.tau_wv",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.1.mlp.fc1.weight",
+    "source": "text_model.transformer.h.1.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      8192,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.1.mlp.fc1.bias",
+    "source": "text_model.transformer.h.1.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      8192
+    ]
+  },
+  {
+    "target": "text.blocks.1.mlp.fc2.weight",
+    "source": "text_model.transformer.h.1.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "target": "text.blocks.1.mlp.fc2.bias",
+    "source": "text_model.transformer.h.1.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.2.ln.weight",
+    "source": "text_model.transformer.h.2.ln.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.2.ln.bias",
+    "source": "text_model.transformer.h.2.ln.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.2.attn.qkv.weight",
+    "source": "text_model.transformer.h.2.mixer.Wqkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      6144,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.2.attn.qkv.bias",
+    "source": "text_model.transformer.h.2.mixer.Wqkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.2.attn.proj.weight",
+    "source": "text_model.transformer.h.2.mixer.out_proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.2.attn.proj.bias",
+    "source": "text_model.transformer.h.2.mixer.out_proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.2.attn.tau.alpha",
+    "source": "text_model.transformer.h.2.tau_alpha",
+    "dtype": "torch.float32",
+    "shape": [
+      32
+    ]
+  },
+  {
+    "target": "text.blocks.2.attn.tau.wq",
+    "source": "text_model.transformer.h.2.tau_wq",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.2.attn.tau.wv",
+    "source": "text_model.transformer.h.2.tau_wv",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.2.mlp.fc1.weight",
+    "source": "text_model.transformer.h.2.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      8192,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.2.mlp.fc1.bias",
+    "source": "text_model.transformer.h.2.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      8192
+    ]
+  },
+  {
+    "target": "text.blocks.2.mlp.fc2.weight",
+    "source": "text_model.transformer.h.2.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "target": "text.blocks.2.mlp.fc2.bias",
+    "source": "text_model.transformer.h.2.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.3.ln.weight",
+    "source": "text_model.transformer.h.3.ln.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.3.ln.bias",
+    "source": "text_model.transformer.h.3.ln.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.3.attn.qkv.weight",
+    "source": "text_model.transformer.h.3.mixer.Wqkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      6144,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.3.attn.qkv.bias",
+    "source": "text_model.transformer.h.3.mixer.Wqkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.3.attn.proj.weight",
+    "source": "text_model.transformer.h.3.mixer.out_proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.3.attn.proj.bias",
+    "source": "text_model.transformer.h.3.mixer.out_proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.3.attn.tau.alpha",
+    "source": "text_model.transformer.h.3.tau_alpha",
+    "dtype": "torch.float32",
+    "shape": [
+      32
+    ]
+  },
+  {
+    "target": "text.blocks.3.attn.tau.wq",
+    "source": "text_model.transformer.h.3.tau_wq",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.3.attn.tau.wv",
+    "source": "text_model.transformer.h.3.tau_wv",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.3.mlp.fc1.weight",
+    "source": "text_model.transformer.h.3.mlp.fc1.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      8192,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.3.mlp.fc1.bias",
+    "source": "text_model.transformer.h.3.mlp.fc1.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      8192
+    ]
+  },
+  {
+    "target": "text.blocks.3.mlp.fc2.weight",
+    "source": "text_model.transformer.h.3.mlp.fc2.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      8192
+    ]
+  },
+  {
+    "target": "text.blocks.3.mlp.fc2.bias",
+    "source": "text_model.transformer.h.3.mlp.fc2.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.4.ln.weight",
+    "source": "text_model.transformer.h.4.ln.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.4.ln.bias",
+    "source": "text_model.transformer.h.4.ln.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.4.attn.qkv.weight",
+    "source": "text_model.transformer.h.4.mixer.Wqkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      6144,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.4.attn.qkv.bias",
+    "source": "text_model.transformer.h.4.mixer.Wqkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.4.attn.proj.weight",
+    "source": "text_model.transformer.h.4.mixer.out_proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.4.attn.proj.bias",
+    "source": "text_model.transformer.h.4.mixer.out_proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.4.attn.tau.alpha",
+    "source": "text_model.transformer.h.4.tau_alpha",
+    "dtype": "torch.float32",
+    "shape": [
+      32
+    ]
+  },
+  {
+    "target": "text.blocks.4.attn.tau.wq",
+    "source": "text_model.transformer.h.4.tau_wq",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.4.attn.tau.wv",
+    "source": "text_model.transformer.h.4.tau_wv",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.4.mlp.router.weight",
+    "source": "text_model.transformer.h.4.gate.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      64,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.4.mlp.router.bias",
+    "source": "text_model.transformer.h.4.gate.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      64
+    ]
+  },
+  {
+    "target": "text.blocks.4.mlp.fc1.weight",
+    "source": "text_model.transformer.h.4.mlp.experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.4.mlp.fc2.weight",
+    "source": "text_model.transformer.h.4.mlp.output_experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      1024
+    ]
+  },
+  {
+    "target": "text.blocks.5.ln.weight",
+    "source": "text_model.transformer.h.5.ln.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.5.ln.bias",
+    "source": "text_model.transformer.h.5.ln.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.5.attn.qkv.weight",
+    "source": "text_model.transformer.h.5.mixer.Wqkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      6144,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.5.attn.qkv.bias",
+    "source": "text_model.transformer.h.5.mixer.Wqkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.5.attn.proj.weight",
+    "source": "text_model.transformer.h.5.mixer.out_proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.5.attn.proj.bias",
+    "source": "text_model.transformer.h.5.mixer.out_proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.5.attn.tau.alpha",
+    "source": "text_model.transformer.h.5.tau_alpha",
+    "dtype": "torch.float32",
+    "shape": [
+      32
+    ]
+  },
+  {
+    "target": "text.blocks.5.attn.tau.wq",
+    "source": "text_model.transformer.h.5.tau_wq",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.5.attn.tau.wv",
+    "source": "text_model.transformer.h.5.tau_wv",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.5.mlp.router.weight",
+    "source": "text_model.transformer.h.5.gate.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      64,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.5.mlp.router.bias",
+    "source": "text_model.transformer.h.5.gate.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      64
+    ]
+  },
+  {
+    "target": "text.blocks.5.mlp.fc1.weight",
+    "source": "text_model.transformer.h.5.mlp.experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.5.mlp.fc2.weight",
+    "source": "text_model.transformer.h.5.mlp.output_experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      1024
+    ]
+  },
+  {
+    "target": "text.blocks.6.ln.weight",
+    "source": "text_model.transformer.h.6.ln.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.6.ln.bias",
+    "source": "text_model.transformer.h.6.ln.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.6.attn.qkv.weight",
+    "source": "text_model.transformer.h.6.mixer.Wqkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      6144,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.6.attn.qkv.bias",
+    "source": "text_model.transformer.h.6.mixer.Wqkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.6.attn.proj.weight",
+    "source": "text_model.transformer.h.6.mixer.out_proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.6.attn.proj.bias",
+    "source": "text_model.transformer.h.6.mixer.out_proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.6.attn.tau.alpha",
+    "source": "text_model.transformer.h.6.tau_alpha",
+    "dtype": "torch.float32",
+    "shape": [
+      32
+    ]
+  },
+  {
+    "target": "text.blocks.6.attn.tau.wq",
+    "source": "text_model.transformer.h.6.tau_wq",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.6.attn.tau.wv",
+    "source": "text_model.transformer.h.6.tau_wv",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.6.mlp.router.weight",
+    "source": "text_model.transformer.h.6.gate.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      64,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.6.mlp.router.bias",
+    "source": "text_model.transformer.h.6.gate.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      64
+    ]
+  },
+  {
+    "target": "text.blocks.6.mlp.fc1.weight",
+    "source": "text_model.transformer.h.6.mlp.experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.6.mlp.fc2.weight",
+    "source": "text_model.transformer.h.6.mlp.output_experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      1024
+    ]
+  },
+  {
+    "target": "text.blocks.7.ln.weight",
+    "source": "text_model.transformer.h.7.ln.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.7.ln.bias",
+    "source": "text_model.transformer.h.7.ln.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.7.attn.qkv.weight",
+    "source": "text_model.transformer.h.7.mixer.Wqkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      6144,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.7.attn.qkv.bias",
+    "source": "text_model.transformer.h.7.mixer.Wqkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.7.attn.proj.weight",
+    "source": "text_model.transformer.h.7.mixer.out_proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.7.attn.proj.bias",
+    "source": "text_model.transformer.h.7.mixer.out_proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.7.attn.tau.alpha",
+    "source": "text_model.transformer.h.7.tau_alpha",
+    "dtype": "torch.float32",
+    "shape": [
+      32
+    ]
+  },
+  {
+    "target": "text.blocks.7.attn.tau.wq",
+    "source": "text_model.transformer.h.7.tau_wq",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.7.attn.tau.wv",
+    "source": "text_model.transformer.h.7.tau_wv",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.7.mlp.router.weight",
+    "source": "text_model.transformer.h.7.gate.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      64,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.7.mlp.router.bias",
+    "source": "text_model.transformer.h.7.gate.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      64
+    ]
+  },
+  {
+    "target": "text.blocks.7.mlp.fc1.weight",
+    "source": "text_model.transformer.h.7.mlp.experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.7.mlp.fc2.weight",
+    "source": "text_model.transformer.h.7.mlp.output_experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      1024
+    ]
+  },
+  {
+    "target": "text.blocks.8.ln.weight",
+    "source": "text_model.transformer.h.8.ln.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.8.ln.bias",
+    "source": "text_model.transformer.h.8.ln.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.8.attn.qkv.weight",
+    "source": "text_model.transformer.h.8.mixer.Wqkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      6144,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.8.attn.qkv.bias",
+    "source": "text_model.transformer.h.8.mixer.Wqkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.8.attn.proj.weight",
+    "source": "text_model.transformer.h.8.mixer.out_proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.8.attn.proj.bias",
+    "source": "text_model.transformer.h.8.mixer.out_proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.8.attn.tau.alpha",
+    "source": "text_model.transformer.h.8.tau_alpha",
+    "dtype": "torch.float32",
+    "shape": [
+      32
+    ]
+  },
+  {
+    "target": "text.blocks.8.attn.tau.wq",
+    "source": "text_model.transformer.h.8.tau_wq",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.8.attn.tau.wv",
+    "source": "text_model.transformer.h.8.tau_wv",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.8.mlp.router.weight",
+    "source": "text_model.transformer.h.8.gate.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      64,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.8.mlp.router.bias",
+    "source": "text_model.transformer.h.8.gate.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      64
+    ]
+  },
+  {
+    "target": "text.blocks.8.mlp.fc1.weight",
+    "source": "text_model.transformer.h.8.mlp.experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.8.mlp.fc2.weight",
+    "source": "text_model.transformer.h.8.mlp.output_experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      1024
+    ]
+  },
+  {
+    "target": "text.blocks.9.ln.weight",
+    "source": "text_model.transformer.h.9.ln.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.9.ln.bias",
+    "source": "text_model.transformer.h.9.ln.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.9.attn.qkv.weight",
+    "source": "text_model.transformer.h.9.mixer.Wqkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      6144,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.9.attn.qkv.bias",
+    "source": "text_model.transformer.h.9.mixer.Wqkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.9.attn.proj.weight",
+    "source": "text_model.transformer.h.9.mixer.out_proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.9.attn.proj.bias",
+    "source": "text_model.transformer.h.9.mixer.out_proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.9.attn.tau.alpha",
+    "source": "text_model.transformer.h.9.tau_alpha",
+    "dtype": "torch.float32",
+    "shape": [
+      32
+    ]
+  },
+  {
+    "target": "text.blocks.9.attn.tau.wq",
+    "source": "text_model.transformer.h.9.tau_wq",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.9.attn.tau.wv",
+    "source": "text_model.transformer.h.9.tau_wv",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.9.mlp.router.weight",
+    "source": "text_model.transformer.h.9.gate.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      64,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.9.mlp.router.bias",
+    "source": "text_model.transformer.h.9.gate.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      64
+    ]
+  },
+  {
+    "target": "text.blocks.9.mlp.fc1.weight",
+    "source": "text_model.transformer.h.9.mlp.experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.9.mlp.fc2.weight",
+    "source": "text_model.transformer.h.9.mlp.output_experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      1024
+    ]
+  },
+  {
+    "target": "text.blocks.10.ln.weight",
+    "source": "text_model.transformer.h.10.ln.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.10.ln.bias",
+    "source": "text_model.transformer.h.10.ln.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.10.attn.qkv.weight",
+    "source": "text_model.transformer.h.10.mixer.Wqkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      6144,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.10.attn.qkv.bias",
+    "source": "text_model.transformer.h.10.mixer.Wqkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.10.attn.proj.weight",
+    "source": "text_model.transformer.h.10.mixer.out_proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.10.attn.proj.bias",
+    "source": "text_model.transformer.h.10.mixer.out_proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.10.attn.tau.alpha",
+    "source": "text_model.transformer.h.10.tau_alpha",
+    "dtype": "torch.float32",
+    "shape": [
+      32
+    ]
+  },
+  {
+    "target": "text.blocks.10.attn.tau.wq",
+    "source": "text_model.transformer.h.10.tau_wq",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.10.attn.tau.wv",
+    "source": "text_model.transformer.h.10.tau_wv",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.10.mlp.router.weight",
+    "source": "text_model.transformer.h.10.gate.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      64,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.10.mlp.router.bias",
+    "source": "text_model.transformer.h.10.gate.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      64
+    ]
+  },
+  {
+    "target": "text.blocks.10.mlp.fc1.weight",
+    "source": "text_model.transformer.h.10.mlp.experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.10.mlp.fc2.weight",
+    "source": "text_model.transformer.h.10.mlp.output_experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      1024
+    ]
+  },
+  {
+    "target": "text.blocks.11.ln.weight",
+    "source": "text_model.transformer.h.11.ln.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.11.ln.bias",
+    "source": "text_model.transformer.h.11.ln.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.11.attn.qkv.weight",
+    "source": "text_model.transformer.h.11.mixer.Wqkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      6144,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.11.attn.qkv.bias",
+    "source": "text_model.transformer.h.11.mixer.Wqkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.11.attn.proj.weight",
+    "source": "text_model.transformer.h.11.mixer.out_proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.11.attn.proj.bias",
+    "source": "text_model.transformer.h.11.mixer.out_proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.11.attn.tau.alpha",
+    "source": "text_model.transformer.h.11.tau_alpha",
+    "dtype": "torch.float32",
+    "shape": [
+      32
+    ]
+  },
+  {
+    "target": "text.blocks.11.attn.tau.wq",
+    "source": "text_model.transformer.h.11.tau_wq",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.11.attn.tau.wv",
+    "source": "text_model.transformer.h.11.tau_wv",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.11.mlp.router.weight",
+    "source": "text_model.transformer.h.11.gate.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      64,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.11.mlp.router.bias",
+    "source": "text_model.transformer.h.11.gate.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      64
+    ]
+  },
+  {
+    "target": "text.blocks.11.mlp.fc1.weight",
+    "source": "text_model.transformer.h.11.mlp.experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.11.mlp.fc2.weight",
+    "source": "text_model.transformer.h.11.mlp.output_experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      1024
+    ]
+  },
+  {
+    "target": "text.blocks.12.ln.weight",
+    "source": "text_model.transformer.h.12.ln.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.12.ln.bias",
+    "source": "text_model.transformer.h.12.ln.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.12.attn.qkv.weight",
+    "source": "text_model.transformer.h.12.mixer.Wqkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      6144,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.12.attn.qkv.bias",
+    "source": "text_model.transformer.h.12.mixer.Wqkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.12.attn.proj.weight",
+    "source": "text_model.transformer.h.12.mixer.out_proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.12.attn.proj.bias",
+    "source": "text_model.transformer.h.12.mixer.out_proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.12.attn.tau.alpha",
+    "source": "text_model.transformer.h.12.tau_alpha",
+    "dtype": "torch.float32",
+    "shape": [
+      32
+    ]
+  },
+  {
+    "target": "text.blocks.12.attn.tau.wq",
+    "source": "text_model.transformer.h.12.tau_wq",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.12.attn.tau.wv",
+    "source": "text_model.transformer.h.12.tau_wv",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.12.mlp.router.weight",
+    "source": "text_model.transformer.h.12.gate.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      64,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.12.mlp.router.bias",
+    "source": "text_model.transformer.h.12.gate.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      64
+    ]
+  },
+  {
+    "target": "text.blocks.12.mlp.fc1.weight",
+    "source": "text_model.transformer.h.12.mlp.experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.12.mlp.fc2.weight",
+    "source": "text_model.transformer.h.12.mlp.output_experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      1024
+    ]
+  },
+  {
+    "target": "text.blocks.13.ln.weight",
+    "source": "text_model.transformer.h.13.ln.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.13.ln.bias",
+    "source": "text_model.transformer.h.13.ln.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.13.attn.qkv.weight",
+    "source": "text_model.transformer.h.13.mixer.Wqkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      6144,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.13.attn.qkv.bias",
+    "source": "text_model.transformer.h.13.mixer.Wqkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.13.attn.proj.weight",
+    "source": "text_model.transformer.h.13.mixer.out_proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.13.attn.proj.bias",
+    "source": "text_model.transformer.h.13.mixer.out_proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.13.attn.tau.alpha",
+    "source": "text_model.transformer.h.13.tau_alpha",
+    "dtype": "torch.float32",
+    "shape": [
+      32
+    ]
+  },
+  {
+    "target": "text.blocks.13.attn.tau.wq",
+    "source": "text_model.transformer.h.13.tau_wq",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.13.attn.tau.wv",
+    "source": "text_model.transformer.h.13.tau_wv",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.13.mlp.router.weight",
+    "source": "text_model.transformer.h.13.gate.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      64,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.13.mlp.router.bias",
+    "source": "text_model.transformer.h.13.gate.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      64
+    ]
+  },
+  {
+    "target": "text.blocks.13.mlp.fc1.weight",
+    "source": "text_model.transformer.h.13.mlp.experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.13.mlp.fc2.weight",
+    "source": "text_model.transformer.h.13.mlp.output_experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      1024
+    ]
+  },
+  {
+    "target": "text.blocks.14.ln.weight",
+    "source": "text_model.transformer.h.14.ln.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.14.ln.bias",
+    "source": "text_model.transformer.h.14.ln.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.14.attn.qkv.weight",
+    "source": "text_model.transformer.h.14.mixer.Wqkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      6144,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.14.attn.qkv.bias",
+    "source": "text_model.transformer.h.14.mixer.Wqkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.14.attn.proj.weight",
+    "source": "text_model.transformer.h.14.mixer.out_proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.14.attn.proj.bias",
+    "source": "text_model.transformer.h.14.mixer.out_proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.14.attn.tau.alpha",
+    "source": "text_model.transformer.h.14.tau_alpha",
+    "dtype": "torch.float32",
+    "shape": [
+      32
+    ]
+  },
+  {
+    "target": "text.blocks.14.attn.tau.wq",
+    "source": "text_model.transformer.h.14.tau_wq",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.14.attn.tau.wv",
+    "source": "text_model.transformer.h.14.tau_wv",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.14.mlp.router.weight",
+    "source": "text_model.transformer.h.14.gate.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      64,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.14.mlp.router.bias",
+    "source": "text_model.transformer.h.14.gate.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      64
+    ]
+  },
+  {
+    "target": "text.blocks.14.mlp.fc1.weight",
+    "source": "text_model.transformer.h.14.mlp.experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.14.mlp.fc2.weight",
+    "source": "text_model.transformer.h.14.mlp.output_experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      1024
+    ]
+  },
+  {
+    "target": "text.blocks.15.ln.weight",
+    "source": "text_model.transformer.h.15.ln.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.15.ln.bias",
+    "source": "text_model.transformer.h.15.ln.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.15.attn.qkv.weight",
+    "source": "text_model.transformer.h.15.mixer.Wqkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      6144,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.15.attn.qkv.bias",
+    "source": "text_model.transformer.h.15.mixer.Wqkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.15.attn.proj.weight",
+    "source": "text_model.transformer.h.15.mixer.out_proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.15.attn.proj.bias",
+    "source": "text_model.transformer.h.15.mixer.out_proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.15.attn.tau.alpha",
+    "source": "text_model.transformer.h.15.tau_alpha",
+    "dtype": "torch.float32",
+    "shape": [
+      32
+    ]
+  },
+  {
+    "target": "text.blocks.15.attn.tau.wq",
+    "source": "text_model.transformer.h.15.tau_wq",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.15.attn.tau.wv",
+    "source": "text_model.transformer.h.15.tau_wv",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.15.mlp.router.weight",
+    "source": "text_model.transformer.h.15.gate.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      64,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.15.mlp.router.bias",
+    "source": "text_model.transformer.h.15.gate.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      64
+    ]
+  },
+  {
+    "target": "text.blocks.15.mlp.fc1.weight",
+    "source": "text_model.transformer.h.15.mlp.experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.15.mlp.fc2.weight",
+    "source": "text_model.transformer.h.15.mlp.output_experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      1024
+    ]
+  },
+  {
+    "target": "text.blocks.16.ln.weight",
+    "source": "text_model.transformer.h.16.ln.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.16.ln.bias",
+    "source": "text_model.transformer.h.16.ln.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.16.attn.qkv.weight",
+    "source": "text_model.transformer.h.16.mixer.Wqkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      6144,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.16.attn.qkv.bias",
+    "source": "text_model.transformer.h.16.mixer.Wqkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.16.attn.proj.weight",
+    "source": "text_model.transformer.h.16.mixer.out_proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.16.attn.proj.bias",
+    "source": "text_model.transformer.h.16.mixer.out_proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.16.attn.tau.alpha",
+    "source": "text_model.transformer.h.16.tau_alpha",
+    "dtype": "torch.float32",
+    "shape": [
+      32
+    ]
+  },
+  {
+    "target": "text.blocks.16.attn.tau.wq",
+    "source": "text_model.transformer.h.16.tau_wq",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.16.attn.tau.wv",
+    "source": "text_model.transformer.h.16.tau_wv",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.16.mlp.router.weight",
+    "source": "text_model.transformer.h.16.gate.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      64,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.16.mlp.router.bias",
+    "source": "text_model.transformer.h.16.gate.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      64
+    ]
+  },
+  {
+    "target": "text.blocks.16.mlp.fc1.weight",
+    "source": "text_model.transformer.h.16.mlp.experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.16.mlp.fc2.weight",
+    "source": "text_model.transformer.h.16.mlp.output_experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      1024
+    ]
+  },
+  {
+    "target": "text.blocks.17.ln.weight",
+    "source": "text_model.transformer.h.17.ln.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.17.ln.bias",
+    "source": "text_model.transformer.h.17.ln.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.17.attn.qkv.weight",
+    "source": "text_model.transformer.h.17.mixer.Wqkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      6144,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.17.attn.qkv.bias",
+    "source": "text_model.transformer.h.17.mixer.Wqkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.17.attn.proj.weight",
+    "source": "text_model.transformer.h.17.mixer.out_proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.17.attn.proj.bias",
+    "source": "text_model.transformer.h.17.mixer.out_proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.17.attn.tau.alpha",
+    "source": "text_model.transformer.h.17.tau_alpha",
+    "dtype": "torch.float32",
+    "shape": [
+      32
+    ]
+  },
+  {
+    "target": "text.blocks.17.attn.tau.wq",
+    "source": "text_model.transformer.h.17.tau_wq",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.17.attn.tau.wv",
+    "source": "text_model.transformer.h.17.tau_wv",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.17.mlp.router.weight",
+    "source": "text_model.transformer.h.17.gate.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      64,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.17.mlp.router.bias",
+    "source": "text_model.transformer.h.17.gate.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      64
+    ]
+  },
+  {
+    "target": "text.blocks.17.mlp.fc1.weight",
+    "source": "text_model.transformer.h.17.mlp.experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.17.mlp.fc2.weight",
+    "source": "text_model.transformer.h.17.mlp.output_experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      1024
+    ]
+  },
+  {
+    "target": "text.blocks.18.ln.weight",
+    "source": "text_model.transformer.h.18.ln.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.18.ln.bias",
+    "source": "text_model.transformer.h.18.ln.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.18.attn.qkv.weight",
+    "source": "text_model.transformer.h.18.mixer.Wqkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      6144,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.18.attn.qkv.bias",
+    "source": "text_model.transformer.h.18.mixer.Wqkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.18.attn.proj.weight",
+    "source": "text_model.transformer.h.18.mixer.out_proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.18.attn.proj.bias",
+    "source": "text_model.transformer.h.18.mixer.out_proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.18.attn.tau.alpha",
+    "source": "text_model.transformer.h.18.tau_alpha",
+    "dtype": "torch.float32",
+    "shape": [
+      32
+    ]
+  },
+  {
+    "target": "text.blocks.18.attn.tau.wq",
+    "source": "text_model.transformer.h.18.tau_wq",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.18.attn.tau.wv",
+    "source": "text_model.transformer.h.18.tau_wv",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.18.mlp.router.weight",
+    "source": "text_model.transformer.h.18.gate.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      64,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.18.mlp.router.bias",
+    "source": "text_model.transformer.h.18.gate.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      64
+    ]
+  },
+  {
+    "target": "text.blocks.18.mlp.fc1.weight",
+    "source": "text_model.transformer.h.18.mlp.experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.18.mlp.fc2.weight",
+    "source": "text_model.transformer.h.18.mlp.output_experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      1024
+    ]
+  },
+  {
+    "target": "text.blocks.19.ln.weight",
+    "source": "text_model.transformer.h.19.ln.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.19.ln.bias",
+    "source": "text_model.transformer.h.19.ln.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.19.attn.qkv.weight",
+    "source": "text_model.transformer.h.19.mixer.Wqkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      6144,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.19.attn.qkv.bias",
+    "source": "text_model.transformer.h.19.mixer.Wqkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.19.attn.proj.weight",
+    "source": "text_model.transformer.h.19.mixer.out_proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.19.attn.proj.bias",
+    "source": "text_model.transformer.h.19.mixer.out_proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.19.attn.tau.alpha",
+    "source": "text_model.transformer.h.19.tau_alpha",
+    "dtype": "torch.float32",
+    "shape": [
+      32
+    ]
+  },
+  {
+    "target": "text.blocks.19.attn.tau.wq",
+    "source": "text_model.transformer.h.19.tau_wq",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.19.attn.tau.wv",
+    "source": "text_model.transformer.h.19.tau_wv",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.19.mlp.router.weight",
+    "source": "text_model.transformer.h.19.gate.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      64,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.19.mlp.router.bias",
+    "source": "text_model.transformer.h.19.gate.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      64
+    ]
+  },
+  {
+    "target": "text.blocks.19.mlp.fc1.weight",
+    "source": "text_model.transformer.h.19.mlp.experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.19.mlp.fc2.weight",
+    "source": "text_model.transformer.h.19.mlp.output_experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      1024
+    ]
+  },
+  {
+    "target": "text.blocks.20.ln.weight",
+    "source": "text_model.transformer.h.20.ln.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.20.ln.bias",
+    "source": "text_model.transformer.h.20.ln.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.20.attn.qkv.weight",
+    "source": "text_model.transformer.h.20.mixer.Wqkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      6144,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.20.attn.qkv.bias",
+    "source": "text_model.transformer.h.20.mixer.Wqkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.20.attn.proj.weight",
+    "source": "text_model.transformer.h.20.mixer.out_proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.20.attn.proj.bias",
+    "source": "text_model.transformer.h.20.mixer.out_proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.20.attn.tau.alpha",
+    "source": "text_model.transformer.h.20.tau_alpha",
+    "dtype": "torch.float32",
+    "shape": [
+      32
+    ]
+  },
+  {
+    "target": "text.blocks.20.attn.tau.wq",
+    "source": "text_model.transformer.h.20.tau_wq",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.20.attn.tau.wv",
+    "source": "text_model.transformer.h.20.tau_wv",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.20.mlp.router.weight",
+    "source": "text_model.transformer.h.20.gate.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      64,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.20.mlp.router.bias",
+    "source": "text_model.transformer.h.20.gate.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      64
+    ]
+  },
+  {
+    "target": "text.blocks.20.mlp.fc1.weight",
+    "source": "text_model.transformer.h.20.mlp.experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.20.mlp.fc2.weight",
+    "source": "text_model.transformer.h.20.mlp.output_experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      1024
+    ]
+  },
+  {
+    "target": "text.blocks.21.ln.weight",
+    "source": "text_model.transformer.h.21.ln.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.21.ln.bias",
+    "source": "text_model.transformer.h.21.ln.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.21.attn.qkv.weight",
+    "source": "text_model.transformer.h.21.mixer.Wqkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      6144,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.21.attn.qkv.bias",
+    "source": "text_model.transformer.h.21.mixer.Wqkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.21.attn.proj.weight",
+    "source": "text_model.transformer.h.21.mixer.out_proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.21.attn.proj.bias",
+    "source": "text_model.transformer.h.21.mixer.out_proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.21.attn.tau.alpha",
+    "source": "text_model.transformer.h.21.tau_alpha",
+    "dtype": "torch.float32",
+    "shape": [
+      32
+    ]
+  },
+  {
+    "target": "text.blocks.21.attn.tau.wq",
+    "source": "text_model.transformer.h.21.tau_wq",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.21.attn.tau.wv",
+    "source": "text_model.transformer.h.21.tau_wv",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.21.mlp.router.weight",
+    "source": "text_model.transformer.h.21.gate.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      64,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.21.mlp.router.bias",
+    "source": "text_model.transformer.h.21.gate.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      64
+    ]
+  },
+  {
+    "target": "text.blocks.21.mlp.fc1.weight",
+    "source": "text_model.transformer.h.21.mlp.experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.21.mlp.fc2.weight",
+    "source": "text_model.transformer.h.21.mlp.output_experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      1024
+    ]
+  },
+  {
+    "target": "text.blocks.22.ln.weight",
+    "source": "text_model.transformer.h.22.ln.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.22.ln.bias",
+    "source": "text_model.transformer.h.22.ln.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.22.attn.qkv.weight",
+    "source": "text_model.transformer.h.22.mixer.Wqkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      6144,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.22.attn.qkv.bias",
+    "source": "text_model.transformer.h.22.mixer.Wqkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.22.attn.proj.weight",
+    "source": "text_model.transformer.h.22.mixer.out_proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.22.attn.proj.bias",
+    "source": "text_model.transformer.h.22.mixer.out_proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.22.attn.tau.alpha",
+    "source": "text_model.transformer.h.22.tau_alpha",
+    "dtype": "torch.float32",
+    "shape": [
+      32
+    ]
+  },
+  {
+    "target": "text.blocks.22.attn.tau.wq",
+    "source": "text_model.transformer.h.22.tau_wq",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.22.attn.tau.wv",
+    "source": "text_model.transformer.h.22.tau_wv",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.22.mlp.router.weight",
+    "source": "text_model.transformer.h.22.gate.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      64,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.22.mlp.router.bias",
+    "source": "text_model.transformer.h.22.gate.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      64
+    ]
+  },
+  {
+    "target": "text.blocks.22.mlp.fc1.weight",
+    "source": "text_model.transformer.h.22.mlp.experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.22.mlp.fc2.weight",
+    "source": "text_model.transformer.h.22.mlp.output_experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      1024
+    ]
+  },
+  {
+    "target": "text.blocks.23.ln.weight",
+    "source": "text_model.transformer.h.23.ln.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.23.ln.bias",
+    "source": "text_model.transformer.h.23.ln.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.23.attn.qkv.weight",
+    "source": "text_model.transformer.h.23.mixer.Wqkv.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      6144,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.23.attn.qkv.bias",
+    "source": "text_model.transformer.h.23.mixer.Wqkv.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.23.attn.proj.weight",
+    "source": "text_model.transformer.h.23.mixer.out_proj.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.23.attn.proj.bias",
+    "source": "text_model.transformer.h.23.mixer.out_proj.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.23.attn.tau.alpha",
+    "source": "text_model.transformer.h.23.tau_alpha",
+    "dtype": "torch.float32",
+    "shape": [
+      32
+    ]
+  },
+  {
+    "target": "text.blocks.23.attn.tau.wq",
+    "source": "text_model.transformer.h.23.tau_wq",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.23.attn.tau.wv",
+    "source": "text_model.transformer.h.23.tau_wv",
+    "dtype": "torch.float32",
+    "shape": [
+      32,
+      6144
+    ]
+  },
+  {
+    "target": "text.blocks.23.mlp.router.weight",
+    "source": "text_model.transformer.h.23.gate.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      64,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.23.mlp.router.bias",
+    "source": "text_model.transformer.h.23.gate.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      64
+    ]
+  },
+  {
+    "target": "text.blocks.23.mlp.fc1.weight",
+    "source": "text_model.transformer.h.23.mlp.experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "text.blocks.23.mlp.fc2.weight",
+    "source": "text_model.transformer.h.23.mlp.output_experts.weight",
+    "dtype": "torch.float8_e4m3fn",
+    "shape": [
+      64,
+      2048,
+      1024
+    ]
+  },
+  {
+    "target": "text.post_ln.weight",
+    "source": "text_model.lm_head.ln.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.post_ln.bias",
+    "source": "text_model.lm_head.ln.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "text.lm_head.weight",
+    "source": "text_model.lm_head.linear.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      51200,
+      2048
+    ]
+  },
+  {
+    "target": "text.lm_head.bias",
+    "source": "text_model.lm_head.linear.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      51200
+    ]
+  },
+  {
+    "target": "region.coord_features",
+    "source": "region_model.coordinate_features.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1,
+      128
+    ]
+  },
+  {
+    "target": "region.size_features",
+    "source": "region_model.size_features.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2,
+      256
+    ]
+  },
+  {
+    "target": "region.coord_encoder.weight",
+    "source": "region_model.coordinate_encoder.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      256
+    ]
+  },
+  {
+    "target": "region.coord_encoder.bias",
+    "source": "region_model.coordinate_encoder.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "region.coord_decoder.weight",
+    "source": "region_model.coordinate_head.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "target": "region.coord_decoder.bias",
+    "source": "region_model.coordinate_head.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      1024
+    ]
+  },
+  {
+    "target": "region.size_encoder.weight",
+    "source": "region_model.size_encoder.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      512
+    ]
+  },
+  {
+    "target": "region.size_encoder.bias",
+    "source": "region_model.size_encoder.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "region.size_decoder.weight",
+    "source": "region_model.size_head.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "target": "region.size_decoder.bias",
+    "source": "region_model.size_head.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "region.ln.weight",
+    "source": "region_model.ln.weight",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "target": "region.ln.bias",
+    "source": "region_model.ln.bias",
+    "dtype": "torch.float32",
+    "shape": [
+      2048
+    ]
+  }
+]

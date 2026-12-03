@@ -1,0 +1,344 @@
+[
+  {
+    "scene_id": "coco2014_000000380348",
+    "person_present": false,
+    "person_count_visible": 0,
+    "observed_objects": [
+      "chair",
+      "dining table",
+      "vase",
+      "cup",
+      "bowl",
+      "wine glass"
+    ],
+    "notes": "Empty dining/showroom. Mirrors, framed art and furniture are not physical people.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T10:36:11.493076+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/negative_review/negative_00.jpg",
+    "image_sha256": "b09d2e93f9f26a09ff8254821ed38ec4cde3aa070e7e3a71582b6be2bbae266e"
+  },
+  {
+    "scene_id": "coco2014_000000073239",
+    "person_present": false,
+    "person_count_visible": 0,
+    "observed_objects": [
+      "chair",
+      "dining table",
+      "laptop",
+      "mouse",
+      "clock"
+    ],
+    "notes": "Empty meeting room. Framed portraits depict people but there is no physical person in the room.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T10:36:11.493076+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/negative_review/negative_00.jpg",
+    "image_sha256": "dc7ca7e43898c505965b5f61efff93a5bd2be6417635862d688a89d991144ba3"
+  },
+  {
+    "scene_id": "coco2014_000000232931",
+    "person_present": null,
+    "person_count_visible": null,
+    "observed_objects": [
+      "chair",
+      "tv"
+    ],
+    "notes": "Airport lounge is empty in foreground. Very small exterior shapes and door hardware are ambiguous; not certified as a strict global no-person negative.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T10:36:11.493076+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/negative_review/negative_00.jpg",
+    "image_sha256": "faea1a664cdce2c80b5ac25a3ea3e7a5d964a3d4998d3625d7caa2dd349765e1"
+  },
+  {
+    "scene_id": "coco2014_000000102947",
+    "person_present": false,
+    "person_count_visible": 0,
+    "observed_objects": [
+      "chair",
+      "couch",
+      "dining table",
+      "tv",
+      "cup"
+    ],
+    "notes": "Empty living/hotel room. No discernible person, including in visible mirror.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T10:36:11.493076+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/negative_review/negative_00.jpg",
+    "image_sha256": "1bf6e47e7d837c82e3584280cd60969f6268df73db18b91a306d88edf301b9c0"
+  },
+  {
+    "scene_id": "coco2014_000000277239",
+    "person_present": false,
+    "person_count_visible": 0,
+    "observed_objects": [
+      "chair",
+      "dining table",
+      "laptop",
+      "potted plant",
+      "bottle"
+    ],
+    "notes": "Empty classroom/meeting room. No discernible person.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T10:36:11.493076+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/negative_review/negative_01.jpg",
+    "image_sha256": "948f0dd8b09688a4bbdfce14c4558061a0d29322f0259e0ecb2d5a2a17660075"
+  },
+  {
+    "scene_id": "coco2014_000000379476",
+    "person_present": false,
+    "person_count_visible": 0,
+    "observed_objects": [
+      "chair",
+      "dining table",
+      "wine glass"
+    ],
+    "notes": "Long candle-lit dining table in tunnel/cellar. No discernible person; distant end is dark.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T10:36:11.493076+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/negative_review/negative_01.jpg",
+    "image_sha256": "3db245a5ee0b45adfd3e1a8a514d6dbf287a9cadd52a9be7a2a18dd09bbfb325"
+  },
+  {
+    "scene_id": "coco2014_000000379314",
+    "person_present": false,
+    "person_count_visible": 0,
+    "observed_objects": [
+      "chair",
+      "dining table",
+      "umbrella"
+    ],
+    "notes": "Outdoor cafe tables and umbrellas, no discernible person.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T10:36:11.493076+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/negative_review/negative_01.jpg",
+    "image_sha256": "876cf1c48d8b19000274c12cb793c7321cc974a1c05224e0b542ea1a114f19ac"
+  },
+  {
+    "scene_id": "coco2014_000000124004",
+    "person_present": false,
+    "person_count_visible": 0,
+    "observed_objects": [
+      "chair",
+      "dining table",
+      "vase",
+      "bowl",
+      "potted plant"
+    ],
+    "notes": "Kitchen/dining room, no discernible person.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T10:36:11.493076+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/negative_review/negative_01.jpg",
+    "image_sha256": "ddea3950c99b2823896938a8e44109fd73f93fd81e53caa45434d061b89012b3"
+  },
+  {
+    "scene_id": "coco2014_000000485994",
+    "person_present": false,
+    "person_count_visible": 0,
+    "observed_objects": [
+      "chair",
+      "dining table",
+      "boat"
+    ],
+    "notes": "Outdoor chairs and tables by marina. No discernible person; very distant boats are too small for occupant identification.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T10:36:11.493076+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/negative_review/negative_02.jpg",
+    "image_sha256": "5a376be6b2b2eaa5f690cfb6db0a677dec733732b71a4482a05d4f3af1e0b2d5"
+  },
+  {
+    "scene_id": "coco2014_000000550552",
+    "person_present": false,
+    "person_count_visible": 0,
+    "observed_objects": [
+      "chair",
+      "dining table",
+      "oven",
+      "sink",
+      "clock"
+    ],
+    "notes": "Kitchen/dining interior, no discernible person.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T10:36:11.493076+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/negative_review/negative_02.jpg",
+    "image_sha256": "7706302d1ae217a6a6b50453cc67de1dbd340ce3dcc0f4efd3c40c1cc6b5c2df"
+  },
+  {
+    "scene_id": "coco2014_000000363100",
+    "person_present": false,
+    "person_count_visible": 0,
+    "observed_objects": [
+      "chair",
+      "dining table",
+      "clock",
+      "cup",
+      "potted plant"
+    ],
+    "notes": "Cafe dining area; no discernible person in seating or doorway.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T10:36:11.493076+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/negative_review/negative_02.jpg",
+    "image_sha256": "546110558969d874ad40d8b5fc0d8e35fd917f3ccf2b3a87a7ad752093095f39"
+  },
+  {
+    "scene_id": "coco2014_000000207041",
+    "person_present": false,
+    "person_count_visible": 0,
+    "observed_objects": [
+      "chair",
+      "couch",
+      "dining table",
+      "tv",
+      "remote"
+    ],
+    "notes": "Empty living/dining area, no discernible person.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T10:36:11.493076+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/negative_review/negative_02.jpg",
+    "image_sha256": "3c97b24658e5e0c0e360c80fd6e41908a58eb837a6fb46a13058e9e688860cac"
+  },
+  {
+    "scene_id": "coco2014_000000171181",
+    "person_present": false,
+    "person_count_visible": 0,
+    "observed_objects": [
+      "chair",
+      "dining table",
+      "wine glass",
+      "knife",
+      "fork"
+    ],
+    "notes": "Set restaurant tables, no discernible person.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T10:36:11.493076+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/negative_review/negative_03.jpg",
+    "image_sha256": "276354e3b14bb6ea146ecca7ac38d23500445fb56a1ba873ad1fb21aded41253"
+  },
+  {
+    "scene_id": "coco2014_000000436992",
+    "person_present": false,
+    "person_count_visible": 0,
+    "observed_objects": [
+      "chair",
+      "boat"
+    ],
+    "notes": "Empty pedal boats/deck chairs at lake. No discernible foreground person; far shore and boats are not resolvable for tiny occupants.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T10:36:11.493076+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/negative_review/negative_03.jpg",
+    "image_sha256": "4209e80174dcf635045e2f04189ea78122b6aff90a7b12f79bf6db21a586948f"
+  },
+  {
+    "scene_id": "coco2014_000000250164",
+    "person_present": false,
+    "person_count_visible": 0,
+    "observed_objects": [
+      "chair",
+      "couch",
+      "dining table"
+    ],
+    "notes": "Stylized blue interior appears to be a design rendering; no depicted person. Tag as rendered_or_designed_scene, not evidence of a natural camera room.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T10:36:11.493076+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/negative_review/negative_03.jpg",
+    "image_sha256": "de3a59e4dde2767a001ef18f545ff4c50379df04ab1c4eb3e82a15016ab62390"
+  },
+  {
+    "scene_id": "coco2014_000000184994",
+    "person_present": false,
+    "person_count_visible": 0,
+    "observed_objects": [
+      "chair",
+      "dining table",
+      "microwave",
+      "refrigerator",
+      "sink"
+    ],
+    "notes": "Kitchen/dining room, no discernible person.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T10:36:11.493076+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/negative_review/negative_03.jpg",
+    "image_sha256": "8a6f1504a1d63430570c111c46f42c81433420218d008b071c28c2cad60e3cf4"
+  },
+  {
+    "scene_id": "coco2014_000000067553",
+    "person_present": false,
+    "person_count_visible": 0,
+    "observed_objects": [
+      "toilet"
+    ],
+    "notes": "Row of urinals (COCO toilet category). No discernible person.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T10:36:11.493076+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/negative_review/negative_04.jpg",
+    "image_sha256": "9829f4acefe5628feeaff9496c827198b88e85c28937843a1f7601563c30af55"
+  },
+  {
+    "scene_id": "coco2014_000000336718",
+    "person_present": false,
+    "person_count_visible": 0,
+    "observed_objects": [
+      "chair",
+      "couch",
+      "dining table",
+      "tv",
+      "vase"
+    ],
+    "notes": "Photograph of a displayed interior-design rendering/banner; no depicted person. Tag photo_of_rendered_scene; do not treat as a natural room scene.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T10:36:11.493076+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/negative_review/negative_04.jpg",
+    "image_sha256": "aa2a08b96d6ebe579dc2a23d4b43ccb66971c42b4e8b721cf54e6c83a3f73057"
+  },
+  {
+    "scene_id": "coco2014_000000393054",
+    "person_present": false,
+    "person_count_visible": 0,
+    "observed_objects": [
+      "chair",
+      "dining table",
+      "oven",
+      "sink",
+      "refrigerator"
+    ],
+    "notes": "Bright modern kitchen/dining interior, no discernible person.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T10:36:11.493076+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/negative_review/negative_04.jpg",
+    "image_sha256": "d82cef0873c989b97b29b80273546b8d2c4f4aa5b0ddedd90f96480ef46f4c20"
+  },
+  {
+    "scene_id": "coco2014_000000199688",
+    "person_present": false,
+    "person_count_visible": 0,
+    "observed_objects": [
+      "chair",
+      "couch",
+      "dining table",
+      "refrigerator"
+    ],
+    "notes": "Living/kitchen room, no discernible person. Mirror checked at available resolution.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T10:36:11.493076+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/negative_review/negative_04.jpg",
+    "image_sha256": "3f964edc09d069b398d1045b42f251da93e0f6dd91179040fdea69e64bfc78d5"
+  }
+]

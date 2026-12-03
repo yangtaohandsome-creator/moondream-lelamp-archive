@@ -1,0 +1,52 @@
+{
+  "status": "frozen",
+  "manifest_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/boundary.questions.jsonl",
+  "manifest_sha256": "bad1d7eae21b9bf425a3abfd3897c0d16d2065003843beb04f77208526e6e1f2",
+  "ontology_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/boundary.ontology.json",
+  "ontology_sha256": "3f21391acd8c602d2f298febc2fa69be786a9eb1bb9987c9b5b9037efb35261d",
+  "validation": {
+    "ok": true,
+    "n_questions": 880,
+    "n_unique_scenes": 158,
+    "n_source_groups": 156,
+    "core_dev_scenes": 0,
+    "core_test_scenes": 0,
+    "audit_counts": {
+      "visual_verified": 880
+    },
+    "errors": [],
+    "warnings": []
+  },
+  "generation_script": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/build_extended_suites.py",
+  "generation_script_sha256": "77e2db5be1428488e0f403d3218c088cb095f4b4f61daad3ca8ba2f1292f21c7",
+  "paired_source_scenes": 80,
+  "paired_dev_sources": 16,
+  "paired_test_sources": 64,
+  "n_unique_source_scenes_total": 158,
+  "n_unique_subject_groups_total": 156,
+  "n_predicate_questions": 160,
+  "predicate_manifest_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/questions.predicates.proposed.jsonl",
+  "predicate_manifest_sha256": "f01cfbaa232d8abe0b5b4055e625ff1206129a3eeb5e9e3972076dba598314d3",
+  "n_variants_per_paired_source": 8,
+  "n_localization_tasks_per_paired_source": 1,
+  "conditions": [
+    "full_378",
+    "full_756",
+    "oracle_roi_378",
+    "shrink_0p5_canvas378",
+    "blur_sigma1p5_378",
+    "brightness0p35_378",
+    "occlude_top0p20_378",
+    "occlude_top0p40_378",
+    "unmarked_localization_378",
+    "verified_binary_predicate"
+  ],
+  "source_core_manifest_sha256": "647c0888018ec7806750df65a987d497172c794196cae56a5b3989dbb7abf683",
+  "caveats": [
+    "Variants do not add independent samples",
+    "Ground-truth ROI is oracle and cannot count as deployment result",
+    "Degraded input determinability not re-audited: recognition retention and coverage only",
+    "Target A cue aids location in every condition, so this is action/detail diagnostic, not localization",
+    "No inference/model outputs were used in source or transform selection"
+  ]
+}

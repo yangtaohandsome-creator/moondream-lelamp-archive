@@ -1,0 +1,24 @@
+{
+  "comment_text": null,
+  "core-metadata": {
+    "sha256": "03e563f1e0555ff9c516ea5d0aabf33fc89baa7c39fb2fd9e3f7f2fadcb1774c"
+  },
+  "digests": {
+    "blake2b_256": "6cd9b7140a4f1615195938c7e358c0804bb84271f0d6886b5cbf105c6cb58aae",
+    "md5": "58889e9ddf2303aad675aa4bd62612ef",
+    "sha256": "4f2d1f720685d729b5258ec1b36dee1de381b8898189908c98cbeecdb2f2b5c2"
+  },
+  "downloads": -1,
+  "filename": "onnxruntime_gpu-1.23.2-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+  "has_sig": false,
+  "md5_digest": "58889e9ddf2303aad675aa4bd62612ef",
+  "packagetype": "bdist_wheel",
+  "python_version": "py3",
+  "requires_python": ">=3.10",
+  "size": 300509596,
+  "upload_time": "2025-10-22T16:56:31",
+  "upload_time_iso_8601": "2025-10-22T16:56:31.728345Z",
+  "url": "https://files.pythonhosted.org/packages/6c/d9/b7140a4f1615195938c7e358c0804bb84271f0d6886b5cbf105c6cb58aae/onnxruntime_gpu-1.23.2-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+  "yanked": false,
+  "yanked_reason": null
+}

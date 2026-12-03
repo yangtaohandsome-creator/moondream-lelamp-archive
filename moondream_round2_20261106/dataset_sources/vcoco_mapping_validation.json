@@ -1,0 +1,22 @@
+{
+  "entries_checked": 201968,
+  "errors": [],
+  "role_layout": "role-major flattened; agent first n entries equal ann_id",
+  "known_source_annotation_noise": [
+    {
+      "image_id": 391179,
+      "ann_id": 1733952,
+      "raw_labels": [
+        "stand",
+        "hit"
+      ],
+      "raw_bbox_xywh": [
+        1,
+        34,
+        54,
+        171
+      ],
+      "visual_review_note": "root sees ballboy standing, not hit; raw source retained, manual visible truth overrides proxy"
+    }
+  ]
+}

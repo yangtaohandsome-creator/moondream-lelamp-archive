@@ -1,0 +1,17 @@
+{
+  "text_hits": {
+    "rub_eyes": 12,
+    "stretch": 44,
+    "raise_arm": 3,
+    "coat": 406
+  },
+  "selected_clips": 57,
+  "candidate_label_counts": {
+    "rub_eyes": 12,
+    "stretch": 25,
+    "raise_arm": 3,
+    "coat": 17
+  },
+  "status": "retrieval candidates only, no verified action labels",
+  "frame_count": 912
+}

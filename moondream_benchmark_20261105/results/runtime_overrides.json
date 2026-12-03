@@ -1,0 +1,6 @@
+{
+  "md2_gguf_q8_cuda": {
+    "ubatch_size": 128,
+    "reason": "Bound GPU prompt graph activation/workspace; all transformer/output layers and vision stay CUDA, native input embedding stays CPU; input size and context unchanged"
+  }
+}

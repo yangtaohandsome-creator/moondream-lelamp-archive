@@ -1,0 +1,913 @@
+{
+  "version": "round2-v1",
+  "actions": {
+    "stand": [
+      "stand",
+      "standing",
+      "stands"
+    ],
+    "sit": [
+      "sit",
+      "sitting",
+      "sits",
+      "seated"
+    ],
+    "walk": [
+      "walk",
+      "walking",
+      "walks"
+    ],
+    "run": [
+      "run",
+      "running",
+      "runs",
+      "jog",
+      "jogging"
+    ],
+    "jump": [
+      "jump",
+      "jumping",
+      "jumps",
+      "leaping"
+    ],
+    "hold": [
+      "hold",
+      "holding",
+      "holds"
+    ],
+    "look": [
+      "look",
+      "looking",
+      "looks",
+      "watching",
+      "watch"
+    ],
+    "eat": [
+      "eat",
+      "eating",
+      "eats"
+    ],
+    "drink": [
+      "drink",
+      "drinking",
+      "drinks",
+      "sipping"
+    ],
+    "talk_on_phone": [
+      "talking on a phone",
+      "talking on the phone",
+      "talking on phone",
+      "using a telephone",
+      "making a phone call",
+      "on the phone",
+      "talk on phone"
+    ],
+    "work_on_computer": [
+      "working on a computer",
+      "using a computer",
+      "using a laptop",
+      "typing on a computer",
+      "typing on a keyboard",
+      "working on computer",
+      "work on computer"
+    ],
+    "read": [
+      "read",
+      "reading",
+      "reads"
+    ],
+    "ride": [
+      "ride",
+      "riding",
+      "rides"
+    ],
+    "lay": [
+      "lying",
+      "lying down",
+      "laying down",
+      "reclining",
+      "lay"
+    ],
+    "point": [
+      "point",
+      "pointing",
+      "points"
+    ],
+    "smile": [
+      "smile",
+      "smiling",
+      "smiles"
+    ],
+    "ski": [
+      "ski",
+      "skiing",
+      "skis"
+    ],
+    "surf": [
+      "surf",
+      "surfing",
+      "surfs"
+    ],
+    "skateboard": [
+      "skateboarding",
+      "riding a skateboard",
+      "skateboard"
+    ],
+    "snowboard": [
+      "snowboarding",
+      "riding a snowboard",
+      "snowboard"
+    ],
+    "kick": [
+      "kick",
+      "kicking",
+      "kicks"
+    ],
+    "catch": [
+      "catch",
+      "catching",
+      "catches"
+    ],
+    "throw": [
+      "throw",
+      "throwing",
+      "throws"
+    ],
+    "cut": [
+      "cut",
+      "cutting",
+      "cuts"
+    ],
+    "hit": [
+      "hit",
+      "hitting",
+      "hits",
+      "swinging a bat"
+    ],
+    "carry": [
+      "carry",
+      "carrying",
+      "carries"
+    ],
+    "raise_hand": [
+      "raising a hand",
+      "raising one hand",
+      "raising his hand",
+      "raising her hand",
+      "hand raised",
+      "one arm raised",
+      "raising arms",
+      "raising both arms",
+      "arms raised",
+      "raising an arm",
+      "both arms raised",
+      "arms overhead",
+      "raising his arms",
+      "raising her arms",
+      "raise hand"
+    ],
+    "wave": [
+      "waving",
+      "waving a hand",
+      "waves",
+      "wave"
+    ],
+    "stretch": [
+      "stretching",
+      "stretching arms",
+      "stretching their arms",
+      "arms stretched overhead",
+      "stretch"
+    ],
+    "rub_eyes": [
+      "rubbing eyes",
+      "rubbing the eyes",
+      "rubbing his eyes",
+      "rubbing her eyes",
+      "rubbing their eyes",
+      "rubbing an eye",
+      "rub eyes"
+    ],
+    "touch_head": [
+      "touching the head",
+      "touching his head",
+      "touching her head",
+      "scratching the head",
+      "scratching his head",
+      "scratching her head",
+      "hands behind head",
+      "hands behind the head",
+      "hand on head",
+      "touch head"
+    ],
+    "bend": [
+      "bending",
+      "bending down",
+      "bending over",
+      "stooping",
+      "bend"
+    ],
+    "put_on_jacket": [
+      "putting on a jacket",
+      "putting on a coat",
+      "put on jacket"
+    ],
+    "take_off_jacket": [
+      "taking off a jacket",
+      "taking off a coat",
+      "removing a jacket",
+      "removing a coat",
+      "taking off a hoodie",
+      "removing a hoodie",
+      "taking off an outer layer",
+      "removing an outer layer",
+      "take off jacket"
+    ],
+    "exercise": [
+      "exercising",
+      "working out",
+      "doing exercises",
+      "exercise"
+    ],
+    "use_phone": [
+      "using a phone",
+      "looking at a phone",
+      "looking at his phone",
+      "looking at her phone",
+      "looking at their phone",
+      "texting",
+      "use phone"
+    ],
+    "dress": [
+      "dressing",
+      "getting dressed",
+      "putting on clothes",
+      "putting on clothing",
+      "putting on a shirt",
+      "putting on an outer garment",
+      "dress"
+    ],
+    "undress": [
+      "undressing",
+      "getting undressed",
+      "taking off clothes",
+      "removing clothing",
+      "taking off a shirt",
+      "removing a shirt",
+      "taking off his shirt",
+      "taking off her shirt",
+      "undress"
+    ],
+    "sit_down": [
+      "sitting down",
+      "going from standing to sitting",
+      "lowering into a chair",
+      "sit down"
+    ],
+    "stand_up": [
+      "standing up",
+      "getting up from a chair",
+      "rising from a chair",
+      "rising to stand",
+      "stand up"
+    ],
+    "sit_up": [
+      "sitting up",
+      "sits up",
+      "sit up"
+    ],
+    "fix_hair": [
+      "fixing hair",
+      "fixing their hair",
+      "fixing his hair",
+      "fixing her hair",
+      "adjusting hair",
+      "adjusting his hair",
+      "adjusting her hair",
+      "combing hair",
+      "combing his hair",
+      "combing her hair",
+      "brushing hair",
+      "fix hair"
+    ],
+    "wash_hands": [
+      "washing hands",
+      "washing his hands",
+      "washing her hands",
+      "washing their hands",
+      "washing the hands",
+      "rinsing hands",
+      "wash hands"
+    ],
+    "wake_up": [
+      "waking up",
+      "awakening",
+      "wake up"
+    ],
+    "sneeze": [
+      "sneezing",
+      "sneeze",
+      "sneezes"
+    ],
+    "remove_shoes": [
+      "removing shoes",
+      "taking off shoes",
+      "taking off his shoes",
+      "taking off her shoes",
+      "removing his shoes",
+      "removing her shoes",
+      "remove shoes"
+    ],
+    "climb_stairs": [
+      "climbing stairs",
+      "going up the stairs",
+      "walking up stairs",
+      "ascending stairs",
+      "climb stairs"
+    ],
+    "hand_near_face": [
+      "hand near face",
+      "hand near the face",
+      "hand near his face",
+      "hand near her face",
+      "hand to face",
+      "hands near face",
+      "covering the mouth",
+      "covering his mouth",
+      "covering her mouth",
+      "hand near eyes",
+      "hands near eyes",
+      "touching his face",
+      "touching her face",
+      "touching their face"
+    ],
+    "adjust_tie": [
+      "adjusting a tie",
+      "adjusting his tie",
+      "adjusting her tie",
+      "tying a tie",
+      "tying his tie",
+      "straightening a tie",
+      "adjust tie"
+    ],
+    "kneel": [
+      "kneeling",
+      "kneel",
+      "kneels"
+    ],
+    "open_refrigerator": [
+      "opening a refrigerator",
+      "opening the refrigerator",
+      "opening a fridge",
+      "opening the fridge",
+      "open refrigerator"
+    ],
+    "sink_interaction": [
+      "using the sink",
+      "working at the sink",
+      "sink interaction"
+    ],
+    "get_up_from_floor": [
+      "getting up from the floor",
+      "rising from the floor",
+      "get up from floor"
+    ],
+    "clap": [
+      "clapping",
+      "clap",
+      "claps",
+      "applauding",
+      "applause"
+    ],
+    "put_on_shoes": [
+      "putting on shoes",
+      "putting on his shoes",
+      "putting on her shoes",
+      "putting shoes on",
+      "put on shoes"
+    ],
+    "cook": [
+      "cooking",
+      "cooks",
+      "cooking food",
+      "cook"
+    ],
+    "dance": [
+      "dancing",
+      "dances",
+      "dance"
+    ],
+    "flex_arms": [
+      "flexing arms",
+      "flexing his arms",
+      "flexing her arms",
+      "flexing muscles",
+      "flexing his biceps",
+      "flex arms"
+    ],
+    "reach": [
+      "reaching",
+      "reaches",
+      "reaching for",
+      "reach"
+    ],
+    "open_door": [
+      "opening a door",
+      "opening the door",
+      "opens the door",
+      "opens a door",
+      "open door"
+    ],
+    "close_door": [
+      "closing a door",
+      "closing the door",
+      "closes a door",
+      "closes the door",
+      "close door"
+    ],
+    "open_closet": [
+      "opening a closet",
+      "opening the closet",
+      "opening a wardrobe",
+      "opening the wardrobe",
+      "open closet"
+    ],
+    "put_on_glasses": [
+      "putting on glasses",
+      "putting on his glasses",
+      "putting on her glasses",
+      "put on glasses"
+    ],
+    "take_photo": [
+      "taking a photo",
+      "taking photos",
+      "taking pictures",
+      "taking a picture",
+      "photographing",
+      "take photo"
+    ],
+    "turn_on_light": [
+      "turning on a light",
+      "turning on the light",
+      "switching on the light",
+      "turn on light"
+    ],
+    "turn_off_light": [
+      "turning off a light",
+      "turning off the light",
+      "switching off the light",
+      "turn off light"
+    ],
+    "wipe_face": [
+      "wiping the face",
+      "wiping his face",
+      "wiping her face",
+      "wiping their face",
+      "drying his face",
+      "drying her face",
+      "wipe face"
+    ],
+    "wipe_table": [
+      "wiping a table",
+      "wiping the table",
+      "cleaning the table",
+      "wipe table"
+    ],
+    "wrap_blanket": [
+      "wrapping a blanket",
+      "wrapped in a blanket",
+      "wrapping himself in a blanket",
+      "wrapping herself in a blanket",
+      "pulling a blanket around",
+      "wrap blanket"
+    ],
+    "vacuum": [
+      "vacuuming",
+      "using a vacuum",
+      "vacuuming the floor",
+      "vacuum"
+    ],
+    "put_object_in_bag": [
+      "putting something in a bag",
+      "putting an object in a bag",
+      "putting a laptop in a bag",
+      "placing a laptop in a bag",
+      "put object in bag"
+    ],
+    "put_clothes_on_table": [
+      "putting clothes on a table",
+      "placing clothes on a table",
+      "putting a jacket on a table",
+      "placing a jacket on a table",
+      "put clothes on table"
+    ],
+    "cough": [
+      "coughing",
+      "coughs",
+      "cough"
+    ],
+    "crouch": [
+      "crouching",
+      "crouches",
+      "crouched",
+      "squatting",
+      "squats",
+      "crouch"
+    ],
+    "raise_leg": [
+      "raising a leg",
+      "raising his leg",
+      "raising her leg",
+      "lifting one leg",
+      "leg raised",
+      "raise leg"
+    ],
+    "yawn": [
+      "yawning",
+      "yawns",
+      "yawn"
+    ]
+  },
+  "objects": {
+    "person": [
+      "person",
+      "people",
+      "man",
+      "men",
+      "woman",
+      "women",
+      "child",
+      "children"
+    ],
+    "chair": [
+      "chair",
+      "chairs"
+    ],
+    "couch": [
+      "couch",
+      "sofa",
+      "couches",
+      "sofas"
+    ],
+    "dining_table": [
+      "dining table",
+      "table",
+      "tables"
+    ],
+    "cup": [
+      "cup",
+      "cups",
+      "mug",
+      "mugs"
+    ],
+    "bottle": [
+      "bottle",
+      "bottles"
+    ],
+    "cell_phone": [
+      "cell phone",
+      "cellphone",
+      "mobile phone",
+      "phone",
+      "smartphone"
+    ],
+    "laptop": [
+      "laptop",
+      "laptops"
+    ],
+    "keyboard": [
+      "keyboard",
+      "keyboards"
+    ],
+    "tv": [
+      "tv",
+      "television",
+      "monitor"
+    ],
+    "book": [
+      "book",
+      "books"
+    ],
+    "bed": [
+      "bed",
+      "beds"
+    ],
+    "backpack": [
+      "backpack",
+      "backpacks"
+    ],
+    "handbag": [
+      "handbag",
+      "purse"
+    ],
+    "umbrella": [
+      "umbrella",
+      "umbrellas"
+    ],
+    "bicycle": [
+      "bicycle",
+      "bike"
+    ],
+    "sports_ball": [
+      "sports ball",
+      "ball",
+      "balls"
+    ],
+    "skateboard": [
+      "skateboard"
+    ],
+    "surfboard": [
+      "surfboard"
+    ],
+    "snowboard": [
+      "snowboard"
+    ],
+    "skis": [
+      "skis"
+    ],
+    "tennis_racket": [
+      "tennis racket",
+      "tennis racquet"
+    ],
+    "baseball_bat": [
+      "baseball bat",
+      "bat"
+    ],
+    "knife": [
+      "knife"
+    ],
+    "scissors": [
+      "scissors"
+    ],
+    "dog": [
+      "dog",
+      "dogs"
+    ],
+    "cat": [
+      "cat",
+      "cats"
+    ],
+    "car": [
+      "car",
+      "cars"
+    ],
+    "bus": [
+      "bus"
+    ],
+    "bowl": [
+      "bowl",
+      "bowls"
+    ],
+    "fork": [
+      "fork"
+    ],
+    "spoon": [
+      "spoon"
+    ],
+    "sink": [
+      "sink"
+    ],
+    "refrigerator": [
+      "refrigerator",
+      "fridge"
+    ],
+    "oven": [
+      "oven"
+    ],
+    "microwave": [
+      "microwave"
+    ],
+    "clock": [
+      "clock"
+    ],
+    "potted_plant": [
+      "potted plant",
+      "plant"
+    ],
+    "toilet": [
+      "toilet"
+    ],
+    "bench": [
+      "bench"
+    ],
+    "suitcase": [
+      "suitcase"
+    ],
+    "banana": [
+      "banana"
+    ],
+    "apple": [
+      "apple"
+    ],
+    "sandwich": [
+      "sandwich"
+    ],
+    "orange": [
+      "orange"
+    ],
+    "broccoli": [
+      "broccoli"
+    ],
+    "carrot": [
+      "carrot"
+    ],
+    "hot_dog": [
+      "hot dog"
+    ],
+    "pizza": [
+      "pizza"
+    ],
+    "donut": [
+      "donut"
+    ],
+    "cake": [
+      "cake"
+    ],
+    "wine_glass": [
+      "wine glass",
+      "wine glasss"
+    ],
+    "frisbee": [
+      "frisbee",
+      "frisbees"
+    ],
+    "baseball_glove": [
+      "baseball glove",
+      "baseball gloves"
+    ],
+    "tie": [
+      "tie",
+      "ties"
+    ],
+    "vase": [
+      "vase",
+      "vases"
+    ],
+    "mouse": [
+      "mouse",
+      "mouses"
+    ],
+    "truck": [
+      "truck",
+      "trucks"
+    ],
+    "traffic_light": [
+      "traffic light",
+      "traffic lights"
+    ],
+    "elephant": [
+      "elephant",
+      "elephants"
+    ],
+    "motorcycle": [
+      "motorcycle",
+      "motorcycles"
+    ],
+    "stop_sign": [
+      "stop sign",
+      "stop signs"
+    ],
+    "bird": [
+      "bird",
+      "birds"
+    ],
+    "parking_meter": [
+      "parking meter",
+      "parking meters"
+    ],
+    "train": [
+      "train",
+      "trains"
+    ],
+    "boat": [
+      "boat",
+      "boats"
+    ],
+    "kite": [
+      "kite",
+      "kites"
+    ],
+    "remote": [
+      "remote",
+      "remotes"
+    ],
+    "fire_hydrant": [
+      "fire hydrant",
+      "fire hydrants"
+    ],
+    "horse": [
+      "horse",
+      "horses"
+    ],
+    "airplane": [
+      "airplane",
+      "airplanes"
+    ],
+    "toaster": [
+      "toaster",
+      "toasters"
+    ],
+    "cow": [
+      "cow",
+      "cows"
+    ],
+    "teddy_bear": [
+      "teddy bear",
+      "teddy bears"
+    ],
+    "camera": [
+      "camera",
+      "cameras"
+    ],
+    "cd": [
+      "cd",
+      "optical disc",
+      "compact disc"
+    ],
+    "tree": [
+      "tree",
+      "trees"
+    ],
+    "road": [
+      "road",
+      "street"
+    ],
+    "projection_screen": [
+      "projection screen",
+      "projector screen"
+    ]
+  },
+  "abstention_phrases": [
+    "unclear",
+    "cannot determine",
+    "can't determine",
+    "cannot tell",
+    "can't tell",
+    "not enough detail",
+    "not enough information",
+    "insufficient detail",
+    "too small to tell",
+    "too blurry to tell",
+    "not visible",
+    "unknown",
+    "unable to determine"
+  ],
+  "negators": [
+    "not",
+    "never",
+    "no",
+    "isn't",
+    "aren't",
+    "doesn't",
+    "don't",
+    "is not",
+    "are not"
+  ],
+  "hedges": [
+    "maybe",
+    "perhaps",
+    "possibly",
+    "might",
+    "could be",
+    "appears to",
+    "seems to"
+  ],
+  "notes": "Aliases are conservative frozen lexical recognition, not a semantic judge. Ambiguity/unmatched text stays reviewable. do not change after seeing test outputs. Dataset label aliases may be added before freeze. Hierarchy only supplies coarse/partial credit; coarse labels never count as exact fine actions. wake_up needs observed transition from rest; pure mental sleep state is not inferred.",
+  "hierarchy": {
+    "rub_eyes": [
+      "hand_near_face"
+    ],
+    "fix_hair": [
+      "touch_head"
+    ],
+    "adjust_tie": [
+      "dress"
+    ],
+    "put_on_jacket": [
+      "dress"
+    ],
+    "take_off_jacket": [
+      "undress"
+    ],
+    "talk_on_phone": [
+      "use_phone"
+    ],
+    "sit_down": [],
+    "stand_up": []
+  },
+  "normalization": {
+    "lie": "lay",
+    "recline": "lay",
+    "touch_face": "hand_near_face",
+    "hand_near_head": "touch_head",
+    "raise_arm": "raise_hand",
+    "raise_arms": "raise_hand",
+    "take_off_shoes": "remove_shoes",
+    "walk_upstairs": "climb_stairs",
+    "take_off_hoodie": "take_off_jacket",
+    "take_off_shirt": "undress",
+    "hold_phone": "hold",
+    "cover_mouth": "hand_near_face"
+  },
+  "temporal_additions_sha256": "de58110f8ed4cdac6c552d95837ba6c640f38f55d93c4f6d0479602421b3eceb"
+}

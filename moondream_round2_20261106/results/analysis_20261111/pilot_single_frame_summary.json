@@ -1,0 +1,72 @@
+{
+  "md2_apr_qat4_cuda": {
+    "single_first": {
+      "n": 5,
+      "known_action_recall": 0.3
+    },
+    "single_last": {
+      "n": 5,
+      "known_action_recall": 0.4
+    }
+  },
+  "md2_apr_ptq4_cuda": {
+    "single_first": {
+      "n": 5,
+      "known_action_recall": 0.1
+    },
+    "single_last": {
+      "n": 5,
+      "known_action_recall": 0.2
+    }
+  },
+  "md2_gguf_q4_cuda": {
+    "single_first": {
+      "n": 5,
+      "known_action_recall": 0.6
+    },
+    "single_last": {
+      "n": 5,
+      "known_action_recall": 0.6
+    }
+  },
+  "md2_gguf_q8_cuda": {
+    "single_first": {
+      "n": 5,
+      "known_action_recall": 0.6
+    },
+    "single_last": {
+      "n": 5,
+      "known_action_recall": 0.6
+    }
+  },
+  "md2_apr_cpu": {
+    "single_first": {
+      "n": 5,
+      "known_action_recall": 0.0
+    },
+    "single_last": {
+      "n": 5,
+      "known_action_recall": 0.2
+    }
+  },
+  "md2_jun_cpu": {
+    "single_first": {
+      "n": 5,
+      "known_action_recall": 0.1
+    },
+    "single_last": {
+      "n": 5,
+      "known_action_recall": 0.2
+    }
+  },
+  "md31_q4_cpu": {
+    "single_first": {
+      "n": 5,
+      "known_action_recall": 0.8
+    },
+    "single_last": {
+      "n": 5,
+      "known_action_recall": 0.4
+    }
+  }
+}

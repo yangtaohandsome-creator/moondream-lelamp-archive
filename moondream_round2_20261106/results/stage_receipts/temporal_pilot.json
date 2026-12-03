@@ -1,0 +1,25 @@
+{
+  "stage": "temporal_pilot",
+  "attempt": 2,
+  "command": [
+    "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/.venv/bin/python",
+    "-u",
+    "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/runner.py",
+    "--manifest",
+    "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/temporal_pilot.questions.jsonl",
+    "--freeze",
+    "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/temporal_pilot.freeze.json",
+    "--phase",
+    "temporal_pilot",
+    "--suite",
+    "temporal",
+    "--split",
+    "all",
+    "--only",
+    "md2_apr_qat4_cuda,md2_apr_ptq4_cuda,md2_gguf_q4_cuda,md2_gguf_q8_cuda,md2_apr_cpu,md2_jun_cpu,md31_q4_cpu"
+  ],
+  "started_at": 1794380022.3208857,
+  "finished_at": 1794380052.9570303,
+  "returncode": 0,
+  "success": true
+}

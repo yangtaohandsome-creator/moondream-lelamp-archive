@@ -1,0 +1,126 @@
+[
+  {
+    "tag": "2025-01-09",
+    "sha": "adcbcd1a6d27fc19974b18dc128eb51ef6837879",
+    "checkpoint_sha256": "23e2e6498a058d12832e119dc97a1d2f14936b4ccf77b8492bc0fefba49ea8bb",
+    "checkpoint_size": 3854538376,
+    "embedding_key": "model.text.wte",
+    "samples": [
+      {
+        "row": 0,
+        "equal": false,
+        "max_diff": 0.0986328125
+      },
+      {
+        "row": 1000,
+        "equal": false,
+        "max_diff": 0.019466400146484375
+      },
+      {
+        "row": 10000,
+        "equal": false,
+        "max_diff": 0.02734375
+      },
+      {
+        "row": 40000,
+        "equal": false,
+        "max_diff": 0.12060546875
+      }
+    ],
+    "matched": false
+  },
+  {
+    "tag": "2024-08-26",
+    "sha": "92d3d73b6fd61ab84d9fe093a9c7fd8c04bf2c0d",
+    "checkpoint_sha256": "4bf7aed8ba4325d23fa7cd348d795a27f3b272682536f08aca4cdd62cde79293",
+    "checkpoint_size": 3736040266,
+    "embedding_key": "text_model.transformer.embd.wte.weight",
+    "samples": [
+      {
+        "row": 0,
+        "equal": false,
+        "max_diff": 0.01025390625
+      },
+      {
+        "row": 1000,
+        "equal": false,
+        "max_diff": 0.0057373046875
+      },
+      {
+        "row": 10000,
+        "equal": false,
+        "max_diff": 0.00681304931640625
+      },
+      {
+        "row": 40000,
+        "equal": false,
+        "max_diff": 0.003753662109375
+      }
+    ],
+    "matched": false
+  },
+  {
+    "tag": "2024-07-23",
+    "sha": "79671eae7b5340017e91065d09c1ce1a352c0e8d",
+    "checkpoint_sha256": "927694193ed81f83b9b269c0d1ffa8dc823dec90bce4703a54b22ebd6c9632b6",
+    "checkpoint_size": 3733912224,
+    "embedding_key": "text_model.transformer.embd.wte.weight",
+    "samples": [
+      {
+        "row": 0,
+        "equal": false,
+        "max_diff": 0.006134033203125
+      },
+      {
+        "row": 1000,
+        "equal": false,
+        "max_diff": 0.0048828125
+      },
+      {
+        "row": 10000,
+        "equal": false,
+        "max_diff": 0.0067138671875
+      },
+      {
+        "row": 40000,
+        "equal": false,
+        "max_diff": 0.00250244140625
+      }
+    ],
+    "matched": false
+  },
+  {
+    "tag": "2024-05-20",
+    "error": "URLError(TimeoutError('timed out'))"
+  },
+  {
+    "tag": "2025-03-27",
+    "sha": "8ef2caddfdead307fe7f3a4ed596baca7eab8a2f",
+    "checkpoint_sha256": "fadcffea8c17fe8a20ea68af3a013cf3184a63787ee4453cc9eb75206c7c1f9b",
+    "checkpoint_size": 3854538376,
+    "embedding_key": "model.text.wte",
+    "samples": [
+      {
+        "row": 0,
+        "equal": false,
+        "max_diff": 0.0460205078125
+      },
+      {
+        "row": 1000,
+        "equal": false,
+        "max_diff": 0.039306640625
+      },
+      {
+        "row": 10000,
+        "equal": false,
+        "max_diff": 0.04168701171875
+      },
+      {
+        "row": 40000,
+        "equal": false,
+        "max_diff": 0.056396484375
+      }
+    ],
+    "matched": false
+  }
+]

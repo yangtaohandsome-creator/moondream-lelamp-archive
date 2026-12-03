@@ -1,0 +1,20 @@
+{
+  "dev": {
+    "unique_videos": 23,
+    "unique_subject_groups": 21,
+    "full_video_duration_s": 568.82,
+    "verified_frame_events": 100
+  },
+  "test": {
+    "unique_videos": 132,
+    "unique_subject_groups": 89,
+    "full_video_duration_s": 3683.03,
+    "verified_frame_events": 493
+  },
+  "limits": [
+    "Use dev only for optimization/thermal development; test final only",
+    "Repeated full-video passes may extend thermal runtime but never independent quality n",
+    "Streaming must decode fresh timestamped frames from mp4, not cycle saved review frames",
+    "No continuous visually verified action intervals, so exact onset-delay/false-alarms-per-hour quality unavailable without more annotation"
+  ]
+}

@@ -1,0 +1,475 @@
+[
+  {
+    "video_id": "541JP",
+    "frame_index": 4,
+    "visible_actions": [
+      "stand"
+    ],
+    "unclear_actions": [
+      "dress"
+    ],
+    "notes": "Sideways source; standing with hands at chest, exact buttoning at this sampled instant not certified.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:43:24.099987+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/000_541JP.jpg",
+    "frame_sha256": "cf475942410441fbf319fc0637d20a327535d5b363d928ae0dff824895ca7a3d",
+    "time_s": 7.5
+  },
+  {
+    "video_id": "SN85M",
+    "frame_index": 0,
+    "visible_actions": [
+      "stand"
+    ],
+    "unclear_actions": [],
+    "notes": "Standing in doorway, one hand near waist.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:43:24.100111+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/004_SN85M.jpg",
+    "frame_sha256": "e459e754a993fbe57639b1ce7e3bd478ebabee51ce985ba57ae19baad0882097",
+    "time_s": 0.292
+  },
+  {
+    "video_id": "SN85M",
+    "frame_index": 1,
+    "visible_actions": [
+      "stand"
+    ],
+    "unclear_actions": [],
+    "notes": "Standing/leaning beside hamper or counter; no clear hair contact.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:43:24.100159+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/004_SN85M.jpg",
+    "frame_sha256": "56ff3284f9caefc0cd711490aa6cca406a5071ade40c6c9a6686d3bcea65f180",
+    "time_s": 1.609
+  },
+  {
+    "video_id": "SN85M",
+    "frame_index": 4,
+    "visible_actions": [
+      "stand"
+    ],
+    "unclear_actions": [],
+    "notes": "Standing beside hamper, arms across/near counter.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:43:24.100196+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/004_SN85M.jpg",
+    "frame_sha256": "8533b0d5d0e09e282122bb1157c66eb4253c61f4df324b57f82db726df398c18",
+    "time_s": 5.557
+  },
+  {
+    "video_id": "0R4UI",
+    "frame_index": 3,
+    "visible_actions": [
+      "sit"
+    ],
+    "unclear_actions": [
+      "drink"
+    ],
+    "notes": "Motion-blurred lower-body framing, seated on bench/table; mug not visible.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:43:24.100227+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/006_0R4UI.jpg",
+    "frame_sha256": "9ebf074addd4c0c173e23efc35ec18f1c83ac870ba5d0a9a68010428d6df8a76",
+    "time_s": 3.553
+  },
+  {
+    "video_id": "0R4UI",
+    "frame_index": 4,
+    "visible_actions": [],
+    "unclear_actions": [
+      "sit",
+      "drink"
+    ],
+    "notes": "Only lower legs/feet at top edge; exact current action cannot be determined.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:43:24.100258+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/006_0R4UI.jpg",
+    "frame_sha256": "9a3aeee1fd09035f60b03e0664fc542e8a8ee7672d3defbb85650215b5d60dde",
+    "time_s": 4.655
+  },
+  {
+    "video_id": "0MK2C",
+    "frame_index": 2,
+    "visible_actions": [
+      "climb_stairs"
+    ],
+    "unclear_actions": [
+      "run"
+    ],
+    "notes": "Person near upper stairs; upward climbing supported, running speed not static.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:43:24.100289+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/008_0MK2C.jpg",
+    "frame_sha256": "62229c1412bc987f5d87793e7bca2231f0ffb7cad032936d6a5ada590d6b8478",
+    "time_s": 5.15
+  },
+  {
+    "video_id": "0MK2C",
+    "frame_index": 3,
+    "visible_actions": [],
+    "unclear_actions": [
+      "climb_stairs",
+      "run"
+    ],
+    "notes": "Person almost beyond upper opening, too little body visible for static action.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:43:24.100320+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/008_0MK2C.jpg",
+    "frame_sha256": "b43d81db2ebb63780570bc637504d39e3b0751b13b44c6f5f85fc4f0af722e4e",
+    "time_s": 6.5
+  },
+  {
+    "video_id": "0MK2C",
+    "frame_index": 4,
+    "visible_actions": [],
+    "unclear_actions": [
+      "climb_stairs",
+      "run"
+    ],
+    "notes": "Only distant doorway silhouette at top of stairs; no exact static action.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:43:24.100350+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/008_0MK2C.jpg",
+    "frame_sha256": "11e349b370ff20bb987bc512d19bf937c7853279eacca43114d11d8c15bdd541",
+    "time_s": 7.85
+  },
+  {
+    "video_id": "1KFLX",
+    "frame_index": 0,
+    "visible_actions": [
+      "stand",
+      "dress"
+    ],
+    "unclear_actions": [
+      "put_on_jacket",
+      "take_off_jacket"
+    ],
+    "notes": "Handling garment with arms near sleeve; direction comes from earlier/later frames.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:43:24.100379+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/012_1KFLX.jpg",
+    "frame_sha256": "f7ec587f38e23794f39ee242ca4e8527808d2b65e89f861a0e16fc1f84fa032c",
+    "time_s": 5.3
+  },
+  {
+    "video_id": "RXELU",
+    "frame_index": 3,
+    "visible_actions": [
+      "stand"
+    ],
+    "unclear_actions": [
+      "stand_up"
+    ],
+    "notes": "Back/side of head and upper shoulders; no visible stand-up transition in single frame.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:43:24.100407+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/015_RXELU.jpg",
+    "frame_sha256": "53295380e29e236f27504a6ce8b17891b8f615295d8e11dff7f3566842ce850e",
+    "time_s": 10.09
+  },
+  {
+    "video_id": "FL7X4",
+    "frame_index": 0,
+    "visible_actions": [
+      "stand"
+    ],
+    "unclear_actions": [
+      "fix_hair"
+    ],
+    "notes": "Standing on stairs, hands low; exact hair action not visible.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:43:24.100440+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/016_FL7X4.jpg",
+    "frame_sha256": "5523a1fc6e0b2c837131cd60fdec54ab2973357396d3f92b638b96874b86ced0",
+    "time_s": 5.7
+  },
+  {
+    "video_id": "FL7X4",
+    "frame_index": 1,
+    "visible_actions": [
+      "stand",
+      "touch_head"
+    ],
+    "unclear_actions": [
+      "fix_hair"
+    ],
+    "notes": "Hand at side/top of head; hair fixing versus touch not distinguishable as motion.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:43:24.100474+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/016_FL7X4.jpg",
+    "frame_sha256": "0e8bc608e963da8f4002538732547d0c9db9306d1e820678ba45a021b520804e",
+    "time_s": 7.05
+  },
+  {
+    "video_id": "RIE30",
+    "frame_index": 0,
+    "visible_actions": [
+      "stand",
+      "reach"
+    ],
+    "unclear_actions": [
+      "drink"
+    ],
+    "notes": "Leaning forward and reaching to right, cup not at mouth.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:44:56.582602+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/018_RIE30.jpg",
+    "frame_sha256": "08af640446a1fba8620195008480334dd3df6bcd1300a9cdaa0855666003fab5",
+    "time_s": 10.5
+  },
+  {
+    "video_id": "RIE30",
+    "frame_index": 4,
+    "visible_actions": [],
+    "unclear_actions": [],
+    "notes": "No person visible in final sampled frame; do not hallucinate a continuing action.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:44:56.582678+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/018_RIE30.jpg",
+    "frame_sha256": "1445182378bb98761888da14617288a55dfb5b566dddbfb6999464f6b9cd0683",
+    "time_s": 15.9
+  },
+  {
+    "video_id": "IWCXM",
+    "frame_index": 0,
+    "visible_actions": [],
+    "unclear_actions": [],
+    "notes": "Empty room in this frame, person has not entered visible area.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:44:56.582717+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/020_IWCXM.jpg",
+    "frame_sha256": "15f8fdb0835801e497bdf2a5dad9c84d884d97fafafbe2f03c7278e5f7c08a67",
+    "time_s": 1.4
+  },
+  {
+    "video_id": "IWCXM",
+    "frame_index": 1,
+    "visible_actions": [],
+    "unclear_actions": [
+      "run",
+      "walk"
+    ],
+    "notes": "Possible tiny partial figure at distant doorway; no enough body to judge movement.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:44:56.582750+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/020_IWCXM.jpg",
+    "frame_sha256": "5d3b57518bf8a3c82298454a98c7847abcb6b94c52c27c69001fe54c33664bb2",
+    "time_s": 2.75
+  },
+  {
+    "video_id": "DTNFC",
+    "frame_index": 0,
+    "visible_actions": [
+      "stand"
+    ],
+    "unclear_actions": [
+      "wash_hands",
+      "sneeze"
+    ],
+    "notes": "Person at sink in blanket, upper face turned up; hands not clearly washing.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:44:56.582779+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/021_DTNFC.jpg",
+    "frame_sha256": "231d6bba16b309cd222da5e895addd92ef8fa3a709e23d0e98c1141b63e0c707",
+    "time_s": 7.3
+  },
+  {
+    "video_id": "DTNFC",
+    "frame_index": 4,
+    "visible_actions": [
+      "stand",
+      "sink_interaction"
+    ],
+    "unclear_actions": [
+      "wash_hands"
+    ],
+    "notes": "Leans toward sink, hands at basin, water/washing motion not visible in this static frame.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:44:56.582811+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/021_DTNFC.jpg",
+    "frame_sha256": "1a5f861211b4db43f2303394ffae722b3811a2239376d68f7f1229d837189216",
+    "time_s": 12.7
+  },
+  {
+    "video_id": "INQNU",
+    "frame_index": 0,
+    "visible_actions": [],
+    "unclear_actions": [
+      "stand",
+      "sit_down"
+    ],
+    "notes": "Dark cropped foreground body, no reliable posture or transition.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:44:56.582840+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/026_INQNU.jpg",
+    "frame_sha256": "84799e8c1c1d100b966cb3a348896dc05546820b24a580ca915ff267e6f1cde5",
+    "time_s": 9.05
+  },
+  {
+    "video_id": "INQNU",
+    "frame_index": 1,
+    "visible_actions": [],
+    "unclear_actions": [
+      "stand",
+      "sit_down"
+    ],
+    "notes": "Dark cropped torso close to camera; no view of legs/chair or a transition.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:44:56.582872+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/026_INQNU.jpg",
+    "frame_sha256": "92269c0e30210228399ba4de435fa7b39a8a0b17f127adcefc8ef3baf141827c",
+    "time_s": 10.4
+  },
+  {
+    "video_id": "B4GM6",
+    "frame_index": 0,
+    "visible_actions": [],
+    "unclear_actions": [],
+    "notes": "Only stairs/floor and discarded shoes, no person visible.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:44:56.582899+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/028_B4GM6.jpg",
+    "frame_sha256": "8d53c3999bf6bc8064623a984fb8e81369014bca98644240fb7af61fcb0e82cc",
+    "time_s": 11.313
+  },
+  {
+    "video_id": "B4GM6",
+    "frame_index": 1,
+    "visible_actions": [],
+    "unclear_actions": [],
+    "notes": "Motion-blurred stairs; no recognizable person in frame.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:44:56.582928+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/028_B4GM6.jpg",
+    "frame_sha256": "4f23deda218470df01342eb45247353438a23731fe07e4902a0e28ebf5a3f7cb",
+    "time_s": 12.452
+  },
+  {
+    "video_id": "B4GM6",
+    "frame_index": 2,
+    "visible_actions": [],
+    "unclear_actions": [
+      "stand",
+      "walk"
+    ],
+    "notes": "Cropped lower legs near top of stairs; exact action not clear.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:44:56.582954+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/028_B4GM6.jpg",
+    "frame_sha256": "a2e7ff1731dc53d355f76ebcca29bb4f6e7e47919cc60568493c5f8628208089",
+    "time_s": 13.59
+  },
+  {
+    "video_id": "VIKQG",
+    "frame_index": 0,
+    "visible_actions": [],
+    "unclear_actions": [
+      "run",
+      "walk"
+    ],
+    "notes": "Partial person entering at left edge, single blurred/cropped frame cannot distinguish walking from running.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:44:56.582982+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/032_VIKQG.jpg",
+    "frame_sha256": "f80fadce6e11d71e0b38a96ff0fabc2c91fcec0286104e11722484152f50314e",
+    "time_s": 11.59
+  },
+  {
+    "video_id": "1ZWPP",
+    "frame_index": 0,
+    "visible_actions": [
+      "stand",
+      "look"
+    ],
+    "unclear_actions": [
+      "fix_hair"
+    ],
+    "notes": "Standing reflected in mirror, looking forward, no hand in hair.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:44:56.583017+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/040_1ZWPP.jpg",
+    "frame_sha256": "ade8373ff1b5e399f04907dcea8a8608ba6c8068d21d80bbf02005fc7899122b",
+    "time_s": 0.298
+  },
+  {
+    "video_id": "1ZWPP",
+    "frame_index": 1,
+    "visible_actions": [
+      "stand",
+      "look"
+    ],
+    "unclear_actions": [
+      "fix_hair"
+    ],
+    "notes": "Standing reflected in mirror, no clear hand-to-hair contact.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:44:56.583046+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/040_1ZWPP.jpg",
+    "frame_sha256": "e8c2e978651532e247126c2a184185fb5d14a34cc8b7ab8f4ac9d37c2ba6e5d5",
+    "time_s": 1.636
+  },
+  {
+    "video_id": "1ZWPP",
+    "frame_index": 3,
+    "visible_actions": [
+      "stand",
+      "look"
+    ],
+    "unclear_actions": [
+      "fix_hair"
+    ],
+    "notes": "Standing reflected in mirror, hands low.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:44:56.583071+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/040_1ZWPP.jpg",
+    "frame_sha256": "3497aad525ca3901c88b8f234a0ebeee9d8ea3cedbb6942568a3b7dc85901158",
+    "time_s": 4.314
+  },
+  {
+    "video_id": "1ZWPP",
+    "frame_index": 4,
+    "visible_actions": [
+      "stand",
+      "look"
+    ],
+    "unclear_actions": [
+      "read"
+    ],
+    "notes": "Looking down; no clearly readable held label in frame.",
+    "reviewer": "dataset_sources",
+    "reviewer_type": "assistant_visual",
+    "reviewed_at": "2026-11-06T23:44:56.583097+00:00",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/temporal_sheets/040_1ZWPP.jpg",
+    "frame_sha256": "487d1beccd8f8f78817dbb2852095610f0482259dfe6d9da3f4019b172a3dec4",
+    "time_s": 5.652
+  }
+]

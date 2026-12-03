@@ -1,0 +1,344 @@
+[
+  {
+    "id": "dog",
+    "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/dog.png",
+    "original": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/dog_original.png",
+    "pixels": [
+      378,
+      297
+    ],
+    "category": "objects",
+    "en": "What animal is shown? Answer briefly.",
+    "zh": "图中是什么动物？简短回答。",
+    "answers": [
+      "dog",
+      "狗",
+      "犬"
+    ],
+    "source": "https://github.com/pytorch/hub/raw/master/images/dog.jpg",
+    "sha256": "6edf3abbfc945841ffeb6a7edacbf3cd90f73f9b93d8e3ec7a2057095227cc32",
+    "bbox": [
+      0.103,
+      0.03,
+      0.937,
+      0.943
+    ]
+  },
+  {
+    "id": "astronaut",
+    "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/astronaut.png",
+    "original": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/astronaut_original.png",
+    "pixels": [
+      378,
+      378
+    ],
+    "category": "real_scene",
+    "en": "What is the person wearing? Answer briefly.",
+    "zh": "图中人物穿着什么？简短回答。",
+    "answers": [
+      "space suit",
+      "spacesuit",
+      "astronaut",
+      "宇航",
+      "航天"
+    ],
+    "source": "https://github.com/scikit-image/scikit-image/tree/main/skimage/data",
+    "sha256": "4957d24b3eac6f053481dc49c30d957b8a1d1cbaa85ba5db46b1cec77a67daa4"
+  },
+  {
+    "id": "coffee",
+    "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/coffee.png",
+    "original": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/coffee_original.png",
+    "pixels": [
+      378,
+      252
+    ],
+    "category": "real_scene",
+    "en": "What drink is shown in the cup? Answer briefly.",
+    "zh": "杯子里是什么饮料？简短回答。",
+    "answers": [
+      "coffee",
+      "咖啡"
+    ],
+    "source": "https://github.com/scikit-image/scikit-image/tree/main/skimage/data",
+    "sha256": "91315dd4739caeb28ba82b2e0c82575649d985289447a4beafe221ba683fcb46"
+  },
+  {
+    "id": "chelsea",
+    "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/chelsea.png",
+    "original": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/chelsea_original.png",
+    "pixels": [
+      378,
+      251
+    ],
+    "category": "real_scene",
+    "en": "What animal is shown? Answer briefly.",
+    "zh": "图中是什么动物？简短回答。",
+    "answers": [
+      "cat",
+      "猫"
+    ],
+    "source": "https://github.com/scikit-image/scikit-image/tree/main/skimage/data",
+    "sha256": "32729a56de7153d849d25c2f93a7e692004bbff4230edd430194ba565921e6bf"
+  },
+  {
+    "id": "rocket",
+    "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/rocket.png",
+    "original": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/rocket_original.png",
+    "pixels": [
+      378,
+      252
+    ],
+    "category": "real_scene",
+    "en": "What tall vehicle is standing in this picture? Answer briefly.",
+    "zh": "图中竖立着的高大运载工具是什么？简短回答。",
+    "answers": [
+      "rocket",
+      "火箭"
+    ],
+    "source": "https://github.com/scikit-image/scikit-image/tree/main/skimage/data",
+    "sha256": "19a4e0b9ce11b821bea96da43401a38b4666a3633cbc256a3b60176bbe142f1e"
+  },
+  {
+    "id": "camera",
+    "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/camera.png",
+    "original": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/camera_original.png",
+    "pixels": [
+      378,
+      378
+    ],
+    "category": "real_scene",
+    "en": "What is the man holding or operating? Answer briefly.",
+    "zh": "图中男子拿着或操作什么？简短回答。",
+    "answers": [
+      "camera",
+      "相机",
+      "摄像",
+      "照相"
+    ],
+    "source": "https://github.com/scikit-image/scikit-image/tree/main/skimage/data",
+    "sha256": "885275f85132fe09f31dd459aeae2f158f5e568cf7a99ecabac96a5ae2376ab1"
+  },
+  {
+    "id": "shapes",
+    "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/shapes.png",
+    "original": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/shapes_original.png",
+    "pixels": [
+      378,
+      378
+    ],
+    "category": "count",
+    "en": "How many red circles are there? Answer with a number only.",
+    "zh": "有多少个红色圆形？只回答数字。",
+    "answers": [
+      "5"
+    ],
+    "source": "local synthetic: exact drawing coordinates",
+    "sha256": "e0fb43f51deae391731c5c37d13910f5ac9c7b109672f1bf5f542dc8c22d7983",
+    "numeric": 5
+  },
+  {
+    "id": "many",
+    "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/many.png",
+    "original": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/many_original.png",
+    "pixels": [
+      378,
+      378
+    ],
+    "category": "count",
+    "en": "How many orange circles are shown? Answer with a number only.",
+    "zh": "图中有多少个橙色圆形？只回答数字。",
+    "answers": [
+      "12"
+    ],
+    "source": "local synthetic grid 3x4",
+    "sha256": "41363db4491bb91ad0d06c118f8105bb3a3659ee9b9f0f4c2582e7f923c43b1c",
+    "numeric": 12
+  },
+  {
+    "id": "ocr_en",
+    "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/ocr_en.png",
+    "original": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/ocr_en_original.png",
+    "pixels": [
+      378,
+      378
+    ],
+    "category": "ocr_en",
+    "en": "Read the line beginning with OPEN. Output the exact line only.",
+    "zh": "读出以 OPEN 开头的那一行。只输出原文。",
+    "answers": [
+      "OPEN 09:30"
+    ],
+    "source": "local synthetic text",
+    "sha256": "c4960d6558e54530d788e16e70559039b8509fb5f4333894342b4b984cc30a36",
+    "ocr": "OPEN 09:30"
+  },
+  {
+    "id": "ocr_zh",
+    "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/ocr_zh.png",
+    "original": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/ocr_zh_original.png",
+    "pixels": [
+      378,
+      378
+    ],
+    "category": "ocr_zh",
+    "en": "Read the four Chinese characters on the first line. Output only those characters.",
+    "zh": "读出第一行的四个汉字。只输出那四个字。",
+    "answers": [
+      "今天晴天"
+    ],
+    "source": "local synthetic Chinese text",
+    "sha256": "9d70fb88a84da3e3704feed0a1fe0520c0e36a3f25f320ed64ad9d2ec3fbe306",
+    "ocr": "今天晴天"
+  },
+  {
+    "id": "chart",
+    "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/chart.png",
+    "original": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/chart_original.png",
+    "pixels": [
+      378,
+      378
+    ],
+    "category": "chart",
+    "en": "How much higher is Blue than Red? Answer with a number only.",
+    "zh": "Blue 比 Red 高多少？只回答数字。",
+    "answers": [
+      "3"
+    ],
+    "source": "local synthetic bars Red=4 Blue=7 Green=2",
+    "sha256": "315a350f1e9300738a7f44d7313d236e0fd93377c5f7197e4319ed71057ca50a",
+    "numeric": 3
+  },
+  {
+    "id": "table",
+    "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/table.png",
+    "original": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/table_original.png",
+    "pixels": [
+      378,
+      378
+    ],
+    "category": "table",
+    "en": "What quantity is listed for Book? Answer with a number only.",
+    "zh": "表格中 Book 的数量是多少？只回答数字。",
+    "answers": [
+      "2"
+    ],
+    "source": "local synthetic table",
+    "sha256": "d2ac764c6f170d01dd54cb0cc45758e8ad3d87a7121c3abb002e94357d342846",
+    "numeric": 2
+  },
+  {
+    "id": "spatial",
+    "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/spatial.png",
+    "original": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/spatial_original.png",
+    "pixels": [
+      378,
+      378
+    ],
+    "category": "spatial",
+    "en": "What color is the shape on the left? Answer briefly.",
+    "zh": "左边形状是什么颜色？简短回答。",
+    "answers": [
+      "red",
+      "红"
+    ],
+    "source": "local synthetic exact layout",
+    "sha256": "00e1207a02811eac41be7b1146209844827062086891078ce354283bd86807a6"
+  },
+  {
+    "id": "absent",
+    "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/absent.png",
+    "original": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/absent_original.png",
+    "pixels": [
+      378,
+      378
+    ],
+    "category": "absence",
+    "en": "Is there an elephant in this image? Answer yes or no.",
+    "zh": "图中有大象吗？回答有或没有。",
+    "answers": [
+      "no",
+      "没有",
+      "无",
+      "不存在"
+    ],
+    "source": "local synthetic one green square",
+    "sha256": "26bd294aca2a9e3d23cc31b54b5683937ce5e3fac9edb9ac7f8c29f84b8b5286",
+    "absence": true
+  },
+  {
+    "id": "detail",
+    "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/detail.png",
+    "original": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/detail_original.png",
+    "pixels": [
+      378,
+      378
+    ],
+    "category": "small_detail",
+    "en": "Read the code after CODE:. Output the code only.",
+    "zh": "读出 CODE: 后的代码。只输出代码。",
+    "answers": [
+      "B7K9"
+    ],
+    "source": "local synthetic fine text",
+    "sha256": "d95ecf03f8edd5513edac14e587351b7c1ca2fcffae53cad93923ac7d877470f",
+    "ocr": "B7K9",
+    "highres": true
+  },
+  {
+    "id": "traffic",
+    "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/traffic.png",
+    "original": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/traffic_original.png",
+    "pixels": [
+      378,
+      378
+    ],
+    "category": "color",
+    "en": "Which traffic light color is lit? Answer briefly.",
+    "zh": "哪个颜色的交通灯亮着？简短回答。",
+    "answers": [
+      "green",
+      "绿"
+    ],
+    "source": "local synthetic green light",
+    "sha256": "4a53cc01723e3be65e2d55b75a85f383b8cf8e84cf3430cc3cce7eb9fe99c59f"
+  },
+  {
+    "id": "coco_cats",
+    "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/coco_cats.png",
+    "original": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/coco_cats_original.png",
+    "pixels": [
+      378,
+      284
+    ],
+    "category": "complex_count",
+    "en": "How many remote controls are visible? Answer with a number only.",
+    "zh": "图中能看到几个遥控器？只回答数字。",
+    "answers": [
+      "2"
+    ],
+    "source": "COCO val2017 000000039769; two remotes visually verified by human-readable image inspection",
+    "sha256": "2cdb87ac00be4663c4892bae807abe8b4a912233e0bda7e6e36da06f825deaab",
+    "numeric": 2,
+    "highres": true
+  },
+  {
+    "id": "coco_room",
+    "image": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/coco_room.png",
+    "original": "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/data/coco_room_original.png",
+    "pixels": [
+      378,
+      252
+    ],
+    "category": "complex_action",
+    "en": "Is the visible person standing or sitting? Answer briefly.",
+    "zh": "图中能看到的那个人是站着还是坐着？简短回答。",
+    "answers": [
+      "standing",
+      "stand",
+      "站"
+    ],
+    "source": "COCO val2017 000000000139; standing person visually verified",
+    "sha256": "f2363156513f41eeda927afcfb739a101d084690fa30adb5d465972c58929583"
+  }
+]

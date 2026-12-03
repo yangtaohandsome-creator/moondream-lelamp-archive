@@ -1,0 +1,15 @@
+{
+  "ok": false,
+  "n_questions": 1200,
+  "n_unique_scenes": 400,
+  "n_source_groups": 400,
+  "core_dev_scenes": 80,
+  "core_test_scenes": 320,
+  "audit_counts": {
+    "visual_verified": 1200
+  },
+  "errors": [
+    "line 914 (coco2014_000000229267__target_action): binary expected must be boolean"
+  ],
+  "warnings": []
+}

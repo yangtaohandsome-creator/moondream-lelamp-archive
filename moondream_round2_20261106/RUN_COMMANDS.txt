@@ -1,0 +1,56 @@
+Moondream round 2 — reproducible local commands
+
+Root: /home/yangyue/LeLamp/experiments/moondream_round2_20261106
+Interpreter: /home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/.venv/bin/python
+Large files/results/cache: /media/yangyue/新加卷/moondream_round2_20261106
+
+Resume all required stages only if the recorded controller is no longer healthy:
+  cd /home/yangyue/LeLamp/experiments/moondream_round2_20261106
+  ../moondream_benchmark_20261105/.venv/bin/python -u pipeline.py --resume
+The pipeline.lock and heavy.lock prevent duplicate work. Stage receipts and raw
+(config, question, frozen manifest hash) identities preserve prior valid work.
+Never kill an unrelated process to free resources. The production llama-server
+is unrelated to this experiment.
+
+Read-only frozen manifest verification, no model:
+  ../moondream_benchmark_20261105/.venv/bin/python evaluation/manifest.py frozen/core.questions.jsonl --ontology frozen/ontology.json --require-core-targets
+  ../moondream_benchmark_20261105/.venv/bin/python evaluation/manifest.py frozen/boundary.questions.jsonl --ontology frozen/boundary.ontology.json
+  ../moondream_benchmark_20261105/.venv/bin/python evaluation/manifest.py frozen/temporal.questions.jsonl --ontology frozen/temporal.ontology.json
+
+Guarded box input/protocol readiness only, no model:
+  ../moondream_benchmark_20261105/.venv/bin/python box_runtime/benchmark_box.py --validate-only
+
+All local unit checks, no model:
+  ../moondream_benchmark_20261105/.venv/bin/python -m unittest test_runner evaluation.test_evaluation box_runtime.test_box test_temporal_fusion
+
+Regenerate current partial report (not a completion claim):
+  ../moondream_benchmark_20261105/.venv/bin/python finalize_round2.py --partial
+Final report/audit invoked by pipeline after all stages:
+  ../moondream_benchmark_20261105/.venv/bin/python finalize_round2.py
+Exact per-stage/model launch commands are retained in results/stage_attempts.jsonl,
+results/loads.jsonl, and box_runtime/results/jobs/*/{job.json,attempts.jsonl,load.json}.
+Frozen sidecars specify exact suite ontology SHA and original/source hashes.
+Model provenance/tokenizer/engine source revisions originate from first-round
+results/manifest.json, referenced in execution_manifest.json and the report.
+
+Cold load is separate; global OS page cache is not flushed. Formal capability
+allows only exact same-image encoding reuse, resets the image prefix for each
+question, temperature0, reasoningoff,48tokens (objects64). Box fresh-image timing
+uses fresh=True every call and includes preprocessing/ROI/all output generation.
+A32GiB physical host with10/12GiB process-tree budgets is only an approximate16GiB
+whole-system box. Driver memory is conservatively added to PSS, possible sharing
+is documented, no global swap settings/BIOS/production defaults are changed.
+
+Scope amendment2026-11-09: execution_scope_amendment.json. Current runtime_matrix.json has12 future configurations; historical_runnable has13 retained core configs. Do not re-enable md2_apr_ptq8_cpu or box native md2_apr_ptq8. The live old boundary supervisor is safe: fresh workers skip the user-pruned route before loading.
+
+Cue supplement2026-11-09: PY cue_ablation.py --prepare (idempotent input/pixel verification). PY runner.py --manifest frozen/cue_ablation.questions.jsonl --freeze frozen/cue_ablation.freeze.json --phase cue_ablation --suite boundary --split all --only <runtime_matrix runnable IDs>. Do NOT launch while healthy pipeline holds heavy.lock: it will automatically run this supplement before temporal. PY cue_ablation.py builds standalone raw/paired summary; finalizer includes it. Tests: PY -m unittest test_cue_ablation.
+
+Light terminal: ./progress_terminal.sh (system Python stdlib only;3s incremental refresh). P gates only this pipeline and direct supervisors; current model/guarded box job finishes before pause, so timed inference is never frozen. R restores only recorded PID+start-time identities. Q closes monitor and retains running/pause state. Headless: --once / --pause / --resume. Control JSON/lock are in data-partition results.
+
+CURRENT USER SCOPE2026-11-11: run_scope.json overrides full plan. pipeline.py --resume now runs current cue comparison then temporal_pilot and exits waiting for requested analysis. Full temporal, box and report blocked. Pilot manifest frozen/temporal_pilot.questions.jsonl:5dev clips x6inputs x7configs=210answers, rawresults/temporal_pilot_runs.jsonl. No five-independent-frame union. Do not remove scope guard or expand without user instruction. Terminal reopening shows this scope.
+
+2026-11-11 user-requested analysis of executed scope only (no model):
+  ../moondream_benchmark_20261105/.venv/bin/python evaluation/score.py --manifest frozen/boundary.questions.jsonl --runs results/boundary_runs.jsonl --ontology frozen/boundary.ontology.json --out results/scores_boundary --attempt-policy latest-chronological
+  ../moondream_benchmark_20261105/.venv/bin/python -c "from pathlib import Path; from report_analysis import build; from cue_ablation import build_report; p=Path.cwd(); o=p/'results/analysis_20261111'; o.mkdir(exist_ok=True); (o/'core_boundary_detail.html').write_text(build(p)); s,b=build_report(p); (o/'cue_detail.html').write_text(b)"
+  ../moondream_benchmark_20261105/.venv/bin/python analyze_completed_scope.py
+Do not run old finalize_round2.py to declare full project complete: full temporal and16GBbox were deferred.

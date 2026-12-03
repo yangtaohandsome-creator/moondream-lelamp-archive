@@ -1,0 +1,213 @@
+{
+  "at": 1794206462.4550679,
+  "local_time": "2026-11-09T14:41:02.455071",
+  "method": "Remaining exact frozen question IDs, actual boundary condition means when n>=5, otherwise core fresh/cache means; high-resolution proxy +18.1s for Sky or48% for other engines. Not observed future performance; no restart or new model loaded.",
+  "remaining_boundary_h": 22.459388167832056,
+  "remaining_temporal_h": 32.40271786139069,
+  "remaining_ability_compute_h": 54.862106029222744,
+  "ability_planning_range_h": [
+    46.63279012483933,
+    68.57763253652843
+  ],
+  "box_unmeasured_planning_reserve_h": [
+    12,
+    48
+  ],
+  "models": [
+    {
+      "config": "md2_apr_qat4_cuda",
+      "core_fresh_mean_s": 0.9121195303915051,
+      "boundary": {
+        "remaining_questions": 0,
+        "expected_unsupported": 0,
+        "fresh_calls": 0,
+        "estimated_compute_h": 0.0
+      },
+      "temporal": {
+        "remaining_questions": 971,
+        "expected_unsupported": 0,
+        "fresh_calls": 971,
+        "estimated_compute_h": 0.2651126088390125
+      }
+    },
+    {
+      "config": "md2_apr_ptq4_cuda",
+      "core_fresh_mean_s": 0.9037228199027595,
+      "boundary": {
+        "remaining_questions": 0,
+        "expected_unsupported": 0,
+        "fresh_calls": 0,
+        "estimated_compute_h": 0.0
+      },
+      "temporal": {
+        "remaining_questions": 971,
+        "expected_unsupported": 0,
+        "fresh_calls": 971,
+        "estimated_compute_h": 0.262672058287073
+      }
+    },
+    {
+      "config": "md31_q4_cpu",
+      "core_fresh_mean_s": 12.853963298487644,
+      "boundary": {
+        "remaining_questions": 0,
+        "expected_unsupported": 0,
+        "fresh_calls": 0,
+        "estimated_compute_h": 0.0
+      },
+      "temporal": {
+        "remaining_questions": 971,
+        "expected_unsupported": 0,
+        "fresh_calls": 971,
+        "estimated_compute_h": 4.256360656342148
+      }
+    },
+    {
+      "config": "md31_q6_cpu",
+      "core_fresh_mean_s": 13.380479073915174,
+      "boundary": {
+        "remaining_questions": 724,
+        "expected_unsupported": 0,
+        "fresh_calls": 668,
+        "estimated_compute_h": 3.0488117498707776
+      },
+      "temporal": {
+        "remaining_questions": 971,
+        "expected_unsupported": 0,
+        "fresh_calls": 971,
+        "estimated_compute_h": 4.398373661325511
+      }
+    },
+    {
+      "config": "md31_q8_cpu",
+      "core_fresh_mean_s": 15.418585726521188,
+      "boundary": {
+        "remaining_questions": 880,
+        "expected_unsupported": 0,
+        "fresh_calls": 818,
+        "estimated_compute_h": 3.94180549582262
+      },
+      "temporal": {
+        "remaining_questions": 971,
+        "expected_unsupported": 0,
+        "fresh_calls": 971,
+        "estimated_compute_h": 4.948096316792318
+      }
+    },
+    {
+      "config": "md2_apr_cpu",
+      "core_fresh_mean_s": 9.149079963797561,
+      "boundary": {
+        "remaining_questions": 880,
+        "expected_unsupported": 0,
+        "fresh_calls": 818,
+        "estimated_compute_h": 2.254139350813585
+      },
+      "temporal": {
+        "remaining_questions": 971,
+        "expected_unsupported": 0,
+        "fresh_calls": 971,
+        "estimated_compute_h": 2.659230919699805
+      }
+    },
+    {
+      "config": "md2_jun_cpu",
+      "core_fresh_mean_s": 9.38557433701533,
+      "boundary": {
+        "remaining_questions": 880,
+        "expected_unsupported": 0,
+        "fresh_calls": 818,
+        "estimated_compute_h": 2.291974417799157
+      },
+      "temporal": {
+        "remaining_questions": 971,
+        "expected_unsupported": 0,
+        "fresh_calls": 971,
+        "estimated_compute_h": 2.7279693231331077
+      }
+    },
+    {
+      "config": "md2_gguf_q8_cuda",
+      "core_fresh_mean_s": 1.0383905892833758,
+      "boundary": {
+        "remaining_questions": 880,
+        "expected_unsupported": 80,
+        "fresh_calls": 738,
+        "estimated_compute_h": 0.22608848474870524
+      },
+      "temporal": {
+        "remaining_questions": 971,
+        "expected_unsupported": 0,
+        "fresh_calls": 971,
+        "estimated_compute_h": 0.3018139936118201
+      }
+    },
+    {
+      "config": "md2_gguf_q4_cuda",
+      "core_fresh_mean_s": 0.981820598945746,
+      "boundary": {
+        "remaining_questions": 880,
+        "expected_unsupported": 80,
+        "fresh_calls": 738,
+        "estimated_compute_h": 0.21334739146186651
+      },
+      "temporal": {
+        "remaining_questions": 971,
+        "expected_unsupported": 0,
+        "fresh_calls": 971,
+        "estimated_compute_h": 0.285371611642468
+      }
+    },
+    {
+      "config": "md2_gguf_f16_cpu",
+      "core_fresh_mean_s": 7.051878411448585,
+      "boundary": {
+        "remaining_questions": 880,
+        "expected_unsupported": 80,
+        "fresh_calls": 738,
+        "estimated_compute_h": 1.5334009947879932
+      },
+      "temporal": {
+        "remaining_questions": 971,
+        "expected_unsupported": 0,
+        "fresh_calls": 971,
+        "estimated_compute_h": 2.0496676373898
+      }
+    },
+    {
+      "config": "md05_int8_cpu",
+      "core_fresh_mean_s": 2.180977402492216,
+      "boundary": {
+        "remaining_questions": 880,
+        "expected_unsupported": 0,
+        "fresh_calls": 818,
+        "estimated_compute_h": 0.5435134649291694
+      },
+      "temporal": {
+        "remaining_questions": 971,
+        "expected_unsupported": 0,
+        "fresh_calls": 971,
+        "estimated_compute_h": 0.6339131985754995
+      }
+    },
+    {
+      "config": "md31_original_cpu",
+      "core_fresh_mean_s": 33.07741996321256,
+      "boundary": {
+        "remaining_questions": 880,
+        "expected_unsupported": 0,
+        "fresh_calls": 818,
+        "estimated_compute_h": 8.406306817598184
+      },
+      "temporal": {
+        "remaining_questions": 971,
+        "expected_unsupported": 0,
+        "fresh_calls": 971,
+        "estimated_compute_h": 9.614135875752126
+      }
+    }
+  ],
+  "core_completed_rows": 15600,
+  "boundary_completed_rows": 2796,
+  "temporal_completed_rows": 0
+}

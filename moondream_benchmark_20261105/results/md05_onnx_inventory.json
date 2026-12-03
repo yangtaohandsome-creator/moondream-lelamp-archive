@@ -1,0 +1,766 @@
+{
+  "int4": {
+    "coord_decoder.onnx": {
+      "bytes": 8932461,
+      "op_counts": {
+        "MatMulNBits": 2,
+        "Add": 2,
+        "FastGelu": 1
+      },
+      "int4_logical_weights": 16777216,
+      "other_initializer_elements_by_onnx_dtype": {
+        "2": 0,
+        "10": 9216
+      },
+      "first_quant_attrs": [
+        {
+          "K": 1024,
+          "N": 8192,
+          "bits": 4,
+          "block_size": 128
+        }
+      ],
+      "largest_initializers": [
+        [
+          "/Constant_output_0",
+          [
+            1024,
+            64,
+            64
+          ],
+          2
+        ],
+        [
+          "/Constant_4_output_0",
+          [
+            8192,
+            8,
+            64
+          ],
+          2
+        ],
+        [
+          "/Constant_1_output_0",
+          [
+            8192,
+            8
+          ],
+          10
+        ]
+      ]
+    },
+    "coord_encoder.onnx": {
+      "bytes": 142649,
+      "op_counts": {
+        "Mul": 1,
+        "MatMul": 1,
+        "Cos": 1,
+        "Sin": 1,
+        "Concat": 1,
+        "MatMulNBits": 1,
+        "Add": 1
+      },
+      "int4_logical_weights": 262144,
+      "other_initializer_elements_by_onnx_dtype": {
+        "10": 1153,
+        "2": 0
+      },
+      "first_quant_attrs": [
+        {
+          "K": 256,
+          "N": 1024,
+          "bits": 4,
+          "block_size": 128
+        }
+      ],
+      "largest_initializers": [
+        [
+          "/Constant_2_output_0",
+          [
+            256,
+            8,
+            64
+          ],
+          2
+        ],
+        [
+          "/Constant_3_output_0",
+          [
+            1024,
+            2
+          ],
+          10
+        ],
+        [
+          "/Constant_4_output_0",
+          [
+            1024,
+            2
+          ],
+          10
+        ]
+      ]
+    },
+    "size_decoder.onnx": {
+      "bytes": 13391102,
+      "op_counts": {
+        "MatMulNBits": 2,
+        "Add": 2,
+        "FastGelu": 1,
+        "Reshape": 1
+      },
+      "int4_logical_weights": 25165824,
+      "other_initializer_elements_by_onnx_dtype": {
+        "2": 0,
+        "10": 10240,
+        "7": 2
+      },
+      "first_quant_attrs": [
+        {
+          "K": 1024,
+          "N": 8192,
+          "bits": 4,
+          "block_size": 128
+        }
+      ],
+      "largest_initializers": [
+        [
+          "/Constant_4_output_0",
+          [
+            8192,
+            16,
+            64
+          ],
+          2
+        ],
+        [
+          "/Constant_output_0",
+          [
+            1024,
+            64,
+            64
+          ],
+          2
+        ],
+        [
+          "/Constant_5_output_0",
+          [
+            2048,
+            64
+          ],
+          10
+        ]
+      ]
+    },
+    "size_encoder.onnx": {
+      "bytes": 282681,
+      "op_counts": {
+        "Mul": 1,
+        "MatMul": 1,
+        "Cos": 1,
+        "Sin": 1,
+        "Concat": 1,
+        "MatMulNBits": 1,
+        "Add": 1
+      },
+      "int4_logical_weights": 524288,
+      "other_initializer_elements_by_onnx_dtype": {
+        "10": 1537,
+        "2": 0
+      },
+      "first_quant_attrs": [
+        {
+          "K": 512,
+          "N": 1024,
+          "bits": 4,
+          "block_size": 128
+        }
+      ],
+      "largest_initializers": [
+        [
+          "/Constant_2_output_0",
+          [
+            512,
+            8,
+            64
+          ],
+          2
+        ],
+        [
+          "/Constant_3_output_0",
+          [
+            1024,
+            4
+          ],
+          10
+        ],
+        [
+          "/Constant_4_output_0",
+          [
+            1024,
+            4
+          ],
+          10
+        ]
+      ]
+    },
+    "text_decoder.onnx": {
+      "bytes": 189500515,
+      "op_counts": {
+        "LayerNormalization": 25,
+        "Gather": 216,
+        "Shape": 145,
+        "MatMulNBits": 97,
+        "Add": 218,
+        "Unsqueeze": 309,
+        "FastGelu": 24,
+        "Concat": 193,
+        "Range": 72,
+        "ConstantOfShape": 48,
+        "Div": 48,
+        "Trilu": 24,
+        "Mul": 50,
+        "Slice": 144,
+        "Reshape": 144,
+        "Expand": 72,
+        "Transpose": 120,
+        "RotaryEmbedding": 48,
+        "Cast": 144,
+        "Equal": 24,
+        "Sqrt": 48,
+        "Where": 48,
+        "ScatterND": 24,
+        "MatMul": 48,
+        "Softmax": 24
+      },
+      "int4_logical_weights": 354418688,
+      "other_initializer_elements_by_onnx_dtype": {
+        "10": 389120,
+        "7": 46,
+        "2": 0,
+        "1": 3
+      },
+      "first_quant_attrs": [
+        {
+          "K": 1024,
+          "N": 3072,
+          "bits": 4,
+          "block_size": 128
+        }
+      ],
+      "largest_initializers": [
+        [
+          "/Constant_1587_output_0",
+          [
+            1024,
+            400,
+            64
+          ],
+          2
+        ],
+        [
+          "/Constant_65_output_0",
+          [
+            1024,
+            32,
+            64
+          ],
+          2
+        ],
+        [
+          "/Constant_69_output_0",
+          [
+            4096,
+            8,
+            64
+          ],
+          2
+        ]
+      ]
+    },
+    "text_encoder.onnx": {
+      "bytes": 104857866,
+      "op_counts": {
+        "Gather": 1
+      },
+      "int4_logical_weights": 0,
+      "other_initializer_elements_by_onnx_dtype": {
+        "10": 52428800
+      },
+      "first_quant_attrs": [],
+      "largest_initializers": [
+        [
+          "/Constant_output_0",
+          [
+            51200,
+            1024
+          ],
+          10
+        ]
+      ]
+    },
+    "vision_encoder.onnx": {
+      "bytes": 164105576,
+      "op_counts": {
+        "Shape": 55,
+        "Gather": 28,
+        "Unsqueeze": 28,
+        "Concat": 56,
+        "Reshape": 110,
+        "Transpose": 109,
+        "MatMul": 55,
+        "Add": 164,
+        "LayerNormalization": 55,
+        "Cast": 297,
+        "DynamicQuantizeMatMul": 108,
+        "Slice": 108,
+        "Sqrt": 54,
+        "Div": 27,
+        "Mul": 54,
+        "Softmax": 27,
+        "FastGelu": 27
+      },
+      "int4_logical_weights": 0,
+      "other_initializer_elements_by_onnx_dtype": {
+        "7": 14,
+        "10": 1197990,
+        "2": 160744230,
+        "1": 169831
+      },
+      "first_quant_attrs": [],
+      "largest_initializers": [
+        [
+          "com.microsoft::DynamicQuantizeMatMul_175",
+          [
+            720,
+            2690
+          ],
+          2
+        ],
+        [
+          "com.microsoft::DynamicQuantizeMatMul_184",
+          [
+            2690,
+            720
+          ],
+          2
+        ],
+        [
+          "com.microsoft::DynamicQuantizeMatMul_305",
+          [
+            720,
+            2690
+          ],
+          2
+        ]
+      ]
+    },
+    "vision_projection.onnx": {
+      "bytes": 16313794,
+      "op_counts": {
+        "Cast": 2,
+        "DynamicQuantizeMatMul": 1,
+        "Add": 2,
+        "FastGelu": 1,
+        "MatMulNBits": 1
+      },
+      "int4_logical_weights": 8388608,
+      "other_initializer_elements_by_onnx_dtype": {
+        "2": 11804672,
+        "1": 8192,
+        "10": 9216
+      },
+      "first_quant_attrs": [
+        {
+          "K": 8192,
+          "N": 1024,
+          "bits": 4,
+          "block_size": 128
+        }
+      ],
+      "largest_initializers": [
+        [
+          "com.microsoft::DynamicQuantizeMatMul_2",
+          [
+            1440,
+            8192
+          ],
+          2
+        ],
+        [
+          "/Constant_2_output_0",
+          [
+            8192,
+            8,
+            64
+          ],
+          2
+        ],
+        [
+          "/Constant_3_output_0",
+          [
+            1024,
+            64
+          ],
+          10
+        ]
+      ]
+    }
+  },
+  "int8": {
+    "coord_decoder.onnx": {
+      "bytes": 16843395,
+      "op_counts": {
+        "Cast": 4,
+        "DynamicQuantizeMatMul": 2,
+        "Add": 2,
+        "FastGelu": 1
+      },
+      "int4_logical_weights": 0,
+      "other_initializer_elements_by_onnx_dtype": {
+        "2": 16786432,
+        "1": 9216,
+        "10": 9216
+      },
+      "first_quant_attrs": [],
+      "largest_initializers": [
+        [
+          "com.microsoft::DynamicQuantizeMatMul_2",
+          [
+            1024,
+            8192
+          ],
+          2
+        ],
+        [
+          "com.microsoft::DynamicQuantizeMatMul_11",
+          [
+            8192,
+            1024
+          ],
+          2
+        ],
+        [
+          "com.microsoft::DynamicQuantizeMatMul_3",
+          [
+            8192
+          ],
+          1
+        ]
+      ]
+    },
+    "coord_encoder.onnx": {
+      "bytes": 270900,
+      "op_counts": {
+        "Mul": 1,
+        "MatMul": 1,
+        "Cos": 1,
+        "Sin": 1,
+        "Concat": 1,
+        "Cast": 2,
+        "DynamicQuantizeMatMul": 1,
+        "Add": 1
+      },
+      "int4_logical_weights": 0,
+      "other_initializer_elements_by_onnx_dtype": {
+        "10": 1153,
+        "2": 263168,
+        "1": 1024
+      },
+      "first_quant_attrs": [],
+      "largest_initializers": [
+        [
+          "com.microsoft::DynamicQuantizeMatMul_9",
+          [
+            256,
+            1024
+          ],
+          2
+        ],
+        [
+          "com.microsoft::DynamicQuantizeMatMul_10",
+          [
+            1024
+          ],
+          1
+        ],
+        [
+          "/Constant_2_output_0",
+          [
+            1024
+          ],
+          2
+        ]
+      ]
+    },
+    "size_decoder.onnx": {
+      "bytes": 25239348,
+      "op_counts": {
+        "Cast": 4,
+        "DynamicQuantizeMatMul": 2,
+        "Add": 2,
+        "FastGelu": 1,
+        "Reshape": 1
+      },
+      "int4_logical_weights": 0,
+      "other_initializer_elements_by_onnx_dtype": {
+        "2": 25176064,
+        "1": 10240,
+        "10": 10240,
+        "7": 2
+      },
+      "first_quant_attrs": [],
+      "largest_initializers": [
+        [
+          "com.microsoft::DynamicQuantizeMatMul_11",
+          [
+            8192,
+            2048
+          ],
+          2
+        ],
+        [
+          "com.microsoft::DynamicQuantizeMatMul_2",
+          [
+            1024,
+            8192
+          ],
+          2
+        ],
+        [
+          "com.microsoft::DynamicQuantizeMatMul_3",
+          [
+            8192
+          ],
+          1
+        ]
+      ]
+    },
+    "size_encoder.onnx": {
+      "bytes": 533812,
+      "op_counts": {
+        "Mul": 1,
+        "MatMul": 1,
+        "Cos": 1,
+        "Sin": 1,
+        "Concat": 1,
+        "Cast": 2,
+        "DynamicQuantizeMatMul": 1,
+        "Add": 1
+      },
+      "int4_logical_weights": 0,
+      "other_initializer_elements_by_onnx_dtype": {
+        "10": 1537,
+        "2": 525312,
+        "1": 1024
+      },
+      "first_quant_attrs": [],
+      "largest_initializers": [
+        [
+          "com.microsoft::DynamicQuantizeMatMul_9",
+          [
+            512,
+            1024
+          ],
+          2
+        ],
+        [
+          "com.microsoft::DynamicQuantizeMatMul_10",
+          [
+            1024
+          ],
+          1
+        ],
+        [
+          "/Constant_2_output_0",
+          [
+            1024
+          ],
+          2
+        ]
+      ]
+    },
+    "text_decoder.onnx": {
+      "bytes": 357043201,
+      "op_counts": {
+        "LayerNormalization": 25,
+        "Gather": 192,
+        "Shape": 144,
+        "Cast": 314,
+        "DynamicQuantizeMatMul": 97,
+        "Unsqueeze": 263,
+        "Add": 217,
+        "Concat": 193,
+        "Range": 72,
+        "ConstantOfShape": 48,
+        "FastGelu": 24,
+        "Slice": 144,
+        "Trilu": 24,
+        "Reshape": 144,
+        "Transpose": 120,
+        "RotaryEmbedding": 48,
+        "Expand": 72,
+        "Sqrt": 48,
+        "Equal": 24,
+        "Div": 24,
+        "Where": 48,
+        "Mul": 48,
+        "MatMul": 48,
+        "ScatterND": 24,
+        "Softmax": 24
+      },
+      "int4_logical_weights": 0,
+      "other_initializer_elements_by_onnx_dtype": {
+        "10": 389120,
+        "7": 43,
+        "2": 354691072,
+        "1": 272387
+      },
+      "first_quant_attrs": [],
+      "largest_initializers": [
+        [
+          "com.microsoft::DynamicQuantizeMatMul_6347",
+          [
+            1024,
+            51200
+          ],
+          2
+        ],
+        [
+          "com.microsoft::DynamicQuantizeMatMul_257",
+          [
+            1024,
+            4096
+          ],
+          2
+        ],
+        [
+          "com.microsoft::DynamicQuantizeMatMul_266",
+          [
+            4096,
+            1024
+          ],
+          2
+        ]
+      ]
+    },
+    "text_encoder.onnx": {
+      "bytes": 104857866,
+      "op_counts": {
+        "Gather": 1
+      },
+      "int4_logical_weights": 0,
+      "other_initializer_elements_by_onnx_dtype": {
+        "10": 52428800
+      },
+      "first_quant_attrs": [],
+      "largest_initializers": [
+        [
+          "/Constant_output_0",
+          [
+            51200,
+            1024
+          ],
+          10
+        ]
+      ]
+    },
+    "vision_encoder.onnx": {
+      "bytes": 164105576,
+      "op_counts": {
+        "Shape": 55,
+        "Gather": 28,
+        "Unsqueeze": 28,
+        "Concat": 56,
+        "Reshape": 110,
+        "Transpose": 109,
+        "MatMul": 55,
+        "Add": 164,
+        "LayerNormalization": 55,
+        "Cast": 297,
+        "DynamicQuantizeMatMul": 108,
+        "Slice": 108,
+        "Sqrt": 54,
+        "Div": 27,
+        "Mul": 54,
+        "Softmax": 27,
+        "FastGelu": 27
+      },
+      "int4_logical_weights": 0,
+      "other_initializer_elements_by_onnx_dtype": {
+        "7": 14,
+        "10": 1197990,
+        "2": 160744230,
+        "1": 169831
+      },
+      "first_quant_attrs": [],
+      "largest_initializers": [
+        [
+          "com.microsoft::DynamicQuantizeMatMul_175",
+          [
+            720,
+            2690
+          ],
+          2
+        ],
+        [
+          "com.microsoft::DynamicQuantizeMatMul_184",
+          [
+            2690,
+            720
+          ],
+          2
+        ],
+        [
+          "com.microsoft::DynamicQuantizeMatMul_305",
+          [
+            720,
+            2690
+          ],
+          2
+        ]
+      ]
+    },
+    "vision_projection.onnx": {
+      "bytes": 20251357,
+      "op_counts": {
+        "Cast": 4,
+        "DynamicQuantizeMatMul": 2,
+        "Add": 2,
+        "FastGelu": 1
+      },
+      "int4_logical_weights": 0,
+      "other_initializer_elements_by_onnx_dtype": {
+        "2": 20194304,
+        "1": 9216,
+        "10": 9216
+      },
+      "first_quant_attrs": [],
+      "largest_initializers": [
+        [
+          "com.microsoft::DynamicQuantizeMatMul_2",
+          [
+            1440,
+            8192
+          ],
+          2
+        ],
+        [
+          "com.microsoft::DynamicQuantizeMatMul_11",
+          [
+            8192,
+            1024
+          ],
+          2
+        ],
+        [
+          "com.microsoft::DynamicQuantizeMatMul_3",
+          [
+            8192
+          ],
+          1
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "packages": {
+    "torch": "2.7.1",
+    "safetensors": "0.6.2",
+    "Pillow": "11.3.0",
+    "numpy": "2.2.6",
+    "tokenizers": "0.23.3",
+    "einops": "0.8.2",
+    "psutil": "7.2.2"
+  }
+}

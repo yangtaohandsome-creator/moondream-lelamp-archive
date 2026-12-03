@@ -1,0 +1,99 @@
+SECOND ROUND ACTIVE — authorized 2026-11-06 18:05 Asia/Shanghai
+Approved plan: APPROVED_PLAN.txt (copied from moondream_round2_PLAN_20261106.txt)
+Data root: /media/yangyue/新加卷/moondream_round2_20261106
+Source models/data: first round experiments/moondream_benchmark_20261105 (read-only)
+
+Progress:
+- Two one-shot continuation checks created: Nov 6 23:30, Nov 7 06:00 Asia/Shanghai.
+- Preflight: data disk ~71GiB free, root only~3.3GiB; keep large files/cache on data disk.
+- One unrelated production llama-server exists, must not interrupt it.
+- AMD Rembrandt iGPU /dev/dri/renderD129 confirmed accessible; NVIDIA renderD128 excluded for box tests.
+- Dataset and annotations being acquired/selected without model outputs.
+- Evaluation schema/scoring under development.
+- No second-round model inference has started; must freeze and validate manifests first.
+
+Ownership:
+root: runtime/runner/orchestrator/overall verification
+agent dataset_sources: dataset_sources/ and selected public assets
+agent evaluation_protocol: evaluation/ schema/scoring/manifest validation
+agent box_runtime: box_runtime/ and dedicated CPU/Vulkan builds
+
+Continuation:
+Read progress.json and this file, approved plan, then live process locks/logs.
+Do not launch duplicate model jobs. runtime/ adapters isolated from first round.
+Never declare complete until all authorized phases/report and cleanup verified.
+
+RESUMED 2026-11-07 07:30 Asia/Shanghai:
+- Prior agent turns failed at usage limit ~2026-11-06 18:46. No second-round
+  model benchmark had started. All dataset, review and builds preserved.
+- The 23:30 automation actually fired at 2026-11-06 23:30 UTC (07:30 Beijing).
+  Scheduling timezone discrepancy acknowledged. Current one-shot check is being
+  consumed; second check moondream-06-00 updated to Nov7 00:45 UTC = 08:45 Beijing.
+- All 400 core images downloaded; 210/300 target people have <=5% source frame area.
+- 100 Charades videos + 500 sampled frames; extra57 source-text candidates +912 frames.
+- Core reviews: root first96; evaluation agent first local96..199 (104), last180;
+  dataset agent last20 no-person candidates. All actual assistant visual reviews,
+  not new human annotations. Source labels are kept separate and can be wrong.
+- Core physical378 PNG manifests and source hashes being frozen in frozen/.
+- Durable pipeline.py started under results/pipeline_pid.json. It is independent
+  of agent lifetime, locks pipeline.lock, waits for hash-valid frozen manifests.
+- Heavy-work lock is heavy.lock shared by runner and box-runtime builds/tests.
+- box_runtime CPU and AMD Vulkan b11756 built. AMD actual name Radeon660M.
+  GPU-driver pages incompletely accounted by cgroup: PSS+DRM budget reconciliation
+  is required. Do not report cgroup alone as a strict physical16GB simulation.
+- 9B CPU-text/Vulkan-vision patch is experimental: fixed activation precision
+  passed single old public-dog per-layer screen, no new dataset predictions yet.
+- Root is implementing final completeness/report audit; model benchmark still
+  gated on reviewed frozen inputs. Never call a waiting stage completed.
+
+Standard interfaces:
+  frozen/core.questions.jsonl + core.freeze.json, ontology.json
+  frozen/boundary.questions.jsonl + boundary.freeze.json
+  frozen/temporal.questions.jsonl + temporal.freeze.json
+Each freeze needs manifest_sha256 and validation.ok=true.
+Runner saves results/{smoke,core,boundary,temporal}_runs.jsonl and raw failures.
+Pipeline stages: smoke -> core_dev -> core_test -> boundary -> temporal -> box -> report.
+Box automatic entry: box_runtime/benchmark_box.py --resume (agent implementing).
+Completion requires results/completion.json complete=true after finalizer plus
+box_runtime/results/completion.json complete=true with actual execution evidence.
+
+RESUMED 2026-11-09 09:55 Asia/Shanghai:
+- Durable pipeline187323 remained healthy and completed core dev/test: 13 configurations x1200questions =15600 ok records, exact frozen corev2 hash, no missing/duplicates.
+- Waiting on boundary freeze, not an active heavy-model stall. Dataset/evaluation/box implementation agents resumed.
+- Both already-triggered one-shot checks deleted via automation API; no new schedule created.
+- Temporal final971 questions frozen: 500 independent frame inputs plus471 keyframe/montage inputs.
+- Report finalizer now validates per-suite ontology and uses chronological attempt selection; source labels remain proxy only.
+
+2026-11-09 continuation implementation handoff:
+- Core15600/15600 ok, immutable647c0888...683. Boundary frozen880:80 paired sources x8 image conditions +80target localization +160 reviewed binary predicates (total158scenes/156groups). Temporal971:100primary subjects x5 separately reencoded frames +471keyframe/montage inputs, source subjects retained.
+- Pipeline187323 auto-resumed boundary; QAT4 finished880ok, PTQ4 progressing. Do not duplicate or restart healthy pipeline.
+- Three coding agents hit account usage limit again after freezing data. Root finished interrupted scorer/controller and tests; no agent lifetime dependency remains in later stages.
+- Scoring v2 hierarchy amendment and core.errata sensitivity explicit; v1 preserved in results/score_versions/v1. Root report is partial, not final. Open-label recall is lexical, not whole-answer correctness or identity attribution accuracy.
+- Box controller ready: frozen core80dev/320test plus51dev/109test audited binary predicates; no positive-only F1 winner. Actual CPU/AMD-only guard validates cgroup/PSS+DRM, no swap/NVIDIA, failed guards never accepted as successful measurements.
+- Box runtime high-resolution branch now loads verified original source instead of relabeling378 input; all actual sent pixels logged.
+- Source DATA_COVERAGE_AUDIT explicitly lists rare-action shortages, exercise0, rub-eyes4subjects; never claim per-action20+/20- achieved. No new private images or paidAPI.
+- Formal ability runner first query error gets one persisted retry; then explicit oom/failed_after_retry retained, interfacesunsupported distinct. Added code only changes supervision/error accounting, no core raw output or model arithmetic.
+- Finalizer automatically generates standalone Chinese report + paginated local answer viewer + paired source-group CI/cases + box tables/plots/asset integrity/cleanup audit after box stages.
+- Known remaining limitations: no exhaustive open-world hallucination labels, no dense video interval truth for falsealarms/hour/first-action delay, no nativevideo API or identity tracking. Seven direction-reviewed clips saved separately, no stable direction ranking.
+
+2026-11-09 ~10:34: QAT4 and PTQ4 each completed all880boundary questions with statusok; 3.1Q4CPU now running. All remaining annotation gates satisfied, no agent contribution is required to enter temporal/box/report stages. Root finalized the box worker/guard-completion wiring and34 no-model tests passed. Updated code fingerprints in execution_manifest.json. Report refresh runs at nice15, ability-cost timing during this refresh is descriptive only, never a box realtime recommendation.
+
+2026-11-09 final continuation checkpoint:35 no-model checks pass; all annotation files frozen/hash-matching. Boundary categorical source bins had been inherited through transforms although numeric pixel heights were correct; score.derived_input_tags now derives variant bins from immutable numeric geometry, keeps source bins, changes no images/answers/truth. Full finalizer will rescore using amended code; detached one-time low-priority partial refresh PID456091 is updating the local report now. Box protocol refreshed before any box model job, scorer/controller hashes match. No recurring check recreated.
+
+PTQ8 diagnosis:97.4s new-image mean consists of91.36s combined vision+image-prefix prefill,6.04s answer. Same original April2B is7.07+2.07=9.15s. This is a torchao dynamicW8A8CPU implementation regression, not representative2B/Q8 performance. Exact kernel profiling not yet done; checked installed code uses CPU torch._int_mm, so do NOT claim generic safe_int_mm INT32 fallback without evidence. Quantization scope text only; encode_s includes language processing of729image tokens. Saved results/ptq8_slow_path_diagnosis.json.
+
+2026-11-09 user scope amendment: User asked to stop wasting time on April2B torchao PTQ8 CPU if no material benefit. Removed only md2_apr_ptq8_cpu from future boundary/temporal matrix and native key md2_apr_ptq8 from box screening/tuning. Core1200answers remain immutable and core completeness still requires original13. Future12 ability routes and17 box candidates; optimized legacy GGUF Q8 and9BQ8 retained. Live boundary supervisor439021 still has old13-ID args, but each fresh runner child now checks execution_scope_amendment.json before any model loading and emits an explicit user_pruned receipt with no fabricated answer rows. Healthy9BQ4 worker454623/engine454626 continue unchanged. Box protocol archived before any actual model job and validate-only regenerated.38 model-free tests pass. Expected time saved roughly55h under prior planning model, not a measured future guarantee.
+
+2026-11-09 14:41 ETA refresh after PTQ8 pruning: core15600 completed; boundary2796 completed at snapshot, QAT4/PTQ4/9BQ4 all880each, 9BQ6 ongoing. Exact remaining-ID cost projection estimates boundary22.46h + temporal32.40h =54.86h model compute (planning46.6–68.6h). Box remains unmeasured: reserve12–48h, plus final audit/report overhead. User-facing full-task estimate3–5days from now (~Nov12–14), conditional on successful CPU/AMD runtime and no major repair. Method and per-config estimates in results/eta_after_user_pruning_20261109.json; this is projection, not measured future results.
+
+2026-11-09 user requested same-scene red-box removal comparison and opening examples. New cue_ablation.freeze.json: all80pre-frozen boundary sources, same dev16/test64; marked/unmarked xglobal48tokens/grounded-JSON192tokens=320questions/config x12=3840. Clean images rebuilt from original source, red border/A rendering exactly reproduces frozen marked pixels for all80; no inpainting, crop or resolution confound. Same prompt each pair, no reference to absent red outline. Separate global target-action-mention from target-IoU>=.5 assigned-action recall; JSON format and target detection failures are distinct. Old core/boundary/temporal hashes unchanged. Current Q6 worker475733 untouched. Future temporal supervisor reads new runner.dispatch and executes supplement serially first; failures/resume cannot skip supplement, finalizer requires all frozen IDs and reports supplement separately.46 model-free tests pass; no additional heavy model loaded. Gallery sample_gallery/gallery.html prepared; open_in_codex returned queued. Additional planning reserve15–30h (not measured), mostly original9B CPU long structured output; previous ETA excludes this approved addition.
+
+2026-11-09 lightweight progress_terminal.py/.sh added at user request: stdlib/curses, incrementally reads existing JSONL, reports exact frozen-ID progress/current model/elapsed and conditional ETA including cue supplement/box reserve. Approx21MiB peak, observed steady refresh CPU0.06%onecore in short basic run; no dependency installs or formal test suite added. Pause deliberately gates only pipeline and direct supervisor: current model/box job continues and finishes, then no next model launches; UI distinguishes pending vs fully paused. This avoids invalidating timings or freezing an active GPU/watchdog. State/PID start identity is saved to results/terminal_control.json. Reopen and R to continue if paused. Creating/checking panel did not signal or restart any benchmark process.
+
+2026-11-11 10:54 PAUSED AT USER REQUEST. User pressedP expecting current-question pause; old panel gated only parents and let entire model run. Root added cooperative question_pause.py checks before each query/load and after last query for future workers; durations do not include waiting. Legacy current worker761436 had old code, so pause_after_question.py waited for current marked-grounded answer484351 to append+fsync, then terminated only its verified owned process tree. Native worker761439 gone, parent187323 and supervisor732950 remainSIGSTOP, worker761436 zombie awaiting parent wait. Last saved answer ok; original9B cue262/320 saved. Control state pendingtrue+paused_at in data results. User may reboot; no boot auto-resume exists. R on same boot will let old supervisor observe controlled signal exit, pipeline retries temporal stage from exact completed IDs, no completedanswers lost. After reboot launch pipeline --resume and clear/resume persisted pending state; future workers wait safely before loading if pending. Box remains job-boundary pause. No unrelated services signaled; GEMMA production untouched.
+
+2026-11-11 user requested resume after real reboot (boot940c4b2c). No old inference process or pipeline lock owner remained. All4 frozen manifest hashes verified, original9B cue262ok retained. Cleared persisted pending pause without signaling stale PID identities. Started detached pipeline --resume PID10815, outputresults/pipeline_resume_20261111.log. Existing stage receipts skip completed smoke/core/boundary; cue workers skip completed answers and only original9B remaining58tasks load. Page cache reset by reboot; resumed load metadata recorded separately. No unrelated service changed; no schedule created.
+
+2026-11-11 CURRENT SCOPE OVERRIDES ORIGINAL PLAN: user authorized only finishing current cue comparison + SMALL temporal validation, then STOP and wait for user-requested analysis. Full temporal/box/report are deferred by run_scope.json; do NOT auto-run them or auto-expand pilot. Root paused old controller at a saved question boundary, validated pause_ready, killed only verified old controller/supervisor/owned idle model tree, retained268/320original9B cue answers, then launched new scope-aware controller17986. Current comparison resumes52remaining; all prior answers/manifests untouched. New temporal_pilot uses5existing development-only subject clips (49QXY,95HQC,LU3SU,EDXBD,ITJIY),6conditions each (forward/reverse/repeat-first/repeat-last/single-first/single-last),7configurations =>210total queries,48-token cap, no independent-frame action union.4CUDA2B routes +AprilCPU +JuneCPU +9BQ4CPU. New expected change labels derive from same-person original visual evidence and controlled reversal/repetition; no model outputs consulted. Pilot is only feasibility, not stable accuracy ranking or native video. Single-frame378 vs756total montage/252panel preprocessing explicitly documented. Pipeline now executes smoke/core/boundary receipts ->cue_ablation ->temporal_pilot; performs counts-only completion audit, releases workers and exits state awaiting_user_analysis, current_scope_complete=true. No automatic score report or quality analysis. Full-stage entry commands and box execution are explicitly blocked while deferred. Terminal monitor updated to4-stage scope and excludes full-temporal/box time from ETA. Basic compilation/input-hash/command-routing checks only, no heavy smoke/tests. Box controller hash changed only for scope guard; old unused protocol must be audited/refreshed if box later reauthorized.
+
+2026-11-11 user requested full analysis of completed results. Analysis finished: core15600, boundary10560 (240 legacy region API unsupported), cue3840, pilot210 successful latest. Raw18 pilot query errors retained; all final answers successful. All1576 unique frozen input files rehashed; all manifests/ontologies/raw revisions recorded. Regenerated complete boundary scoring, preserved canonical core/v2 rules, added explicitly posthoc semantic sensitivity accepting74 unparsed sitting/reclining answers without truth changes, and reviewed all140 pilot montage answers for unambiguous direction/no-change (70single frame answers scored separately). Chinese report entry report.html symlinks to data-partition results/analysis_20261111/report_root_links.html, plain text and per-question viewer included. Analysis scripts only, no model loading or new inference; full temporal/box remain deferred. Models/processes already released. Progress result_analysis.complete=true; original full-project completed remainsfalse.

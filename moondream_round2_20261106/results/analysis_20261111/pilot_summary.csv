@@ -1,0 +1,8 @@
+config_id,sequence_correct,n_sequence,direction_correct,n_direction,no_change_correct,n_no_change,both_directions_correct,n_pairs,same_exact_forward_reverse,strict_label_correct,incompatible_claims
+md2_apr_cpu,5,20,5,10,0,10,0,5,5,5,0
+md2_jun_cpu,5,20,5,10,0,10,0,5,5,5,0
+md2_apr_qat4_cuda,5,20,5,10,0,10,0,5,5,5,0
+md2_apr_ptq4_cuda,7,20,4,10,3,10,0,5,4,7,0
+md31_q4_cpu,3,20,3,10,0,10,0,5,0,2,8
+md2_gguf_q4_cuda,3,20,3,10,0,10,1,5,1,0,0
+md2_gguf_q8_cuda,4,20,4,10,0,10,2,5,1,0,1

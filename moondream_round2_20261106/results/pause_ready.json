@@ -1,0 +1,10 @@
+{
+  "state": "paused",
+  "phase": "cue_ablation",
+  "config_id": "md31_original_cpu",
+  "pid": 10829,
+  "start": "19155",
+  "at": 1794367124.632282,
+  "pause_protocol": 1,
+  "note": "Paused between questions; previous answers already saved"
+}

@@ -1,0 +1,77 @@
+{
+  "_id": "6833056bae081f9e44aa526a",
+  "id": "ggml-org/moondream2-20250414-GGUF",
+  "private": false,
+  "tags": [
+    "gguf",
+    "base_model:vikhyatk/moondream2",
+    "base_model:quantized:vikhyatk/moondream2",
+    "license:apache-2.0",
+    "endpoints_compatible",
+    "region:us",
+    "conversational"
+  ],
+  "downloads": 6286,
+  "likes": 19,
+  "modelId": "ggml-org/moondream2-20250414-GGUF",
+  "author": "ggml-org",
+  "sha": "97d0efa4667189aea70998d0b1ee36a7a3214fcb",
+  "lastModified": "2025-05-25T11:59:38.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "apache-2.0",
+    "base_model": [
+      "vikhyatk/moondream2"
+    ]
+  },
+  "gguf": {
+    "total": 1418270720,
+    "architecture": "phi2",
+    "context_length": 2048,
+    "chat_template": "vicuna",
+    "bos_token": "<|endoftext|>",
+    "eos_token": "<|endoftext|>",
+    "totalFileSize": 2839535072
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "c690a46ded362826178bf5a2248289e184c911a3",
+      "size": 1668
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "c86293fdc68edb0c400fee2e9a51888a9fb470d1",
+      "size": 476
+    },
+    {
+      "rfilename": "moondream2-mmproj-f16-20250414.gguf",
+      "blobId": "499dcb4cf871ee615a69dbb57f8d785261ce3c76",
+      "size": 909777984,
+      "lfs": {
+        "sha256": "4cc1cb3660d87ff56432ebeb7884ad35d67c48c7b9f6b2856f305e39c38eed8f",
+        "size": 909777984,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "moondream2-text-model-f16_ct-vicuna.gguf",
+      "blobId": "fa47894e6c3a32eacdcfb2ca38fe06d6f2b6bc04",
+      "size": 2839535072,
+      "lfs": {
+        "sha256": "925bcb666baf69ed747e26121af287b16ae7764483be9548b1382f29783689a5",
+        "size": 2839535072,
+        "pointerSize": 135
+      }
+    }
+  ],
+  "spaces": [
+    "build-small-hackathon/the-committee",
+    "joehiggi/g-gen"
+  ],
+  "createdAt": "2025-05-25T11:56:27.000Z",
+  "usedStorage": 3749313056
+}

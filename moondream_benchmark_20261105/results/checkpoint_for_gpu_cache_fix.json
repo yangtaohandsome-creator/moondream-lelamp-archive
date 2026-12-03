@@ -1,0 +1,25 @@
+{
+  "at": 1793888790.9384944,
+  "reason": "Controlled checkpoint stop to fix GPU previous-image KV-cache retention, then rerun affected GPU configurations. No input/model changes.",
+  "parent_pid": 273442,
+  "children": [
+    {
+      "pid": 277736,
+      "created": 1793887817.23,
+      "command": [
+        "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/.venv/bin/python",
+        "-u",
+        "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/native_worker.py",
+        "md31_original",
+        "cpu"
+      ]
+    }
+  ],
+  "progress": {
+    "phase": "full",
+    "config": "md31_original_cpu",
+    "task": "astronaut_zh_answer",
+    "state": "running",
+    "at": 1793888734.150812
+  }
+}

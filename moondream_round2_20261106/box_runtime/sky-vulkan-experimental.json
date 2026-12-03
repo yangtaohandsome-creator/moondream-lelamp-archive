@@ -1,0 +1,110 @@
+{
+  "created_at": "2026-11-06T10:32:15.495819+00:00",
+  "status": "validated_screen_not_full_equivalence",
+  "base_source": "/media/yangyue/新加卷/moondream_benchmark_20261105/sources/SkyVision.cpp",
+  "source": "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/SkyVision-vision-vulkan-experimental",
+  "build": "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/build-sky-vision-vulkan",
+  "base_commit": "a4822e5065a08f1198b9d6b1cffc274626172bd1",
+  "ggml_commit": "57e2c2ca2a7cae756b1c4dfafa0cdfef9051d234",
+  "base_benchmark_patch_sha256": "e8698fd8cb07333924b78fb72f1f4ac8b769288f78cfad77c6279f234341f3dc",
+  "patched_file_sha256": {
+    "src/models/moondream/moondream_vision.cpp": "99d4638598169f624c9e27e2031d856c2448027120434a1a865f8ef4ab89fc21",
+    "src/core/runtime/vqa_registry.cpp": "62f6cd287ca96f69342b45be42ae12565bb604138f68c8ad2c809fef45400134",
+    "CMakeLists.txt": "a8d8641cb9b4825404f2dd63b5a1bf99d99d6c4a44700e7238e4c18e62ad957f",
+    "ggml/src/ggml-vulkan/vulkan-shaders/vulkan-shaders-gen.cpp": "14f660a2b23abad588d5547b26c65282c1bcec39dda6407caea9723800108b5b"
+  },
+  "runtime": {
+    "text": "CPU (--cpu, MD_CPU=1)",
+    "vision": "Vulkan0 under RADV-only ICD when MD_VISION_VULKAN=1",
+    "fallback": "none: unsupported Vulkan operations or unavailable backend must fail"
+  },
+  "validation_required": [
+    "same exact crops, positional embedding and patch-bias handling",
+    "per-layer CPU/Vulkan tensor comparison",
+    "projected image embedding comparison",
+    "token/output agreement on independent development examples",
+    "cgroup and DRM client memory reconciliation"
+  ],
+  "model_loaded": true,
+  "operation_support_audit": "every vision graph node checked against explicit Vulkan backend; unsupported node printed and graph rejected",
+  "commands": [
+    [
+      "cmake",
+      "-S",
+      "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/SkyVision-vision-vulkan-experimental",
+      "-B",
+      "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/build-sky-vision-vulkan",
+      "-DCMAKE_BUILD_TYPE=Release",
+      "-DGGML_CUDA=OFF",
+      "-DGGML_VULKAN=ON",
+      "-DGGML_NATIVE=ON",
+      "-DGGML_BLAS=OFF",
+      "-DBUILD_SHARED_LIBS=OFF"
+    ],
+    [
+      "cmake",
+      "--build",
+      "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/build-sky-vision-vulkan",
+      "--target",
+      "vqa-cli",
+      "moondream-vision-test",
+      "moondream-preprocess-test",
+      "--parallel",
+      "2"
+    ],
+    [
+      "cmake",
+      "-S",
+      "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/SkyVision-vision-vulkan-experimental",
+      "-B",
+      "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/build-sky-vision-vulkan",
+      "-DCMAKE_BUILD_TYPE=Release",
+      "-DGGML_CUDA=OFF",
+      "-DGGML_VULKAN=ON",
+      "-DGGML_NATIVE=ON",
+      "-DGGML_BLAS=OFF",
+      "-DBUILD_SHARED_LIBS=OFF"
+    ],
+    [
+      "cmake",
+      "--build",
+      "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/build-sky-vision-vulkan",
+      "--target",
+      "vqa-cli",
+      "moondream-vision-test",
+      "moondream-preprocess-test",
+      "--parallel",
+      "2"
+    ],
+    [
+      "cmake",
+      "-S",
+      "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/SkyVision-vision-vulkan-experimental",
+      "-B",
+      "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/build-sky-vision-vulkan",
+      "-DCMAKE_BUILD_TYPE=Release",
+      "-DGGML_CUDA=OFF",
+      "-DGGML_VULKAN=ON",
+      "-DGGML_NATIVE=ON",
+      "-DGGML_BLAS=OFF",
+      "-DBUILD_SHARED_LIBS=OFF"
+    ],
+    [
+      "cmake",
+      "--build",
+      "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/build-sky-vision-vulkan",
+      "--target",
+      "vqa-cli",
+      "moondream-vision-test",
+      "moondream-preprocess-test",
+      "--parallel",
+      "2"
+    ]
+  ],
+  "binary_sha256": "69d9acb6f0621c943166a23d26910959ee44fdd5049c915cb29e9cdbf3855bba",
+  "previous_numerical_screen": "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/parity/vision-dog-compat-20261107/summary.json",
+  "precision_experiment": "MD_VISION_FORCE_F32_PREC=1 requests F32 accumulation + at-least-F16 src1, prevents internal Q8. Full F32 src1 was explicitly unsupported by AMD MUL_MAT and is logged separately.",
+  "diagnostic_dump_fix": "mark each requested intermediate output live so graph allocator cannot reuse it before the dump",
+  "passed_screen_summary": "/media/yangyue/新加卷/moondream_round2_20261106/box_runtime/parity/vision-dog-f32acc-f16min-20261107/summary.json",
+  "validation_scope": "one v1 public dog image, same 2 crops, per-layer 0/1/27 plus all live intermediates and projection; full model and multiple-image output agreement still pending"
+}

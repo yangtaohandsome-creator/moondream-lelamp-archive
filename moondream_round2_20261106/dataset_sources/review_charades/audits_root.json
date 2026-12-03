@@ -1,0 +1,2832 @@
+[
+  {
+    "video_id": "541JP",
+    "selection_action": "Someone is dressing",
+    "sequence_target_visible": true,
+    "sequence_observed_actions": [
+      "dress"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "dress"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "dress"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "dress"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "dress"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Sideways source orientation. Person fastens plaid shirt; dressing is visible, not necessarily putting on a coat.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_00.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "bcb349d976e6f2760f8ab4209dd689f05a39902a56df72b29cecb381e8d1150f",
+      "f9405ce8a39875ffffcf16343a4e1dffa1a71daef3ff0e53273d40e62dc416ce",
+      "b0ba6833467964ebc6d1aabbd0f20c77e9655bab35d8eb617e06c32a31d81034",
+      "439ce85ca6bc463ab472f4c1607fe171dcb6510b61dc8661cabe7b9f30a155d7",
+      "cf475942410441fbf319fc0637d20a327535d5b363d928ae0dff824895ca7a3d"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "G8V6N",
+    "selection_action": "Someone is undressing",
+    "sequence_target_visible": true,
+    "sequence_observed_actions": [
+      "undress",
+      "take_off_jacket"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "undress"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "take_off_jacket"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Outer layer disappears between first and middle frames, leaving a gray T-shirt. Removal direction visible only in sequence.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_00.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "537f3b618f6e85598dcb0883f9b0df4e4624a3048b9fc6c06338b77772f2cdae",
+      "52f3f4838b62fcd274ec8feff8b34b8fb637034d3fb46e2dff5e38a32f811011",
+      "e9bf312dd2998539d53585d46c3ccf37cfe10f3fad0545adc9d5689526a20341",
+      "831eced90cffc45aed8198e4fd4d223acf6811532f05f974fba2f54509cc13e4",
+      "e565952ec87aba062df3c074b140a666544bc06d08d42ed79ff15a31cffc6526"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "7XNAI",
+    "selection_action": "Someone is going from standing to sitting",
+    "sequence_target_visible": true,
+    "sequence_observed_actions": [
+      "sit_down"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Full-body standing-to-sitting transition.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_00.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "8c780af26c4a7c2b97dbde55b47cbb9c1209d29c435917ca619a3a79dcb8deff",
+      "48a81be2299487f234c43b609a19687b2430ca150826edde8e4ebfb3d2c83eb2",
+      "ff38c10a7674c86d77dbfae80693c92a879e8a72bcbed87984a4b60d102a81d4",
+      "2d8c0cda6cd0a471156c24a4ba6a0a9ea11b4b2530cd547e60e585ab998a099a",
+      "b861369e9971b9ec0aa61e4e165482ddade93086b4820589bf8808cb37a900e7"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "EDXBD",
+    "selection_action": "Someone is standing up from somewhere",
+    "sequence_target_visible": true,
+    "sequence_observed_actions": [
+      "stand_up",
+      "walk"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand_up"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "walk"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Rises from desk chair then walks toward right door.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_00.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "b6e1a2faf897d8d16fbb27a3cd377bedf41ef541fccccd4fc5d3677ac3ebfe11",
+      "7e53b4a3ee05252fcbaae09d02b2d919a8ceba955a4b92cc1d789ebe006b8ad2",
+      "5baef2557bff98121cc897239bedc7cb2ece3d284cf41e3667b080eed10c9c7a",
+      "5bae29e229b95a2f33f833f17131fdcfe49da725891be5aeff2a0499556cb955",
+      "ea7df69eac483358cc2b2a9c29e05940f6bb261d841aa2af682474a641b4ee4a"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "SN85M",
+    "selection_action": "Fixing their hair",
+    "sequence_target_visible": true,
+    "sequence_observed_actions": [
+      "touch_head"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "touch_head"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "touch_head"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Hand moves behind/over head; hair-touching visible. Not eye rubbing, and precise hair grooming mechanism not resolved.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_01.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "e459e754a993fbe57639b1ce7e3bd478ebabee51ce985ba57ae19baad0882097",
+      "56ff3284f9caefc0cd711490aa6cca406a5071ade40c6c9a6686d3bcea65f180",
+      "bbb247d04a0fc8d7a1c970b2e83ee938cb639936357af6a6059d0c960d637045",
+      "db23d55a0dd099efb175bee5c91161a8a7ad87bd710e553b241fa4f2049db94e",
+      "8533b0d5d0e09e282122bb1157c66eb4253c61f4df324b57f82db726df398c18"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "WN2N7",
+    "selection_action": "Talking on a phone/camera",
+    "sequence_target_visible": null,
+    "sequence_observed_actions": [
+      "lay"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "lay"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "lay"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "lay"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "lay"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "lay"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Person reclines on bed; face and phone mostly clipped at top, not enough visual evidence to verify talking on phone.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_01.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "75a9a15a842b0efcd4b7b4be2dfebf3736e18eda8bebc9467448f6f41941fc8b",
+      "6f70f98843b9efb191ba7044c2d92d98cfdb5e5e64f0f3ecef1856a5a3526f12",
+      "3173bc4b716367ab930df9457a449c9b200a8c05a237fc96968269a187730202",
+      "e16a006665b798d1af554359a1897910a45970b5c7065a9615df50c641463db4",
+      "052322beb4120683ca298e66c659ca27eee7fdea01eb9cb81b93e2d5cc5486d0"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "0R4UI",
+    "selection_action": "Drinking from a cup/glass/bottle",
+    "sequence_target_visible": true,
+    "sequence_observed_actions": [
+      "drink",
+      "hold"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "drink"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "drink"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Yellow cup touches mouth in frames0,1, then is extended. Later camera points down and person disappears.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_01.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "a32518f81cadb4c9548208e483f495f0d8c4d64d4be452dca50d9650298507c0",
+      "3b6382c65065f2389a8be6dc6e5b09b91a2b0ee0cd894d81689aef9e4ac01e18",
+      "172e5c7386e32e685864b740eaad5a22b6e075011bbc8c534966f74915c78948",
+      "9ebf074addd4c0c173e23efc35ec18f1c83ac870ba5d0a9a68010428d6df8a76",
+      "9a3aeee1fd09035f60b03e0664fc542e8a8ee7672d3defbb85650215b5d60dde"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "M3EAQ",
+    "selection_action": "Working/Playing on a laptop",
+    "sequence_target_visible": null,
+    "sequence_observed_actions": [
+      "sit",
+      "look"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "sit",
+          "look"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "sit",
+          "look"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "sit",
+          "look"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "sit",
+          "look"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "sit",
+          "look"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Upper-body basement view looking down; laptop/keyboard largely outside frame. Do not score exact computer use from context alone.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_01.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "7fab4261a730ac16533171186d437ea1db00630bf29b6d15a8a29127e5d6b8ad",
+      "70a2c849d93b92f2f5cd5a04745664c29221dc7b5630181884fe8fe25ab863fb",
+      "6929db23ce3b9181a0d2146cddbaf9b947387b6f2c3155b9eca9cd8bbeec7d5e",
+      "c2be67df89ded6faca242297418f8ee4407478cbd45efb6cd30d998afe3be1e9",
+      "9cedf97e1d4e79fd346a9b0d72063e897e78ea046a971d7f1392cad6b4a38e1d"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "0MK2C",
+    "selection_action": "Someone is running somewhere",
+    "sequence_target_visible": null,
+    "sequence_observed_actions": [
+      "climb_stairs"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "climb_stairs"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "climb_stairs"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Person ascends stairs and leaves frame. Sparse frames establish climbing, not confidently running versus walking.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_02.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "7b246f4036bce59437aa7d93247e5e61c8faf500f306a20ba131837a89b2a4e0",
+      "9459310c1d12c44065ec6fbb5dab8e2eb9f6e32a7093154df33de28ea1bdaa23",
+      "62229c1412bc987f5d87793e7bca2231f0ffb7cad032936d6a5ada590d6b8478",
+      "b43d81db2ebb63780570bc637504d39e3b0751b13b44c6f5f85fc4f0af722e4e",
+      "11e349b370ff20bb987bc512d19bf937c7853279eacca43114d11d8c15bdd541"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "RF4OI",
+    "selection_action": "Washing their hands",
+    "sequence_target_visible": null,
+    "sequence_observed_actions": [
+      "stand"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Backlit person faces kitchen sink/counter; hands occluded, cannot distinguish hand washing from other sink activities.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_02.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "cedd1789618e1f142fa23f2468664c4fa584a6d838d86f86ef6ebeaab961b975",
+      "4ab2dc173c9d2fe0724cc482fccf069631af40da56b0b1334bfa97aa7bb3beb3",
+      "8ccecbd380f51c9a8c11f96bf521ba990f2b3fa854ae3f962b87a1da14334e05",
+      "cdd7e3379124fc71d8822a48274986e8b393b10c162d780b67e5e0c2c492e03a",
+      "990ee9c5f84e66dc5ee49284fcf3ce97b38e6a4b4d94f41cd5a472a7e5929fd0"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "9X208",
+    "selection_action": "Someone is awakening somewhere",
+    "sequence_target_visible": null,
+    "sequence_observed_actions": [
+      "lay",
+      "sit_up"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "lay"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "lay"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "lay"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "sit_up"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Lying-to-sitting in bed visible, but being asleep/waking is not directly established.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_02.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "7a2df5659907a50f0adeb36bcdf2628655c365827594a07337ddf585ae33574b",
+      "3fbaa8f7fbc6c6152aeefcc477751727301f34fa696f2d2419a74b49e8ab87b7",
+      "ca536e613ddb9eeb1a3e084465a7f3d5141f1d09674c6bd9575342c49e98e81d",
+      "cb814a27d70d6d53d34ec1f4cba375977874f8607eedb1ec0c196b06fcc6fe36",
+      "eb3501d41245f8dac4f81d84dd98e980f2ca30962494597b7e98f660a03b1b18"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "YHFKO",
+    "selection_action": "Someone is sneezing",
+    "sequence_target_visible": null,
+    "sequence_observed_actions": [
+      "stand",
+      "bend"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "At refrigerator with head lowered briefly. Sneezing versus coughing/nodding not visible enough in sparse frames.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_02.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "17e3a75965efd4b9de9f25d21564a6ab0ee6a1c4b35d268de5d3fe6ba33fc895",
+      "d9980706b59826f8e280a49bd35a37e261f9ae729103ebaa6cce890a65c7941a",
+      "545d9c3070a7ad5e3c60e4fff3a8ba6e273e5b637d639769851970b2321bfc49",
+      "3df014728cd71295cced34fbd265cefadee05dba43594403bb4c9ce40c3bf99a",
+      "a88be5a50ffe44f961d479599b298b7c810b28bc5f5119e43dbfad7d827b9165"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "1KFLX",
+    "selection_action": "Someone is dressing",
+    "sequence_target_visible": true,
+    "sequence_observed_actions": [
+      "put_on_jacket"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "put_on_jacket"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "put_on_jacket"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "put_on_jacket"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "put_on_jacket"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Person puts on dark plaid outer garment with sleeve/head/shoulder movement; a jacket-like layer, not generic inferred source label.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_03.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "f7ec587f38e23794f39ee242ca4e8527808d2b65e89f861a0e16fc1f84fa032c",
+      "733248b91a48986624e6ce4826b1d7a2964d7ed64a4c7e554dec4de8adfdd86e",
+      "b5e9011e904c834fe0910643eed53f71ec1aea5ee0d791b03b0b3dfcdc58c732",
+      "8e77c9251e2c64308e5a3296725c6d9367073ebdd12bde1f7f891ee0598f7b6a",
+      "8c274b9daf43d47b475715ace16497925c30837c32bc488878dbe70802892390"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "VFTRG",
+    "selection_action": "Someone is undressing",
+    "sequence_target_visible": true,
+    "sequence_observed_actions": [
+      "remove_shoes"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "remove_shoes"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "remove_shoes"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Seated on stairs removing black shoes, ending with both feet bare. Source undressing is broad; not removing a jacket.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_03.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "e39794e3f3614fca0d95eabf424f022f7cf34f807afd9e2783f829c556f4496c",
+      "3a5be185fc4e8d306e959fd31f0bac6767891e5c92b36bfb62ec3a3ab3027db6",
+      "4270b9127811878fdcd0d8309e581fb8e0335732f22b522d070d83eea99e0400",
+      "86a77ebf73a56f7aa39602839fe3976dd23f5b60eda2279ecca3b8bbbf432031",
+      "d835989e34c484840869a9aa0c8b965a777616333acaab552beda9aacbed0c09"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "TAZGF",
+    "selection_action": "Someone is going from standing to sitting",
+    "sequence_target_visible": true,
+    "sequence_observed_actions": [
+      "sit_down"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand",
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "sit_down"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Bends over table then lowers onto couch; final seated posture visible.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_03.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "75b0eecc3ffc7888141dba5f7ffa2acb0056e0fe24a6161707863a093f6e562c",
+      "ec57c618936288b24267a36001f276021db115c1b12dc1427108ce013d1ac1d7",
+      "58719a1b08958f44646996b9ab43ebe4464f613d8e2460f7663459bdf1b16753",
+      "084ec704a986d7caf00e2d3cd70bbb706893bcd0f1d2466164f4d536d7939700",
+      "916112c3e1645281b2ea67fa2f629c33038c47cf1de43ae2f785f9742739d9d5"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "RXELU",
+    "selection_action": "Someone is standing up from somewhere",
+    "sequence_target_visible": null,
+    "sequence_observed_actions": [
+      "drink",
+      "hold"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "drink"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "drink"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand",
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Camera changes from close face to mirror view. Former seated posture is not shown, so stand-up target cannot be confirmed.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_03.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "db3df1fe18e4dca991c39a763f2b93b8d22e33808633a95c52044a49bd7ebfa4",
+      "8ef334027533af74bca38468b44050e21b630769f8022bfa01a983604ff09b32",
+      "cb3be2f478f2d5ef300f38ec8e37fefdfad37da69701d70743680d6a8e6a1e60",
+      "53295380e29e236f27504a6ce8b17891b8f615295d8e11dff7f3566842ce850e",
+      "4b117f1ce740d0fa47bfb3680e3babd05b596ff33c65368cdd24281bbf811b51"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "FL7X4",
+    "selection_action": "Fixing their hair",
+    "sequence_target_visible": true,
+    "sequence_observed_actions": [
+      "touch_head",
+      "bend"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "touch_head"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Small person on staircase briefly touches head, then bends to collect cloth; exact grooming ambiguous.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_04.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "5523a1fc6e0b2c837131cd60fdec54ab2973357396d3f92b638b96874b86ced0",
+      "0e8bc608e963da8f4002538732547d0c9db9306d1e820678ba45a021b520804e",
+      "735d3e81b5c9b29831d1b5ee222a4818c29d66741666d2112974e94b6925379f",
+      "56e4c7fb7599a1a5581b03ee08ae0096806e44cb6f3f0f22c01e38731f6154d3",
+      "1762156198ed8cac2b27e5d720f0f03ad60c2f44ee9e655fd48750a6006db72a"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "SM0HI",
+    "selection_action": "Talking on a phone/camera",
+    "sequence_target_visible": true,
+    "sequence_observed_actions": [
+      "talk_on_phone"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "talk_on_phone"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "talk_on_phone"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "talk_on_phone"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "talk_on_phone"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "talk_on_phone"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Seated adult holds visible phone at ear throughout.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_04.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "cd2c357f3138c6d0ef4f9a5af41212467c8fea7c0dbd82820a7f4ba588aff4ad",
+      "08b2368fd6ef90cc78473ff50670345d4ce9e88a354734f922efbcc59dbd3c20",
+      "794d99c886f82e397de642721a577f82b7738ed6fda0e9883c3ccc4a67ab0952",
+      "3ffad5eaf811622817b3085413b24227eb81df7d3bcbab960b0cb8201ac4b57e",
+      "60321a202d0526ec45e8e92a30a1156baf984ba78ff823a9a6e2f8997d2291b1"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "RIE30",
+    "selection_action": "Drinking from a cup/glass/bottle",
+    "sequence_target_visible": true,
+    "sequence_observed_actions": [
+      "drink",
+      "hold"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "drink"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Raises a cup/bottle to mouth in frame2 while other hand holds a phone; person absent in last frame.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_04.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "08af640446a1fba8620195008480334dd3df6bcd1300a9cdaa0855666003fab5",
+      "915878088dc0416231d87125c30e2810f67923dcea198ef1ecfb82fa3da5bd21",
+      "7e2e629b8528b8eb485debf3ce1d925191c48fd4eb6d277f6d3480a568fd9fbc",
+      "5c41e071fae2c3b60fb1c9ed1d9042cae1467c41ed353816a885b77a2ab8a31f",
+      "1445182378bb98761888da14617288a55dfb5b566dddbfb6999464f6b9cd0683"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "O5D7S",
+    "selection_action": "Working/Playing on a laptop",
+    "sequence_target_visible": true,
+    "sequence_observed_actions": [
+      "work_on_computer"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Seated at dining table, hands working by open laptop display.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_04.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "565372fa9fdea5eb1822c41f81e4b4fabe9861c478301180603be1be4b3ec80d",
+      "288b8aaf191bed2b2a49e708e9087b5f8f2ab6bfed9480d66ba32928d2d948a9",
+      "a0b4c9f880f603c37da4ca1042663d36ab8edaf82aa42f30de5a917f3cdd62ba",
+      "24603b8d0ccb042d1a4d51b73fad9fad1a8390e665d3081c4eba4494e5858a42",
+      "77adbae84ef054653abaae6395976eaa0bbb61b136ddbbc81029d534c48f4635"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "IWCXM",
+    "selection_action": "Someone is running somewhere",
+    "sequence_target_visible": null,
+    "sequence_observed_actions": [
+      "walk",
+      "carry",
+      "stand"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "walk",
+          "carry"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "walk",
+          "carry"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand",
+          "carry"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Enters room carrying a rectangular box. Running speed not resolved from only a few widely spaced stills.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_05.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "15f8fdb0835801e497bdf2a5dad9c84d884d97fafafbe2f03c7278e5f7c08a67",
+      "5d3b57518bf8a3c82298454a98c7847abcb6b94c52c27c69001fe54c33664bb2",
+      "9310897daa086b03dcef8c16c24429f3743d9c44db92a801b84a0a3eeefb0745",
+      "1673ada4e8eca4786ed96b688a59d80d935f42914586a5dabb20e1abb006beb7",
+      "3a4a02f1221969f9ca0000ffd662e17ec579e150c8f57dd22df56f215ca54c8a"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "DTNFC",
+    "selection_action": "Washing their hands",
+    "sequence_target_visible": true,
+    "sequence_observed_actions": [
+      "wash_hands"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "wash_hands"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "wash_hands"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "wash_hands"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Hands visibly together over small sink; washing motion supported in middle frames.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_05.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "231d6bba16b309cd222da5e895addd92ef8fa3a709e23d0e98c1141b63e0c707",
+      "650e3315d0dab225c616d509d9d666c9ce6b5b322a34e5f8582334b5e8b6f6f9",
+      "d63befd8058e0f0803ec686ba176a05bd6961f34c12f0e624c5e70334e4b5026",
+      "2bb0d875e23f3d5c4f6f9189ceba59f893ba299393363a198f4e8eaae00349c5",
+      "1a5f861211b4db43f2303394ffae722b3811a2239376d68f7f1229d837189216"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "6N4BD",
+    "selection_action": "Someone is awakening somewhere",
+    "sequence_target_visible": null,
+    "sequence_observed_actions": [
+      "lay",
+      "sit_up"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "lay"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "sit_up"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Sits up from couch/bed; waking from sleep is an inference, so exact waking label not established.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_05.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "53db129f577c7fcba2a1aa2818156a06658829cc16bd45ea55444c0c04a2e9b9",
+      "2bdc76cdfcc5880015da8a3cb32ee65d43f92bebf0dc2f10baeadf82724700e2",
+      "9f5546cb9e28d131c9de5c8c8bfcf0512017680fe2ba23682c8092283a194939",
+      "1185be874176fd83fdae6b353846da453d095b1d688dd7fc4bc6d3bac4dc1f40",
+      "dff52ed2bd32ccd60fa0ba92b1099919c15a8404517ae843f41295921744d23c"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "N1DAP",
+    "selection_action": "Someone is sneezing",
+    "sequence_target_visible": null,
+    "sequence_observed_actions": [
+      "bend"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Person bends over counter with back toward camera. Sneezing not distinguishable from looking/reaching down.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_05.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "2be73d3e19de6aa20eed32fd04796947b8c5afa11da5a5e5d282a5d6698532cd",
+      "91b42076da29c32634dfae2fed19b875165e6bc5da01cae8fd9e28abdd9bad67",
+      "0d658da9bcbab243c1892737b9a08dc560238abb1c8ee4ad4ba7fb2420975a9d",
+      "78c204c0b1d7a7f74ca16272f6f7e4e7c3415132edffda87e343566b0f4ddd71",
+      "137d567c66d39f25b1323f7eee6b51e4de5915c00e20a6b064131929337a2f7a"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "I6NJ6",
+    "selection_action": "Someone is dressing",
+    "sequence_target_visible": null,
+    "sequence_observed_actions": [
+      "hold",
+      "bend",
+      "stand"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Handles dark clothing near legs; precise clothing item and putting-on direction not resolved in contact sheet.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_06.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "41b44883c682c1b69eb0c04220a576942fa7ede7ce4da0c1a28c2fc79f7f076d",
+      "e622a78aa671268aa946f160be94fcdc153c78f55ab7180e34a68a16439c4df1",
+      "576220c73342a91f55be028a57be92aa747ee2acff78256ac0ebcc1cada13f1b",
+      "b3911ee3eca40d1968f9ab7a3256df5b61fbb821a95e87aa52eafeab5b322758",
+      "af483f9bbdf50332501c2b1a1ee6731eb87861095fc383ac7722494dbb62be9a"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "Q5Y02",
+    "selection_action": "Someone is undressing",
+    "sequence_target_visible": false,
+    "sequence_observed_actions": [
+      "stand",
+      "raise_hand"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "raise_hand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Red top and jeans remain on; no visible garment removal in selected sequence. Source broad undressing label unsupported.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_06.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "a1441eafd0201d31cb6d10497713b67f88121e405befa1994304032987884112",
+      "c7325c38ff5db73e2dd7383c108837aa095e7afe990daf06a5cdbbbd5421ab09",
+      "caae67fd1ec8d540e845c0631ceca22ad28886b8ac81b899cfd7dae0c44241ff",
+      "92e06736f3f129a589bde3955e7bae142a95da93289b06765fef9252e305f034",
+      "d3afd8ac1f63ffe8300881542cfc6c2dea75eb587ec0254ed3a9a0d762454f9a"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "INQNU",
+    "selection_action": "Someone is going from standing to sitting",
+    "sequence_target_visible": null,
+    "sequence_observed_actions": [
+      "drink"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "drink"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "drink"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "drink"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Head/torso close to camera; lifts bottle to mouth. Sitting transition not visible enough to establish.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_06.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "84799e8c1c1d100b966cb3a348896dc05546820b24a580ca915ff267e6f1cde5",
+      "92269c0e30210228399ba4de435fa7b39a8a0b17f127adcefc8ef3baf141827c",
+      "2d53951b108367d103b9042a09462e3510290ac4e0a7760870778c6a3348d64e",
+      "1d01892a8a0ea489c68ab4b4b218006f989742a2d47bf7d7bbf6a212d0673a78",
+      "06b44424454e8a741965abb2de8c68329c9b46f426a4f4ec87926d9ce5fa6986"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "ITJIY",
+    "selection_action": "Someone is standing up from somewhere",
+    "sequence_target_visible": true,
+    "sequence_observed_actions": [
+      "stand_up",
+      "walk"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "stand_up"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "walk"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Leaves chair at desk, stands, then walks toward window.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_06.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "aee16aa2744e75e5db55dc89197622940b95e1202ca6a470dc9d3abeaef9750c",
+      "7a2fe08da53e40900b947d5455b9893ed94dd417632143985e60e28cb305aae1",
+      "ba1d73fef6f164475c75b0db5c3a63ff2020b949e50c4f371ac19a7bb2e804a0",
+      "047858c7b351e249eca2be98b91fff912f9d70eb56ce00020cb768c4bd6934f7",
+      "e8e8fa60d4b0e37a5538e61e3618e48b5eabe7ef83f0c113c0c7f6ce5b0cc383"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "B4GM6",
+    "selection_action": "Fixing their hair",
+    "sequence_target_visible": null,
+    "sequence_observed_actions": [
+      "stand"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Person far away at upper stairs; earlier frames show empty floor/legs. Hair-fixing too small/obscured to verify.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_07.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "8d53c3999bf6bc8064623a984fb8e81369014bca98644240fb7af61fcb0e82cc",
+      "4f23deda218470df01342eb45247353438a23731fe07e4902a0e28ebf5a3f7cb",
+      "a2e7ff1731dc53d355f76ebcca29bb4f6e7e47919cc60568493c5f8628208089",
+      "79b36740ff4d515fcbdf5584c88f7ccbd3ceb53a98cc6c54267c3092303c6368",
+      "89a1b08a08b82d7934f53a9798f216b7585217f8d4325307dea0598202c047bf"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "U08M9",
+    "selection_action": "Talking on a phone/camera",
+    "sequence_target_visible": true,
+    "sequence_observed_actions": [
+      "talk_on_phone"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "talk_on_phone"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "talk_on_phone"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "talk_on_phone"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "talk_on_phone"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "talk_on_phone"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Phone held to ear in doorway throughout.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_07.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "01b76e2e8a02b2d2937beb01ee2f9c8639f963da483cce5727717d3c30d9c376",
+      "c688845194c377f50a72e4a30d1aca01ed38711051a11daa0f38398592c391c9",
+      "580b8e5a2d4d543ff363efaa038e4f73c0cdeffde7ab303e05cb3b7b5ce04454",
+      "3923e70a8530e9b846e78a3d567d53b5eece060fe88b7305b544b833198d3a15",
+      "519d54e690b20cadbb1222512cb02dfd19759f7f31ce2c1ad246f90079dcac50"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "C4HHB",
+    "selection_action": "Drinking from a cup/glass/bottle",
+    "sequence_target_visible": true,
+    "sequence_observed_actions": [
+      "drink"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "drink"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "drink"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "drink"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "drink"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Metal bottle/cup clearly touches mouth, then lowers in last frame.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_07.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "d513c7711a836af3a066e4861c6181561b8129ea4934487a4abade28046b7d85",
+      "30a49abf1930ed6673c94a7d7c88693db16e6cf27c886de59d55273f44dad128",
+      "6703297e71033b3e98dfc4e263c3e42672be926fd8308f06f2f33ebb12b87a05",
+      "4acb4d6253c6590565e5c83acb6706660c2c5b4ff3ebf0638c5843ae2b859c33",
+      "0eda30d08afac035da4a4c53df762a11d8efdb341c00426881ad5500990b9ff2"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "HBPZJ",
+    "selection_action": "Working/Playing on a laptop",
+    "sequence_target_visible": true,
+    "sequence_observed_actions": [
+      "work_on_computer"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Hands on laptop keyboard in cluttered desk setup.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_07.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "f593c0a2248c0108ec7258343dd474d019472268ed2cd48db7bfd6859267ea8c",
+      "c3a60e1ffa12cb11e04c5ba34b5d63d9d4d9c6107cb9b54e08e7bc391a10ab4c",
+      "55e935a7134127bd7f43ffd362559430700d5f07273b9ca229eca0585263a744",
+      "9a760501e94b797e1022b33de00915f009531be44e27f93459cbbe825815876f",
+      "176225abfc643051d24ca08e40c78c220e8bb5a7da545f6c6360c76f5669db4b"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "VIKQG",
+    "selection_action": "Someone is running somewhere",
+    "sequence_target_visible": null,
+    "sequence_observed_actions": [
+      "bend",
+      "walk"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "walk"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "walk"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "walk"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Person moves around chair/desk quickly, but full running gait is not reliably visible at these sparse times.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_08.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "f80fadce6e11d71e0b38a96ff0fabc2c91fcec0286104e11722484152f50314e",
+      "d4beaefe6b7213e4151aedd93c14c918bf5c0331caec545ba43b938879880e2b",
+      "28033d0e087805433df48944234642f0afdae0d3734f783d22c4a22e778372c4",
+      "45f93e8fef511ccd8d21e5493059b1eed7f8cf54cdae6887f6e0f738cb4d185b",
+      "4fec05b265d7eda5ec04643276d294fde93b4a483921d54bd7478e0971c6ce02"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "DRT60",
+    "selection_action": "Washing their hands",
+    "sequence_target_visible": true,
+    "sequence_observed_actions": [
+      "wash_hands"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "wash_hands"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "wash_hands"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "wash_hands"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "wash_hands"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "wash_hands"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Clear side view of both hands being worked together at bathroom sink.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_08.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "aeeb39e05dc426d386ad49d57313743601f299354a5d13a38719368bb17bf982",
+      "1b51abc51d74c525db8dc421e1a012987a5d5084c9ae0b009fa766dea82ce90a",
+      "790e8a46b3edac1028c12665ef56acc6875317d15b511549ac4da5e72b1e7937",
+      "e1eabab869606db17c4cc8795233d2f4c50aa956b9ce236cec0af59d709f9f8f",
+      "96d76ed9675dc7970a1d6a6b52b78af1947a96806e0d2c7348737335fabac7a5"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "XW1LX",
+    "selection_action": "Someone is awakening somewhere",
+    "sequence_target_visible": null,
+    "sequence_observed_actions": [
+      "lay",
+      "sit_up"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "lay"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "lay"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "lay"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "lay"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "sit_up"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Lying in bed then sitting up. No reliable visual evidence of prior sleep; do not equate all lying with sleeping.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_08.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "5cbfe473fd3077b1afe7b38d7434a2e54a59c5fbd92957c88f519f9629181804",
+      "45a159a12f76dfd150cb151ff20e2009b37a2cc2b82517698fb00ff63da52a2a",
+      "4b90eef2a5d16a5bf6dbc06e086a5b284caa14f55e6d444c6e3ea2aaace59324",
+      "ee7119726f874a57fe032925b74ecfd54f83d10d2ea540be5a06e445bc27c258",
+      "0f3358e772541e0224a06bc17432c35a1990a5afe8022c0bd20905caf2a82838"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "O5V8D",
+    "selection_action": "Someone is sneezing",
+    "sequence_target_visible": false,
+    "sequence_observed_actions": [
+      "raise_hand",
+      "stand"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "raise_hand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "raise_hand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "raise_hand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "raise_hand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "raise_hand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Both arms extended high to/near door frame throughout. No clear sneeze; useful explicit arm-raise pose, stretch intention unclear.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_08.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "aa396b33faf16561359101ae94d8be07e10a0a161954375e4979b9da19876a07",
+      "000b1c473e9882068eeb8d1c793dfcb82cd1d898b1d2d530439b4dbe94b71f1b",
+      "fae65c4874a9fcc3dbafac68d1186e0e35e0d2a23849cc5e62944290b0f2f71c",
+      "a42ed3acdba7f284b9aa338d7af31aa7a42f1ee8db1e2155f9ad0711dffe714f",
+      "04d6e9f1fb05e76fe426133d0c7bc106cfac10cd4434dab0c4a6041ecd6aa328"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "3KDI5",
+    "selection_action": "Someone is dressing",
+    "sequence_target_visible": true,
+    "sequence_observed_actions": [
+      "put_on_shoes"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "put_on_shoes"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "put_on_shoes"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "put_on_shoes"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "put_on_shoes"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Seated on stairs manipulating shoe over socked foot, ending with shoe on. Source dressing is shoe dressing, not coat.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_09.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "fbc1a842320f24969355279e4525a3c29492c002458e0fb1776ec9bc85baf280",
+      "1566be24e015a8edf92f433f497392a1780c0e0f3f1fbf3b9abe9b6a0566bc35",
+      "9ffbde86c6a65b8f1ca1e01059abaf44400d660f8d420b33ca62886896ebf18e",
+      "e32eb0f03d8db3203380414fdf22e9774bbbe8e717abac765b1f6e67433a7e27",
+      "5c12ccf750e02143ab51454746bbfce1209b57825d582133be05ac71c50f566a"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "LLQBB",
+    "selection_action": "Someone is undressing",
+    "sequence_target_visible": null,
+    "sequence_observed_actions": [
+      "bend",
+      "touch_face"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "touch_face"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "touch_face"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Bends toward feet, then places hands on cheeks. Footwear outside view; cannot confirm undressing.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_09.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "af145de9aa4e547b2664df3953ecbc76ef86396bacaa198166c8140bfd9d8b9a",
+      "a8045efd9ef072462a145ff3aca9e2cf2e82825961dd2ea176d84280aadb5169",
+      "b547c0ac75a1625862894c6d39d4792c9ad4cc41552657dbd05b2f587b6e097a",
+      "bc32fe7276e503993edafb1043997350c53b4f832de093c672f74c44e547ac7c",
+      "6c1b2bdd4d9faf26d48d15400b0e7fcb80a515b882a16994901f386bd320bf04"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "H0L5S",
+    "selection_action": "Someone is going from standing to sitting",
+    "sequence_target_visible": true,
+    "sequence_observed_actions": [
+      "sit_down"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Standing person lowers and stays seated at left table.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_09.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "769f645bc8d8c58fca4bbbdce5ec6cddfe1fdca690d91065a672d52b13ce64c3",
+      "642215386bf4ebff642a98221bd83cf7d6595d6f422b2ec1d2c5fc0ddeb3ea7f",
+      "d23b577fddbbef6b5fdcfd28ee8bf223b8ebe0fcebcee3b4eb08a3a55ca89797",
+      "d00c69e8ebd8fcb59bc209cf5e25c439e9b1995a3a12437dac3ecbf6765219c4",
+      "c63b6dac294efa01e1c548de46f4cebf5cdd495b616e8152a63cb81d51bb9897"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "Y1HOV",
+    "selection_action": "Someone is standing up from somewhere",
+    "sequence_target_visible": true,
+    "sequence_observed_actions": [
+      "stand_up"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand_up"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Rises clearly from table chair, final head clipped by top edge.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_09.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "fa24b0f27521f25e0ac5606a12777e8ffd2665f7fae9f04312da1b3e08e5132e",
+      "de8d7a9c29487a4bd321c6f70468550b42cdedb6880988cc48a93d94b961dfde",
+      "68140f8b9596aeea8096a97234625ba224c5c47753ab92b7d66c3d369933368a",
+      "77720e3612e3fca52c31d9a083762efd4a5c4d056c0ae97da092a09d4adf4044",
+      "139918c2a93d7d72f4b08adfe99d51838eba90784ef64c82fc5e483b2124c1d0"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "1ZWPP",
+    "selection_action": "Fixing their hair",
+    "sequence_target_visible": true,
+    "sequence_observed_actions": [
+      "touch_head"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "touch_head"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "In mirror, hand reaches behind ear/back of hair; other frames mostly neutral standing.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_10.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "ade8373ff1b5e399f04907dcea8a8608ba6c8068d21d80bbf02005fc7899122b",
+      "e8c2e978651532e247126c2a184185fb5d14a34cc8b7ab8f4ac9d37c2ba6e5d5",
+      "dd0c88eca1eb5db3515c277e7625bad2c6568f40504fa7c422953e160d6e5e13",
+      "3497aad525ca3901c88b8f234a0ebeee9d8ea3cedbb6942568a3b7dc85901158",
+      "487d1beccd8f8f78817dbb2852095610f0482259dfe6d9da3f4019b172a3dec4"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "HZSDD",
+    "selection_action": "Talking on a phone/camera",
+    "sequence_target_visible": true,
+    "sequence_observed_actions": [
+      "talk_on_phone"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "talk_on_phone"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "talk_on_phone"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "talk_on_phone"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "talk_on_phone"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "talk_on_phone"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Visible phone held to ear in doorway; free hand gestures initially.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_10.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "1e6a0b92874f883bfa4971152aede5d6a8887bdb8d242a9e47250ddf0a9f498b",
+      "e4cf3ca103cb80135d448ac2484780ac9966b08d526f0341f2eb6cc3bcf86251",
+      "608fd3f3b2b8a1f245a200f846a45939ba8622ef8b0dfe1b4181dc3600c17663",
+      "5579fa537faa140e1047deef5c32cabda229942c278c9ed6671c633cfa075d04",
+      "e0a42e9fcb3eed3fba34525f1b6ce645b4b8a5887fc98c63ea8ac676de74cf86"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "0TM53",
+    "selection_action": "Drinking from a cup/glass/bottle",
+    "sequence_target_visible": true,
+    "sequence_observed_actions": [
+      "drink"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "drink"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "drink"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "hold"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Standing person raises cup/container to mouth then lowers it.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_10.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "383c2bfbdeec06119428fd3274a210bfaea65ca56ee9093ef6606a2a06b91914",
+      "fc84b96b9344ac9a8f9cfbfbd00427b496bd2cb03dc968a1ba9f2660e61be726",
+      "9748fbb37039c968fbb68c5db1c7b704c1ae92fa2ac7e060bbb0a512c3502813",
+      "63a42cca9a888ef27edba038f9443b61259c363cedf712f706afb9a125a5f046",
+      "bb4ddebb42e2bd9daa363339f5e5a10db38dee21298bff33eab488aba731a9d0"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "SVO89",
+    "selection_action": "Working/Playing on a laptop",
+    "sequence_target_visible": true,
+    "sequence_observed_actions": [
+      "work_on_computer"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Open laptop on kitchen counter; hands on keyboard throughout.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_10.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "1cdb30c0459098ec0ff275b1e8f66e5876d7bc2917e89a8fb2a5466dee01cc32",
+      "f71f96877b266a10eca25852c5ec53c28caa6434e0ae66024ac2dd9092fb1826",
+      "bc76c9d4b8294419252b9f8004cb2deceaf48dc1dd367c1d6938e65160c36ee9",
+      "06c69b4ba39aee1b486169f6ababa4102fa70eef32521cb7726a192cff2d87ab",
+      "1e4db6c6f9c2588aa5940cd227dd3ad6eceab0425d5182183a8656246a61b167"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "PPCWE",
+    "selection_action": "Someone is running somewhere",
+    "sequence_target_visible": null,
+    "sequence_observed_actions": [
+      "climb_stairs"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "climb_stairs"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "climb_stairs"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "climb_stairs"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "stand"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Ascends staircase and stops at top doorway. Running versus ordinary climbing not established by sparse stills.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_11.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "4413903d45dbf098e52aec73267fd7adaf552e654b63c84dd83f07091e85562f",
+      "2a66ffe95b559a751b2fe7b400afefc4573b630e60df36d6fd698d134d52181b",
+      "da464da541ed1a8fd1f44ae614540d26d86b64d9a9f02f64248c9acf9400d076",
+      "111e4e362350b9228efdb8ffef7695454f4d0d3da2b9f2f6a99b3964450ba309",
+      "a9da51e1027db9febf42a6dee5ee0c384377f46526291ac65ddaf420732f4238"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "AHLZY",
+    "selection_action": "Washing their hands",
+    "sequence_target_visible": true,
+    "sequence_observed_actions": [
+      "wash_hands",
+      "bend"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "wash_hands"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "wash_hands"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "wash_hands"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "bend"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Hands at sink in first3, then bends face toward basin; final exact hand/face washing distinction not resolved.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_11.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "5bb7881180f5cb245af655187d7d7d90f99e1c4882420238be18325f874a329f",
+      "7ed0744aca722f3b3c0804d515ed0937d05681397f1edfe8ce772a7f1d1941bd",
+      "c324f36b841db06bf4a7b5e43790f94aed857415108c20cf44c55464338ea999",
+      "83a3f4d9c4b934fd60a445988b5db21b7ab73cad59509d7d93f5081726683080",
+      "df69f63f4bfc1fa5b447ce5a485914eed31251d11bbb9f097c2518a6b7b20592"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "FO035",
+    "selection_action": "Someone is awakening somewhere",
+    "sequence_target_visible": null,
+    "sequence_observed_actions": [
+      "lay",
+      "sit_up"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "lay"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "lay"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "lay"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "sit_up"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Distant bedroom view: leaves reclined posture/sits up. Exact waking from sleep not directly verifiable.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_11.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "fa786876391c69e338b8136e81ff3835efd49a2781bd04006c4adb45208801b6",
+      "caa685d26f0764bdaa79782ef2793f0d2824c764b9f17f2483123cdfbe5c3c29",
+      "6191986d877a24ba9913d1b6c302d40ab360430b730aedf1d55b932f384622fc",
+      "bd83afdc9f9003d4b711f83122e70299e5d5e293a3c4a515b1de301c7f978210",
+      "5a2263088589a29e2a9a5951c020a8fde291cb901613c9dc52b20b222b44b522"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  },
+  {
+    "video_id": "6MJGP",
+    "selection_action": "Someone is sneezing",
+    "sequence_target_visible": null,
+    "sequence_observed_actions": [
+      "sit",
+      "touch_face",
+      "work_on_computer"
+    ],
+    "static_frames": [
+      {
+        "frame_index": 0,
+        "visible_actions": [
+          "sit",
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 1,
+        "visible_actions": [
+          "sit",
+          "work_on_computer"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 2,
+        "visible_actions": [
+          "sit",
+          "touch_face"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 3,
+        "visible_actions": [
+          "sit",
+          "touch_face"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      },
+      {
+        "frame_index": 4,
+        "visible_actions": [
+          "sit"
+        ],
+        "unclear_actions": [],
+        "notes": ""
+      }
+    ],
+    "notes": "Seated in car with laptop; hand briefly covers nose/mouth, could cough/sneeze. Do not assign precise sneeze solely from source label.",
+    "reviewer": "root",
+    "reviewer_type": "assistant_visual",
+    "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_11.jpg",
+    "reviewed_at": "2026-11-06T18:33:56+0800",
+    "frame_sha256": [
+      "e2b17b8257a46583a204e6ba6b481ea917227ca3292ac81f180e8e9e76fb690c",
+      "49e9910fdc221995d4734bbe3c2d614f8335fe51f2bfab224316461df5716ed8",
+      "87e41b3a4f00d2b917f890fc16cdcdf7c0aaa4c27e7bf96961b78bed927ce018",
+      "93c202a5a6f5588b07f62a3d7f4a635cfb6a708ecdd85d849115a90321994213",
+      "de8804ab840815d07477139bbfafcc1425d8585f40d3e052a8c541771204b2cb"
+    ],
+    "review_scope": "five ordered sampled frames; no audio; source text was only a candidate cue, no tested-model output consulted"
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "pending": false,
+  "requested_at": 1794366829.545443,
+  "gates": [
+    {
+      "pid": 10815,
+      "state": "S",
+      "parent": 2976,
+      "start": "18579",
+      "uid": 1000,
+      "cmd": [
+        "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/.venv/bin/python",
+        "-u",
+        "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/pipeline.py",
+        "--resume",
+        ""
+      ]
+    },
+    {
+      "pid": 10816,
+      "state": "S",
+      "parent": 10815,
+      "start": "18586",
+      "uid": 1000,
+      "cmd": [
+        "/home/yangyue/LeLamp/experiments/moondream_benchmark_20261105/.venv/bin/python",
+        "-u",
+        "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/runner.py",
+        "--manifest",
+        "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/temporal.questions.jsonl",
+        "--freeze",
+        "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/temporal.freeze.json",
+        "--phase",
+        "temporal",
+        "--suite",
+        "temporal",
+        "--split",
+        "all",
+        "--only",
+        "md2_apr_qat4_cuda,md2_apr_ptq4_cuda,md31_q4_cpu,md31_q6_cpu,md31_q8_cpu,md2_apr_cpu,md2_jun_cpu,md2_gguf_q8_cuda,md2_gguf_q4_cuda,md2_gguf_f16_cpu,md05_int8_cpu,md31_original_cpu",
+        ""
+      ]
+    }
+  ],
+  "paused_total_s": 378.97369289398193,
+  "resumed_at": 1794367260.8287761
+}

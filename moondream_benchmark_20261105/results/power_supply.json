@@ -1,0 +1,22 @@
+{
+  "hidpp_battery_0": {
+    "type": "Battery",
+    "online": "0",
+    "status": "Unknown",
+    "capacity": "52"
+  },
+  "ucsi-source-psy-USBC000:001": {
+    "type": "USB",
+    "online": "0",
+    "status": "Not charging"
+  },
+  "ADP1": {
+    "type": "Mains",
+    "online": "1"
+  },
+  "BAT0": {
+    "type": "Battery",
+    "status": "Full",
+    "capacity": "100"
+  }
+}

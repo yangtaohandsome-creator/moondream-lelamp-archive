@@ -1,0 +1,80 @@
+{
+  "status": "frozen",
+  "at": 1794367099.23023,
+  "manifest_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/temporal_pilot.questions.jsonl",
+  "manifest_sha256": "b833d91684cb9038ce98498610ccbbcf9971aeb5b5c3ab70ca97d77e4d418607",
+  "ontology_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/temporal.ontology.json",
+  "ontology_sha256": "3f21391acd8c602d2f298febc2fa69be786a9eb1bb9987c9b5b9037efb35261d",
+  "validation": {
+    "ok": true,
+    "n_questions": 30,
+    "n_unique_scenes": 5,
+    "n_source_groups": 5,
+    "core_dev_scenes": 0,
+    "core_test_scenes": 0,
+    "audit_counts": {
+      "visual_verified": 30
+    },
+    "errors": [],
+    "warnings": []
+  },
+  "configs": [
+    "md2_apr_qat4_cuda",
+    "md2_apr_ptq4_cuda",
+    "md2_gguf_q4_cuda",
+    "md2_gguf_q8_cuda",
+    "md2_apr_cpu",
+    "md2_jun_cpu",
+    "md31_q4_cpu"
+  ],
+  "n_clips": 5,
+  "n_questions_per_config": 30,
+  "n_expected_answers": 210,
+  "cases": [
+    {
+      "video_id": "49QXY",
+      "kind": "clothing",
+      "forward_expected": "taking_off",
+      "split": "dev"
+    },
+    {
+      "video_id": "95HQC",
+      "kind": "clothing",
+      "forward_expected": "taking_off",
+      "split": "dev"
+    },
+    {
+      "video_id": "LU3SU",
+      "kind": "clothing",
+      "forward_expected": "putting_on",
+      "split": "dev"
+    },
+    {
+      "video_id": "EDXBD",
+      "kind": "posture",
+      "forward_expected": "standing_up",
+      "split": "dev"
+    },
+    {
+      "video_id": "ITJIY",
+      "kind": "posture",
+      "forward_expected": "standing_up",
+      "split": "dev"
+    }
+  ],
+  "source_manifest_sha256": "557883adff2372ded21ba30ca85836c1baa38deb168a78e3b220bd78bc418d44",
+  "generator_sha256": "b90fdd145b6d1d9352236b2a304cfa66ad7202c286d1106d1655c660818d543c",
+  "stop_after": true,
+  "automatic_analysis": false,
+  "automatic_expansion": false,
+  "box_deferred": true,
+  "caveats": [
+    "Exploratory feasibility only: five independent source groups, no stable model ranking",
+    "All development sources; forward/reverse are paired and do not add independent samples",
+    "Reversed panels are a synthetic temporal-order diagnostic, not natural backwards video",
+    "Repeated panels are deterministic no-change controls; single frames retain their original visible-action truth",
+    "Clothing/posture transitions only; this pilot does not validate repeated eye-rubbing or all continuous actions",
+    "Single-frame378px vs montage total756px/252px panels is explicitly different preprocessing",
+    "No5-independent-frame action union, no native-video or tracking claim; no inference output used for selection"
+  ]
+}

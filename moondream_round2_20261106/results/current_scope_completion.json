@@ -1,0 +1,24 @@
+{
+  "ready_for_user_analysis": true,
+  "at": 1794380053.3951833,
+  "stages": {
+    "cue_ablation": {
+      "expected": 3840,
+      "finished": 3840,
+      "failures": 0,
+      "missing": 0,
+      "raw_answers": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/results/cue_ablation_runs.jsonl"
+    },
+    "temporal_pilot": {
+      "expected": 210,
+      "finished": 210,
+      "failures": 0,
+      "missing": 0,
+      "raw_answers": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/results/temporal_pilot_runs.jsonl"
+    }
+  },
+  "full_temporal_deferred": true,
+  "box_deferred": true,
+  "auto_analysis": false,
+  "auto_expand": false
+}

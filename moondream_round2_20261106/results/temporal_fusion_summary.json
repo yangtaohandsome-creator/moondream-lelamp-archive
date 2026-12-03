@@ -1,0 +1,135 @@
+{
+  "ready": true,
+  "complete": false,
+  "n_primary_videos": 100,
+  "n_expected_config_clips": 1200,
+  "n_complete_config_clips": 0,
+  "configs": {
+    "md2_apr_qat4_cuda": {
+      "verified_sequence_action_recall": {
+        "estimate": null,
+        "ci95": null,
+        "n_source_groups": 0
+      },
+      "n_test_clips": 80,
+      "n_complete_test_clips": 0,
+      "median_five_frame_compute_s": null
+    },
+    "md2_apr_ptq4_cuda": {
+      "verified_sequence_action_recall": {
+        "estimate": null,
+        "ci95": null,
+        "n_source_groups": 0
+      },
+      "n_test_clips": 80,
+      "n_complete_test_clips": 0,
+      "median_five_frame_compute_s": null
+    },
+    "md31_q4_cpu": {
+      "verified_sequence_action_recall": {
+        "estimate": null,
+        "ci95": null,
+        "n_source_groups": 0
+      },
+      "n_test_clips": 80,
+      "n_complete_test_clips": 0,
+      "median_five_frame_compute_s": null
+    },
+    "md31_q6_cpu": {
+      "verified_sequence_action_recall": {
+        "estimate": null,
+        "ci95": null,
+        "n_source_groups": 0
+      },
+      "n_test_clips": 80,
+      "n_complete_test_clips": 0,
+      "median_five_frame_compute_s": null
+    },
+    "md31_q8_cpu": {
+      "verified_sequence_action_recall": {
+        "estimate": null,
+        "ci95": null,
+        "n_source_groups": 0
+      },
+      "n_test_clips": 80,
+      "n_complete_test_clips": 0,
+      "median_five_frame_compute_s": null
+    },
+    "md2_apr_cpu": {
+      "verified_sequence_action_recall": {
+        "estimate": null,
+        "ci95": null,
+        "n_source_groups": 0
+      },
+      "n_test_clips": 80,
+      "n_complete_test_clips": 0,
+      "median_five_frame_compute_s": null
+    },
+    "md2_jun_cpu": {
+      "verified_sequence_action_recall": {
+        "estimate": null,
+        "ci95": null,
+        "n_source_groups": 0
+      },
+      "n_test_clips": 80,
+      "n_complete_test_clips": 0,
+      "median_five_frame_compute_s": null
+    },
+    "md2_gguf_q8_cuda": {
+      "verified_sequence_action_recall": {
+        "estimate": null,
+        "ci95": null,
+        "n_source_groups": 0
+      },
+      "n_test_clips": 80,
+      "n_complete_test_clips": 0,
+      "median_five_frame_compute_s": null
+    },
+    "md2_gguf_q4_cuda": {
+      "verified_sequence_action_recall": {
+        "estimate": null,
+        "ci95": null,
+        "n_source_groups": 0
+      },
+      "n_test_clips": 80,
+      "n_complete_test_clips": 0,
+      "median_five_frame_compute_s": null
+    },
+    "md2_gguf_f16_cpu": {
+      "verified_sequence_action_recall": {
+        "estimate": null,
+        "ci95": null,
+        "n_source_groups": 0
+      },
+      "n_test_clips": 80,
+      "n_complete_test_clips": 0,
+      "median_five_frame_compute_s": null
+    },
+    "md05_int8_cpu": {
+      "verified_sequence_action_recall": {
+        "estimate": null,
+        "ci95": null,
+        "n_source_groups": 0
+      },
+      "n_test_clips": 80,
+      "n_complete_test_clips": 0,
+      "median_five_frame_compute_s": null
+    },
+    "md31_original_cpu": {
+      "verified_sequence_action_recall": {
+        "estimate": null,
+        "ci95": null,
+        "n_source_groups": 0
+      },
+      "n_test_clips": 80,
+      "n_complete_test_clips": 0,
+      "median_five_frame_compute_s": null
+    }
+  },
+  "limitations": [
+    "Union only tests retention of verified sequence actions; unknown extra labels are not certified hallucinations.",
+    "No identity tracking: sitting and standing by two people cannot establish one person standing up.",
+    "Five complete encodings/generations are summed. Clip compute is not single-new-frame latency or first-action detection delay.",
+    "Ordered montage is scored separately; neither route is native video inference."
+  ]
+}

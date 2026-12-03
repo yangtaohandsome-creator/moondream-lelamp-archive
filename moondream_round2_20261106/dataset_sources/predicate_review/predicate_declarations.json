@@ -1,0 +1,1122 @@
+[
+  {
+    "question_id": "coco2014_000000210782__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": true,
+    "evidence": "Phone clearly at ear.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_00.jpg"
+  },
+  {
+    "question_id": "coco2014_000000414510__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": true,
+    "evidence": "Crouching/kneeling beside bikes while phoning, not ordinary seated posture.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_03.jpg"
+  },
+  {
+    "question_id": "coco2014_000000335981__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": true,
+    "evidence": "Phone at ear by phone-accessory shop.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_05.jpg"
+  },
+  {
+    "question_id": "coco2014_000000282553__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": true,
+    "evidence": "Woman walking with phone at ear.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_06.jpg"
+  },
+  {
+    "question_id": "coco2014_000000512830__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": true,
+    "evidence": "Seated soldier holds phone to ear inside airplane cabin; ride is contextual transport state.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_03.jpg"
+  },
+  {
+    "question_id": "coco2014_000000227851__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": true,
+    "evidence": "Phone clearly at ear.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_04.jpg"
+  },
+  {
+    "question_id": "coco2014_000000243260__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": true,
+    "evidence": "Phone at ear while seated.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_05.jpg"
+  },
+  {
+    "question_id": "coco2014_000000294032__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": true,
+    "evidence": "Phone at ear and smiling.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_05.jpg"
+  },
+  {
+    "question_id": "coco2014_000000493509__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": true,
+    "evidence": "Engineer holds phone to ear and points outward; laptop held by second person.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_06.jpg"
+  },
+  {
+    "question_id": "coco2014_000000519193__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": true,
+    "evidence": "Back-facing long-haired target with phone held at ear.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_06.jpg"
+  },
+  {
+    "question_id": "coco2014_000000074656__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": true,
+    "evidence": "Seated tattooed man holds phone to ear.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_07.jpg"
+  },
+  {
+    "question_id": "coco2014_000000240950__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": true,
+    "evidence": "Woman on patio holds phone to ear, food remains on plate.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_08.jpg"
+  },
+  {
+    "question_id": "coco2014_000000125129__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": true,
+    "evidence": "Man reads paper while holding phone at ear.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_09.jpg"
+  },
+  {
+    "question_id": "coco2014_000000114453__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": true,
+    "evidence": "Phone at right ear, other hand near left ear/head.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_10.jpg"
+  },
+  {
+    "question_id": "coco2014_000000061414__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": true,
+    "evidence": "Phone to ear while seated.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_11.jpg"
+  },
+  {
+    "question_id": "charades_SM0HI__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": true,
+    "evidence": "Phone is visibly held against ear in selected frame. Seated adult holds visible phone at ear throughout.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_04.jpg"
+  },
+  {
+    "question_id": "charades_U08M9__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": true,
+    "evidence": "Phone is visibly held against ear in selected frame. Phone held to ear in doorway throughout.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_07.jpg"
+  },
+  {
+    "question_id": "charades_HZSDD__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": true,
+    "evidence": "Phone is visibly held against ear in selected frame. Visible phone held to ear in doorway; free hand gestures initially.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_10.jpg"
+  },
+  {
+    "question_id": "charades_V5XKZ__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": true,
+    "evidence": "Phone is visibly held against ear in selected frame. Device held at ear in first4 frames, on staircase.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_19.jpg"
+  },
+  {
+    "question_id": "charades_TWZA4__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": true,
+    "evidence": "Phone is visibly held against ear in selected frame. Looks at phone0/1, raises phone to ear by2-4.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_22.jpg"
+  },
+  {
+    "question_id": "coco2014_000000538163__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": false,
+    "evidence": "Visible hands/forearms are away from the ears, engaged in the shown object task; no hand-held phone is against an ear by direct geometry. Knife cutting cake at table.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_02.jpg"
+  },
+  {
+    "question_id": "coco2014_000000001180__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": false,
+    "evidence": "Visible hands/forearms are away from the ears, engaged in the shown object task; no hand-held phone is against an ear by direct geometry. Knife at cake surface, target looks down. Specific smile weak at sheet resolution.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_03.jpg"
+  },
+  {
+    "question_id": "coco2014_000000567877__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": false,
+    "evidence": "Visible hands/forearms are away from the ears, engaged in the shown object task; no hand-held phone is against an ear by direct geometry. Knife cuts birthday cake.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_04.jpg"
+  },
+  {
+    "question_id": "coco2014_000000389256__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": false,
+    "evidence": "Visible hands/forearms are away from the ears, engaged in the shown object task; no hand-held phone is against an ear by direct geometry. Birthday girl holds knife at cake and looks down smiling.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_05.jpg"
+  },
+  {
+    "question_id": "coco2014_000000092939__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": false,
+    "evidence": "Visible hands/forearms are away from the ears, engaged in the shown object task; no hand-held phone is against an ear by direct geometry. Wedding couple jointly hold cake knife.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_07.jpg"
+  },
+  {
+    "question_id": "coco2014_000000048332__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": false,
+    "evidence": "Visible hands/forearms are away from the ears, engaged in the shown object task; no hand-held phone is against an ear by direct geometry. Ceremonial cake knife held to cake by uniformed men.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_08.jpg"
+  },
+  {
+    "question_id": "coco2014_000000152202__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": false,
+    "evidence": "Visible hands/forearms are away from the ears, engaged in the shown object task; no hand-held phone is against an ear by direct geometry. Woman cuts cake.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_09.jpg"
+  },
+  {
+    "question_id": "coco2014_000000262686__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": false,
+    "evidence": "Visible hands/forearms are away from the ears, engaged in the shown object task; no hand-held phone is against an ear by direct geometry. Street fruit seller points downward at produce.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_03.jpg"
+  },
+  {
+    "question_id": "coco2014_000000370591__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": false,
+    "evidence": "Visible hands/forearms are away from the ears, engaged in the shown object task; no hand-held phone is against an ear by direct geometry. Uniformed men cut ceremonial cake.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_10.jpg"
+  },
+  {
+    "question_id": "coco2014_000000419974__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": false,
+    "evidence": "Visible hands/forearms are away from the ears, engaged in the shown object task; no hand-held phone is against an ear by direct geometry. Man carves meat with knife at table.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_11.jpg"
+  },
+  {
+    "question_id": "coco2014_000000465556__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": false,
+    "evidence": "Visible hands/forearms are away from the ears, engaged in the shown object task; no hand-held phone is against an ear by direct geometry. Man cuts food over plate; no bite at mouth.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_24.jpg"
+  },
+  {
+    "question_id": "coco2014_000000421955__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": false,
+    "evidence": "Visible hands/forearms are away from the ears, engaged in the shown object task; no hand-held phone is against an ear by direct geometry. Ceremonial cake-cutting men jointly hold knife, smiling.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_24.jpg"
+  },
+  {
+    "question_id": "coco2014_000000239857__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": false,
+    "evidence": "Visible hands/forearms are away from the ears, engaged in the shown object task; no hand-held phone is against an ear by direct geometry. Woman holds disc ready near waist; no release shown, exact throw should stay uncertain.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_24.jpg"
+  },
+  {
+    "question_id": "coco2014_000000442746__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": false,
+    "evidence": "Visible hands/forearms are away from the ears, engaged in the shown object task; no hand-held phone is against an ear by direct geometry. Woman holds disc extended in preparation, no release visible.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_13.jpg"
+  },
+  {
+    "question_id": "coco2014_000000489944__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": false,
+    "evidence": "Visible hands/forearms are away from the ears, engaged in the shown object task; no hand-held phone is against an ear by direct geometry. Woman holds two discs, one at chest and one to side; no disc release in frame.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_14.jpg"
+  },
+  {
+    "question_id": "coco2014_000000340508__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": false,
+    "evidence": "Visible hands/forearms are away from the ears, engaged in the shown object task; no hand-held phone is against an ear by direct geometry. Red-shirted player holds disc at side in preparatory throwing stance, no release visible.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_15.jpg"
+  },
+  {
+    "question_id": "coco2014_000000344878__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": false,
+    "evidence": "Visible hands/forearms are away from the ears, engaged in the shown object task; no hand-held phone is against an ear by direct geometry. Baseball batter holds bat behind shoulder in ready stance; not yet swinging/hitting.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_16.jpg"
+  },
+  {
+    "question_id": "coco2014_000000179584__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": false,
+    "evidence": "Visible hands/forearms are away from the ears, engaged in the shown object task; no hand-held phone is against an ear by direct geometry. Child holds blue disc beside body in preparation, not released.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_21.jpg"
+  },
+  {
+    "question_id": "coco2014_000000566651__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": false,
+    "evidence": "Visible hands/forearms are away from the ears, engaged in the shown object task; no hand-held phone is against an ear by direct geometry. Child holds racket across body in ready position as ball approaches; hit/contact not visible.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_22.jpg"
+  },
+  {
+    "question_id": "coco2014_000000485673__verified_pred_phone_against_ear",
+    "predicate": "phone_against_ear",
+    "expected": false,
+    "evidence": "Visible hands/forearms are away from the ears, engaged in the shown object task; no hand-held phone is against an ear by direct geometry. Batter extends bat in bunt/ready position as pitch approaches; precise contact uncertain.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_22.jpg"
+  },
+  {
+    "question_id": "coco2014_000000106909__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": true,
+    "evidence": "Street diner has cup at mouth; sitting and drinking supported beyond source sit-only label.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_18.jpg"
+  },
+  {
+    "question_id": "coco2014_000000186705__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": true,
+    "evidence": "Glass/straw at mouth supports drinking.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_01.jpg"
+  },
+  {
+    "question_id": "coco2014_000000247317__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": true,
+    "evidence": "Cup clearly at mouth.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_02.jpg"
+  },
+  {
+    "question_id": "coco2014_000000475043__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": true,
+    "evidence": "Bottle at mouth; laptop open on lap, computer operation not clear while drinking.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_02.jpg"
+  },
+  {
+    "question_id": "coco2014_000000346863__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": true,
+    "evidence": "Glass visibly at mouth while seated by window.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_03.jpg"
+  },
+  {
+    "question_id": "coco2014_000000106228__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": true,
+    "evidence": "Glass at lips, clear drinking.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_06.jpg"
+  },
+  {
+    "question_id": "coco2014_000000319350__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": true,
+    "evidence": "Wine glass at mouth.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_08.jpg"
+  },
+  {
+    "question_id": "charades_ODM20__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": true,
+    "evidence": "Visible cup/glass contacts mouth in selected frame. Red mug clearly at mouth in frames0-3, lowered at4.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_13.jpg"
+  },
+  {
+    "question_id": "charades_6YGBD__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": true,
+    "evidence": "Visible cup/glass contacts mouth in selected frame. Glass at mouth in0/1, lowered while looking toward laptop2-4.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_16.jpg"
+  },
+  {
+    "question_id": "charades_SR8IK__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": true,
+    "evidence": "Visible cup/glass contacts mouth in selected frame. Small seated person brings cup to mouth. Also inspected original SR8IK_03.jpg to verify cup/mouth relation; not just hand-near-face.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_19.jpg"
+  },
+  {
+    "question_id": "charades_1WWJZ__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": true,
+    "evidence": "Visible cup/glass contacts mouth in selected frame. Cup raised to mouth at2 in kitchen, then lowered.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_22.jpg"
+  },
+  {
+    "question_id": "charades_0R4UI__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": true,
+    "evidence": "Visible cup/glass contacts mouth in selected frame. Yellow cup touches mouth in frames0,1, then is extended. Later camera points down and person disappears.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_01.jpg"
+  },
+  {
+    "question_id": "charades_special_CU9RE__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": true,
+    "evidence": "Vessel visibly contacts mouth",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/special_sheets/015_CU9RE.jpg"
+  },
+  {
+    "question_id": "charades_special_2KMGY__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": true,
+    "evidence": "Vessel visibly contacts mouth",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/special_sheets/004_2KMGY.jpg"
+  },
+  {
+    "question_id": "charades_special_1KFLX__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": true,
+    "evidence": "Vessel visibly contacts mouth",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/special_sheets/003_1KFLX.jpg"
+  },
+  {
+    "question_id": "charades_special_8YFD1__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": true,
+    "evidence": "Vessel visibly contacts mouth",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/special_sheets/009_8YFD1.jpg"
+  },
+  {
+    "question_id": "charades_special_XDVAY__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": true,
+    "evidence": "Vessel visibly contacts mouth",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/special_sheets/054_XDVAY.jpg"
+  },
+  {
+    "question_id": "charades_special_LFDQF__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": true,
+    "evidence": "Vessel visibly contacts mouth",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/special_sheets/033_LFDQF.jpg"
+  },
+  {
+    "question_id": "charades_special_W292V__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": true,
+    "evidence": "Vessel visibly contacts mouth",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/special_sheets/051_W292V.jpg"
+  },
+  {
+    "question_id": "charades_special_ZG1EM__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": true,
+    "evidence": "Vessel visibly contacts mouth",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/special_sheets/056_ZG1EM.jpg"
+  },
+  {
+    "question_id": "coco2014_000000538163__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": false,
+    "evidence": "Visible mouth is separate from all drinking vessels/straws; direct mouth/object position review, not absence of an action label. Knife cutting cake at table.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_02.jpg"
+  },
+  {
+    "question_id": "coco2014_000000001180__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": false,
+    "evidence": "Visible mouth is separate from all drinking vessels/straws; direct mouth/object position review, not absence of an action label. Knife at cake surface, target looks down. Specific smile weak at sheet resolution.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_03.jpg"
+  },
+  {
+    "question_id": "coco2014_000000567877__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": false,
+    "evidence": "Visible mouth is separate from all drinking vessels/straws; direct mouth/object position review, not absence of an action label. Knife cuts birthday cake.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_04.jpg"
+  },
+  {
+    "question_id": "coco2014_000000389256__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": false,
+    "evidence": "Visible mouth is separate from all drinking vessels/straws; direct mouth/object position review, not absence of an action label. Birthday girl holds knife at cake and looks down smiling.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_05.jpg"
+  },
+  {
+    "question_id": "coco2014_000000092939__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": false,
+    "evidence": "Visible mouth is separate from all drinking vessels/straws; direct mouth/object position review, not absence of an action label. Wedding couple jointly hold cake knife.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_07.jpg"
+  },
+  {
+    "question_id": "coco2014_000000048332__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": false,
+    "evidence": "Visible mouth is separate from all drinking vessels/straws; direct mouth/object position review, not absence of an action label. Ceremonial cake knife held to cake by uniformed men.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_08.jpg"
+  },
+  {
+    "question_id": "coco2014_000000152202__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": false,
+    "evidence": "Visible mouth is separate from all drinking vessels/straws; direct mouth/object position review, not absence of an action label. Woman cuts cake.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_09.jpg"
+  },
+  {
+    "question_id": "coco2014_000000262686__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": false,
+    "evidence": "Visible mouth is separate from all drinking vessels/straws; direct mouth/object position review, not absence of an action label. Street fruit seller points downward at produce.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_03.jpg"
+  },
+  {
+    "question_id": "coco2014_000000370591__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": false,
+    "evidence": "Visible mouth is separate from all drinking vessels/straws; direct mouth/object position review, not absence of an action label. Uniformed men cut ceremonial cake.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_10.jpg"
+  },
+  {
+    "question_id": "coco2014_000000419974__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": false,
+    "evidence": "Visible mouth is separate from all drinking vessels/straws; direct mouth/object position review, not absence of an action label. Man carves meat with knife at table.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_11.jpg"
+  },
+  {
+    "question_id": "coco2014_000000465556__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": false,
+    "evidence": "Visible mouth is separate from all drinking vessels/straws; direct mouth/object position review, not absence of an action label. Man cuts food over plate; no bite at mouth.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_24.jpg"
+  },
+  {
+    "question_id": "coco2014_000000421955__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": false,
+    "evidence": "Visible mouth is separate from all drinking vessels/straws; direct mouth/object position review, not absence of an action label. Ceremonial cake-cutting men jointly hold knife, smiling.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_24.jpg"
+  },
+  {
+    "question_id": "coco2014_000000239857__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": false,
+    "evidence": "Visible mouth is separate from all drinking vessels/straws; direct mouth/object position review, not absence of an action label. Woman holds disc ready near waist; no release shown, exact throw should stay uncertain.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_24.jpg"
+  },
+  {
+    "question_id": "coco2014_000000442746__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": false,
+    "evidence": "Visible mouth is separate from all drinking vessels/straws; direct mouth/object position review, not absence of an action label. Woman holds disc extended in preparation, no release visible.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_13.jpg"
+  },
+  {
+    "question_id": "coco2014_000000489944__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": false,
+    "evidence": "Visible mouth is separate from all drinking vessels/straws; direct mouth/object position review, not absence of an action label. Woman holds two discs, one at chest and one to side; no disc release in frame.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_14.jpg"
+  },
+  {
+    "question_id": "coco2014_000000340508__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": false,
+    "evidence": "Visible mouth is separate from all drinking vessels/straws; direct mouth/object position review, not absence of an action label. Red-shirted player holds disc at side in preparatory throwing stance, no release visible.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_15.jpg"
+  },
+  {
+    "question_id": "coco2014_000000344878__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": false,
+    "evidence": "Visible mouth is separate from all drinking vessels/straws; direct mouth/object position review, not absence of an action label. Baseball batter holds bat behind shoulder in ready stance; not yet swinging/hitting.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_16.jpg"
+  },
+  {
+    "question_id": "coco2014_000000235278__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": false,
+    "evidence": "Visible mouth is separate from all drinking vessels/straws; direct mouth/object position review, not absence of an action label. Woman holds menu and looks across room laughing; not reading at instant.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_03.jpg"
+  },
+  {
+    "question_id": "coco2014_000000566651__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": false,
+    "evidence": "Visible mouth is separate from all drinking vessels/straws; direct mouth/object position review, not absence of an action label. Child holds racket across body in ready position as ball approaches; hit/contact not visible.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_22.jpg"
+  },
+  {
+    "question_id": "coco2014_000000485673__verified_pred_vessel_at_mouth",
+    "predicate": "vessel_at_mouth",
+    "expected": false,
+    "evidence": "Visible mouth is separate from all drinking vessels/straws; direct mouth/object position review, not absence of an action label. Batter extends bat in bunt/ready position as pitch approaches; precise contact uncertain.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_22.jpg"
+  },
+  {
+    "question_id": "coco2014_000000070258__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": true,
+    "evidence": "At least one visible hand is higher than the top of the head. Child reaches toward green disc still above hands; no successful catch observed.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_14.jpg"
+  },
+  {
+    "question_id": "coco2014_000000083172__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": true,
+    "evidence": "At least one visible hand is higher than the top of the head. Tennis serve preparation with ball-toss arm overhead and racket extended before strike. Exact hitting not visible.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_14.jpg"
+  },
+  {
+    "question_id": "coco2014_000000028676__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": true,
+    "evidence": "At least one visible hand is higher than the top of the head. Both feet airborne and hands reaching toward disc slightly above them; secure catch/hold not yet shown.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_15.jpg"
+  },
+  {
+    "question_id": "coco2014_000000289842__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": true,
+    "evidence": "At least one visible hand is higher than the top of the head. Tennis player tosses/prepares serve before racket strike; contact not shown.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_15.jpg"
+  },
+  {
+    "question_id": "coco2014_000000015846__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": true,
+    "evidence": "At least one visible hand is higher than the top of the head. Blue-shirted boy airborne reaching overhead; secure disc contact and running phase not visible.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_16.jpg"
+  },
+  {
+    "question_id": "coco2014_000000259097__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": true,
+    "evidence": "At least one visible hand is higher than the top of the head. Person reaches overhead for disc above hand; legs hidden in tall grass, no secure catch or airborne feet certified.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_21.jpg"
+  },
+  {
+    "question_id": "coco2014_000000346934__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": true,
+    "evidence": "At least one visible hand is higher than the top of the head. Woman tosses ball and prepares overhead serve; no racket contact yet.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_23.jpg"
+  },
+  {
+    "question_id": "coco2014_000000276055__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": true,
+    "evidence": "At least one visible hand is higher than the top of the head. Woman raises carrots and holds glass away from mouth.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_07.jpg"
+  },
+  {
+    "question_id": "charades_special_GOPZI__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": true,
+    "evidence": "At least one hand is above the top of the head; this says nothing about stretching intention",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/special_sheets/029_GOPZI.jpg"
+  },
+  {
+    "question_id": "charades_special_DJMZC__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": true,
+    "evidence": "At least one hand is above the top of the head; this says nothing about stretching intention",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/special_sheets/016_DJMZC.jpg"
+  },
+  {
+    "question_id": "charades_special_77KWE__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": true,
+    "evidence": "At least one hand is above the top of the head; this says nothing about stretching intention",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/special_sheets/008_77KWE.jpg"
+  },
+  {
+    "question_id": "charades_special_PUA7P__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": true,
+    "evidence": "At least one hand is above the top of the head; this says nothing about stretching intention",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/special_sheets/040_PUA7P.jpg"
+  },
+  {
+    "question_id": "charades_special_EG0VZ__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": true,
+    "evidence": "At least one hand is above the top of the head; this says nothing about stretching intention",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/special_sheets/019_EG0VZ.jpg"
+  },
+  {
+    "question_id": "charades_special_J84TZ__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": true,
+    "evidence": "At least one hand is above the top of the head; this says nothing about stretching intention",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/special_sheets/031_J84TZ.jpg"
+  },
+  {
+    "question_id": "charades_special_XDVAY__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": true,
+    "evidence": "At least one hand is above the top of the head; this says nothing about stretching intention",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/special_sheets/054_XDVAY.jpg"
+  },
+  {
+    "question_id": "charades_special_BRQBD__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": true,
+    "evidence": "At least one hand is above the top of the head; this says nothing about stretching intention",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/special_sheets/012_BRQBD.jpg"
+  },
+  {
+    "question_id": "coco2014_000000538163__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": false,
+    "evidence": "Both visible hands are below the top of the head (lateral arms or equipment at face/chest/waist/table); direct hand/head geometry, not missing action labels. Knife cutting cake at table.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_02.jpg"
+  },
+  {
+    "question_id": "coco2014_000000001180__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": false,
+    "evidence": "Both visible hands are below the top of the head (lateral arms or equipment at face/chest/waist/table); direct hand/head geometry, not missing action labels. Knife at cake surface, target looks down. Specific smile weak at sheet resolution.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_03.jpg"
+  },
+  {
+    "question_id": "coco2014_000000567877__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": false,
+    "evidence": "Both visible hands are below the top of the head (lateral arms or equipment at face/chest/waist/table); direct hand/head geometry, not missing action labels. Knife cuts birthday cake.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_04.jpg"
+  },
+  {
+    "question_id": "coco2014_000000389256__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": false,
+    "evidence": "Both visible hands are below the top of the head (lateral arms or equipment at face/chest/waist/table); direct hand/head geometry, not missing action labels. Birthday girl holds knife at cake and looks down smiling.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_05.jpg"
+  },
+  {
+    "question_id": "coco2014_000000092939__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": false,
+    "evidence": "Both visible hands are below the top of the head (lateral arms or equipment at face/chest/waist/table); direct hand/head geometry, not missing action labels. Wedding couple jointly hold cake knife.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_07.jpg"
+  },
+  {
+    "question_id": "coco2014_000000048332__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": false,
+    "evidence": "Both visible hands are below the top of the head (lateral arms or equipment at face/chest/waist/table); direct hand/head geometry, not missing action labels. Ceremonial cake knife held to cake by uniformed men.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_08.jpg"
+  },
+  {
+    "question_id": "coco2014_000000152202__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": false,
+    "evidence": "Both visible hands are below the top of the head (lateral arms or equipment at face/chest/waist/table); direct hand/head geometry, not missing action labels. Woman cuts cake.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_09.jpg"
+  },
+  {
+    "question_id": "coco2014_000000262686__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": false,
+    "evidence": "Both visible hands are below the top of the head (lateral arms or equipment at face/chest/waist/table); direct hand/head geometry, not missing action labels. Street fruit seller points downward at produce.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_03.jpg"
+  },
+  {
+    "question_id": "coco2014_000000370591__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": false,
+    "evidence": "Both visible hands are below the top of the head (lateral arms or equipment at face/chest/waist/table); direct hand/head geometry, not missing action labels. Uniformed men cut ceremonial cake.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_10.jpg"
+  },
+  {
+    "question_id": "coco2014_000000419974__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": false,
+    "evidence": "Both visible hands are below the top of the head (lateral arms or equipment at face/chest/waist/table); direct hand/head geometry, not missing action labels. Man carves meat with knife at table.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_11.jpg"
+  },
+  {
+    "question_id": "coco2014_000000465556__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": false,
+    "evidence": "Both visible hands are below the top of the head (lateral arms or equipment at face/chest/waist/table); direct hand/head geometry, not missing action labels. Man cuts food over plate; no bite at mouth.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_24.jpg"
+  },
+  {
+    "question_id": "coco2014_000000421955__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": false,
+    "evidence": "Both visible hands are below the top of the head (lateral arms or equipment at face/chest/waist/table); direct hand/head geometry, not missing action labels. Ceremonial cake-cutting men jointly hold knife, smiling.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_24.jpg"
+  },
+  {
+    "question_id": "coco2014_000000239857__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": false,
+    "evidence": "Both visible hands are below the top of the head (lateral arms or equipment at face/chest/waist/table); direct hand/head geometry, not missing action labels. Woman holds disc ready near waist; no release shown, exact throw should stay uncertain.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_24.jpg"
+  },
+  {
+    "question_id": "coco2014_000000442746__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": false,
+    "evidence": "Both visible hands are below the top of the head (lateral arms or equipment at face/chest/waist/table); direct hand/head geometry, not missing action labels. Woman holds disc extended in preparation, no release visible.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_13.jpg"
+  },
+  {
+    "question_id": "coco2014_000000489944__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": false,
+    "evidence": "Both visible hands are below the top of the head (lateral arms or equipment at face/chest/waist/table); direct hand/head geometry, not missing action labels. Woman holds two discs, one at chest and one to side; no disc release in frame.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_14.jpg"
+  },
+  {
+    "question_id": "coco2014_000000340508__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": false,
+    "evidence": "Both visible hands are below the top of the head (lateral arms or equipment at face/chest/waist/table); direct hand/head geometry, not missing action labels. Red-shirted player holds disc at side in preparatory throwing stance, no release visible.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_15.jpg"
+  },
+  {
+    "question_id": "coco2014_000000344878__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": false,
+    "evidence": "Both visible hands are below the top of the head (lateral arms or equipment at face/chest/waist/table); direct hand/head geometry, not missing action labels. Baseball batter holds bat behind shoulder in ready stance; not yet swinging/hitting.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_16.jpg"
+  },
+  {
+    "question_id": "coco2014_000000179584__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": false,
+    "evidence": "Both visible hands are below the top of the head (lateral arms or equipment at face/chest/waist/table); direct hand/head geometry, not missing action labels. Child holds blue disc beside body in preparation, not released.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_21.jpg"
+  },
+  {
+    "question_id": "coco2014_000000566651__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": false,
+    "evidence": "Both visible hands are below the top of the head (lateral arms or equipment at face/chest/waist/table); direct hand/head geometry, not missing action labels. Child holds racket across body in ready position as ball approaches; hit/contact not visible.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_22.jpg"
+  },
+  {
+    "question_id": "coco2014_000000485673__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": false,
+    "evidence": "Both visible hands are below the top of the head (lateral arms or equipment at face/chest/waist/table); direct hand/head geometry, not missing action labels. Batter extends bat in bunt/ready position as pitch approaches; precise contact uncertain.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_22.jpg"
+  },
+  {
+    "question_id": "coco2014_000000361140__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": false,
+    "evidence": "Both visible hands are below the top of the head (lateral arms or equipment at face/chest/waist/table); direct hand/head geometry, not missing action labels. Seated man reading newspaper; book category is broad source document label.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_07.jpg"
+  },
+  {
+    "question_id": "coco2014_000000235278__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": false,
+    "evidence": "Both visible hands are below the top of the head (lateral arms or equipment at face/chest/waist/table); direct hand/head geometry, not missing action labels. Woman holds menu and looks across room laughing; not reading at instant.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_03.jpg"
+  },
+  {
+    "question_id": "coco2014_000000186705__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": false,
+    "evidence": "Both visible hands are below the top of the head (lateral arms or equipment at face/chest/waist/table); direct hand/head geometry, not missing action labels. Glass/straw at mouth supports drinking.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_01.jpg"
+  },
+  {
+    "question_id": "coco2014_000000488756__verified_pred_hand_above_head",
+    "predicate": "hand_above_head",
+    "expected": false,
+    "evidence": "Both visible hands are below the top of the head (lateral arms or equipment at face/chest/waist/table); direct hand/head geometry, not missing action labels. Boy reaches toward incoming disc by pool; catch completion not shown. Multi-panel sequence composite should be tagged separately.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_13.jpg"
+  },
+  {
+    "question_id": "coco2014_000000509811__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": true,
+    "evidence": "Seated/reclining body or visible support on chair/couch is independently verified. Reading open page while seated in library.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_00.jpg"
+  },
+  {
+    "question_id": "coco2014_000000347390__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": true,
+    "evidence": "Seated/reclining body or visible support on chair/couch is independently verified. Looking down at object held in hands; keyboard interaction unclear.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_01.jpg"
+  },
+  {
+    "question_id": "coco2014_000000228350__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": true,
+    "evidence": "Seated/reclining body or visible support on chair/couch is independently verified. Seated diner with utensil near mouth.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_02.jpg"
+  },
+  {
+    "question_id": "coco2014_000000485483__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": true,
+    "evidence": "Seated/reclining body or visible support on chair/couch is independently verified. Tiny distant seated restaurant person, gaze not reliably visible.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_06.jpg"
+  },
+  {
+    "question_id": "coco2014_000000464831__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": true,
+    "evidence": "Seated/reclining body or visible support on chair/couch is independently verified. Man seated in conference, facing camera; current computer operation unclear.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_06.jpg"
+  },
+  {
+    "question_id": "coco2014_000000247259__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": true,
+    "evidence": "Seated/reclining body or visible support on chair/couch is independently verified. Person working with laptop at conference table.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_07.jpg"
+  },
+  {
+    "question_id": "coco2014_000000512830__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": true,
+    "evidence": "Seated/reclining body or visible support on chair/couch is independently verified. Seated soldier holds phone to ear inside airplane cabin; ride is contextual transport state.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_03.jpg"
+  },
+  {
+    "question_id": "coco2014_000000070744__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": true,
+    "evidence": "Seated/reclining body or visible support on chair/couch is independently verified. Seated photographer holds camera to face; other diners behind.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_16.jpg"
+  },
+  {
+    "question_id": "coco2014_000000106909__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": true,
+    "evidence": "Seated/reclining body or visible support on chair/couch is independently verified. Street diner has cup at mouth; sitting and drinking supported beyond source sit-only label.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_18.jpg"
+  },
+  {
+    "question_id": "coco2014_000000205344__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": true,
+    "evidence": "Seated/reclining body or visible support on chair/couch is independently verified. Reclining man looking down at open book.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_06.jpg"
+  },
+  {
+    "question_id": "coco2014_000000424247__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": true,
+    "evidence": "Seated/reclining body or visible support on chair/couch is independently verified. Target seen from behind, food-to-mouth action not visible.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_00.jpg"
+  },
+  {
+    "question_id": "coco2014_000000038336__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": true,
+    "evidence": "Seated/reclining body or visible support on chair/couch is independently verified. Seated at laptop in lecture room.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_01.jpg"
+  },
+  {
+    "question_id": "coco2014_000000116132__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": true,
+    "evidence": "Seated/reclining body or visible support on chair/couch is independently verified. Reclining classroom target; active keyboard use unclear.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_03.jpg"
+  },
+  {
+    "question_id": "coco2014_000000465404__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": true,
+    "evidence": "Seated/reclining body or visible support on chair/couch is independently verified. Child works on laptop keyboard.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_03.jpg"
+  },
+  {
+    "question_id": "coco2014_000000399570__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": true,
+    "evidence": "Seated/reclining body or visible support on chair/couch is independently verified. Diner has food/utensil near mouth.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_04.jpg"
+  },
+  {
+    "question_id": "coco2014_000000220607__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": true,
+    "evidence": "Seated/reclining body or visible support on chair/couch is independently verified. Person seated facing classroom/front.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_04.jpg"
+  },
+  {
+    "question_id": "coco2014_000000339177__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": true,
+    "evidence": "Seated/reclining body or visible support on chair/couch is independently verified. Seated at counter looking into laptop, hand supports chin.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_05.jpg"
+  },
+  {
+    "question_id": "coco2014_000000222468__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": true,
+    "evidence": "Seated/reclining body or visible support on chair/couch is independently verified. Seated library patron faces laptop.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_07.jpg"
+  },
+  {
+    "question_id": "coco2014_000000486846__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": true,
+    "evidence": "Seated/reclining body or visible support on chair/couch is independently verified. Seated diner supports chin/face with hand; parrot visible on chair/table nearby.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_08.jpg"
+  },
+  {
+    "question_id": "coco2014_000000486457__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": true,
+    "evidence": "Seated/reclining body or visible support on chair/couch is independently verified. Office person focused on desktop display.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_09.jpg"
+  },
+  {
+    "question_id": "coco2014_000000538163__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": false,
+    "evidence": "Upright support on legs is visible; no seat/recumbent support. Knife cutting cake at table.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_02.jpg"
+  },
+  {
+    "question_id": "coco2014_000000001180__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": false,
+    "evidence": "Upright support on legs is visible; no seat/recumbent support. Knife at cake surface, target looks down. Specific smile weak at sheet resolution.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_03.jpg"
+  },
+  {
+    "question_id": "coco2014_000000567877__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": false,
+    "evidence": "Upright support on legs is visible; no seat/recumbent support. Knife cuts birthday cake.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_04.jpg"
+  },
+  {
+    "question_id": "coco2014_000000498940__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": false,
+    "evidence": "Upright support on legs is visible; no seat/recumbent support. Raised kicking leg near ball; not clear running stride.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_11.jpg"
+  },
+  {
+    "question_id": "coco2014_000000092939__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": false,
+    "evidence": "Upright support on legs is visible; no seat/recumbent support. Wedding couple jointly hold cake knife.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_07.jpg"
+  },
+  {
+    "question_id": "coco2014_000000048332__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": false,
+    "evidence": "Upright support on legs is visible; no seat/recumbent support. Ceremonial cake knife held to cake by uniformed men.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_08.jpg"
+  },
+  {
+    "question_id": "coco2014_000000152202__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": false,
+    "evidence": "Upright support on legs is visible; no seat/recumbent support. Woman cuts cake.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_09.jpg"
+  },
+  {
+    "question_id": "coco2014_000000262686__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": false,
+    "evidence": "Upright support on legs is visible; no seat/recumbent support. Street fruit seller points downward at produce.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_03.jpg"
+  },
+  {
+    "question_id": "coco2014_000000370591__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": false,
+    "evidence": "Upright support on legs is visible; no seat/recumbent support. Uniformed men cut ceremonial cake.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_10.jpg"
+  },
+  {
+    "question_id": "coco2014_000000419974__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": false,
+    "evidence": "Upright support on legs is visible; no seat/recumbent support. Man carves meat with knife at table.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_11.jpg"
+  },
+  {
+    "question_id": "coco2014_000000465556__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": false,
+    "evidence": "Upright support on legs is visible; no seat/recumbent support. Man cuts food over plate; no bite at mouth.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_24.jpg"
+  },
+  {
+    "question_id": "coco2014_000000421955__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": false,
+    "evidence": "Upright support on legs is visible; no seat/recumbent support. Ceremonial cake-cutting men jointly hold knife, smiling.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_24.jpg"
+  },
+  {
+    "question_id": "coco2014_000000239857__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": false,
+    "evidence": "Upright support on legs is visible; no seat/recumbent support. Woman holds disc ready near waist; no release shown, exact throw should stay uncertain.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_last200_grid/sheet_24.jpg"
+  },
+  {
+    "question_id": "coco2014_000000442746__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": false,
+    "evidence": "Upright support on legs is visible; no seat/recumbent support. Woman holds disc extended in preparation, no release visible.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_13.jpg"
+  },
+  {
+    "question_id": "coco2014_000000489944__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": false,
+    "evidence": "Upright support on legs is visible; no seat/recumbent support. Woman holds two discs, one at chest and one to side; no disc release in frame.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_14.jpg"
+  },
+  {
+    "question_id": "coco2014_000000340508__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": false,
+    "evidence": "Upright support on legs is visible; no seat/recumbent support. Red-shirted player holds disc at side in preparatory throwing stance, no release visible.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_15.jpg"
+  },
+  {
+    "question_id": "coco2014_000000344878__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": false,
+    "evidence": "Upright support on legs is visible; no seat/recumbent support. Baseball batter holds bat behind shoulder in ready stance; not yet swinging/hitting.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_16.jpg"
+  },
+  {
+    "question_id": "coco2014_000000179584__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": false,
+    "evidence": "Upright support on legs is visible; no seat/recumbent support. Child holds blue disc beside body in preparation, not released.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_21.jpg"
+  },
+  {
+    "question_id": "coco2014_000000566651__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": false,
+    "evidence": "Upright support on legs is visible; no seat/recumbent support. Child holds racket across body in ready position as ball approaches; hit/contact not visible.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_22.jpg"
+  },
+  {
+    "question_id": "coco2014_000000485673__verified_pred_seated_or_reclining",
+    "predicate": "seated_or_reclining",
+    "expected": false,
+    "evidence": "Upright support on legs is visible; no seat/recumbent support. Batter extends bat in bunt/ready position as pitch approaches; precise contact uncertain.",
+    "source_visual_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_core_first200_grid/sheet_22.jpg"
+  }
+]

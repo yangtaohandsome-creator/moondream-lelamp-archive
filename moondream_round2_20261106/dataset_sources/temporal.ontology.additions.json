@@ -1,0 +1,205 @@
+{
+  "new_actions": {
+    "put_on_shoes": [
+      "putting on shoes",
+      "putting on his shoes",
+      "putting on her shoes",
+      "putting shoes on"
+    ],
+    "cook": [
+      "cooking",
+      "cooks",
+      "cooking food"
+    ],
+    "dance": [
+      "dancing",
+      "dances",
+      "dance"
+    ],
+    "flex_arms": [
+      "flexing arms",
+      "flexing his arms",
+      "flexing her arms",
+      "flexing muscles",
+      "flexing his biceps"
+    ],
+    "reach": [
+      "reaching",
+      "reaches",
+      "reaching for"
+    ],
+    "open_door": [
+      "opening a door",
+      "opening the door",
+      "opens the door",
+      "opens a door"
+    ],
+    "close_door": [
+      "closing a door",
+      "closing the door",
+      "closes a door",
+      "closes the door"
+    ],
+    "open_closet": [
+      "opening a closet",
+      "opening the closet",
+      "opening a wardrobe",
+      "opening the wardrobe"
+    ],
+    "put_on_glasses": [
+      "putting on glasses",
+      "putting on his glasses",
+      "putting on her glasses"
+    ],
+    "take_photo": [
+      "taking a photo",
+      "taking photos",
+      "taking pictures",
+      "taking a picture",
+      "photographing"
+    ],
+    "turn_on_light": [
+      "turning on a light",
+      "turning on the light",
+      "switching on the light"
+    ],
+    "turn_off_light": [
+      "turning off a light",
+      "turning off the light",
+      "switching off the light"
+    ],
+    "wipe_face": [
+      "wiping the face",
+      "wiping his face",
+      "wiping her face",
+      "wiping their face",
+      "drying his face",
+      "drying her face"
+    ],
+    "wipe_table": [
+      "wiping a table",
+      "wiping the table",
+      "cleaning the table"
+    ],
+    "wrap_blanket": [
+      "wrapping a blanket",
+      "wrapped in a blanket",
+      "wrapping himself in a blanket",
+      "wrapping herself in a blanket",
+      "pulling a blanket around"
+    ],
+    "vacuum": [
+      "vacuuming",
+      "using a vacuum",
+      "vacuuming the floor"
+    ],
+    "put_object_in_bag": [
+      "putting something in a bag",
+      "putting an object in a bag",
+      "putting a laptop in a bag",
+      "placing a laptop in a bag"
+    ],
+    "put_clothes_on_table": [
+      "putting clothes on a table",
+      "placing clothes on a table",
+      "putting a jacket on a table",
+      "placing a jacket on a table"
+    ],
+    "cough": [
+      "coughing",
+      "coughs",
+      "cough"
+    ],
+    "crouch": [
+      "crouching",
+      "crouches",
+      "crouched",
+      "squatting",
+      "squats"
+    ],
+    "raise_leg": [
+      "raising a leg",
+      "raising his leg",
+      "raising her leg",
+      "lifting one leg",
+      "leg raised"
+    ],
+    "yawn": [
+      "yawning",
+      "yawns",
+      "yawn"
+    ]
+  },
+  "normalization": {
+    "lie": "lay",
+    "recline": "lay",
+    "touch_face": "hand_near_face",
+    "hand_near_head": "touch_head",
+    "raise_arm": "raise_hand",
+    "raise_arms": "raise_hand",
+    "take_off_shoes": "remove_shoes",
+    "walk_upstairs": "climb_stairs",
+    "take_off_hoodie": "take_off_jacket",
+    "take_off_shirt": "undress",
+    "hold_phone": "hold",
+    "cover_mouth": "hand_near_face"
+  },
+  "alias_additions": {
+    "raise_hand": [
+      "raising a hand",
+      "raising one hand",
+      "raising his hand",
+      "raising her hand",
+      "hand raised",
+      "one arm raised",
+      "raising arms",
+      "raising both arms",
+      "arms raised",
+      "raising an arm",
+      "both arms raised",
+      "arms overhead",
+      "raising his arms",
+      "raising her arms",
+      "raise hand"
+    ],
+    "take_off_jacket": [
+      "taking off a jacket",
+      "taking off a coat",
+      "removing a jacket",
+      "removing a coat",
+      "taking off a hoodie",
+      "removing a hoodie",
+      "taking off an outer layer",
+      "removing an outer layer",
+      "take off jacket"
+    ],
+    "hand_near_face": [
+      "hand near face",
+      "hand near the face",
+      "hand near his face",
+      "hand near her face",
+      "hand to face",
+      "hands near face",
+      "covering the mouth",
+      "covering his mouth",
+      "covering her mouth",
+      "hand near eyes",
+      "hands near eyes",
+      "touching his face",
+      "touching her face",
+      "touching their face"
+    ],
+    "touch_head": [
+      "touching the head",
+      "touching his head",
+      "touching her head",
+      "scratching the head",
+      "scratching his head",
+      "scratching her head",
+      "hands behind head",
+      "hands behind the head",
+      "hand on head",
+      "touch head"
+    ]
+  }
+}

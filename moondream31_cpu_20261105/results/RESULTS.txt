@@ -1,0 +1,42 @@
+Moondream 3.1 原始检查点 CPU 实测结果
+
+已通过官方 SHA256 校验；使用原始 FP8/BF16 文件，无额外量化。
+运行方式：基于官方 PyTorch 源码的 CPU 参考适配，FP32 运算，6 线程。
+这是 CPU 移植结果，尚未与官方 GPU 运行做完整数值对齐。
+白狗照片输入：[378, 297]，首次编码 35.38 秒。
+峰值进程 RSS：14.37 GiB（包含内存映射的模型页）。
+以下任务耗时不含图片编码，同一张照片复用编码结果。
+
+caption
+输入：caption(short)
+输出："A white dog sits on a grassy lawn, facing left with its tongue out. Green vegetation is visible in the background."
+耗时：38.45 秒
+
+question_en
+输入：What animal is in the image, and what is it doing? Answer briefly.
+输出："A dog, white in color, is sitting on grass with its tongue out."
+耗时：25.59 秒
+
+question_zh
+输入：请用中文简短描述这张图片。
+输出："A white fluffy dog sits on grass with its tongue out. Behind it are green bushes."
+耗时：31.12 秒
+
+detect
+输入：dog
+输出：{"objects": [{"x_min": 0.10322165489196777, "y_min": 0.02962431311607361, "x_max": 0.9417002201080322, "y_max": 0.9391256868839264}]}
+耗时：8.75 秒
+
+chart_reasoning
+输入：How many more items are in the Blue bar than the Red bar? Give the difference.
+输出：{"reasoning": {"text": "Blue has 7 items and Red has 4. 7 - 4 = 3.", "grounding": []}, "answer": "3"}
+耗时：35.60 秒
+额外图片编码耗时：23.55 秒
+
+观察：照片描述与目标框符合画面；要求中文时仍返回英文。柱状图 7-4=3 回答正确。
+已结束演示进程，释放模型内存。
+可复用命令：
+/home/yangyue/LeLamp/experiments/moondream31_cpu_20261105/.venv/bin/python -u /home/yangyue/LeLamp/experiments/moondream31_cpu_20261105/infer_cpu.py --image /绝对路径/图片.jpg --question "请描述这张图片。"
+
+运行限制与来源：/home/yangyue/LeLamp/experiments/moondream31_cpu_20261105/RUN_INFO.txt
+完整机器可读结果：/home/yangyue/LeLamp/experiments/moondream31_cpu_20261105/results/demo_results.json

@@ -1,0 +1,84 @@
+{
+  "status": "ready",
+  "manifest_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/questions.predicates.proposed.jsonl",
+  "manifest_sha256": "f01cfbaa232d8abe0b5b4055e625ff1206129a3eeb5e9e3972076dba598314d3",
+  "validation": {
+    "ok": true,
+    "n_questions": 160,
+    "n_unique_scenes": 97,
+    "n_source_groups": 95,
+    "core_dev_scenes": 0,
+    "core_test_scenes": 0,
+    "audit_counts": {
+      "visual_verified": 160
+    },
+    "errors": [],
+    "warnings": [],
+    "manifest_sha256": "f01cfbaa232d8abe0b5b4055e625ff1206129a3eeb5e9e3972076dba598314d3",
+    "ontology_sha256": "933a50d24d41c7cb9fb26ff6f96607ff6be0e7c5830320dfe486f9c526fe8355"
+  },
+  "summary": {
+    "n_questions": 160,
+    "n_scenes": 97,
+    "n_source_groups": 95,
+    "counts": {
+      "hand_above_head": {
+        "dev": {
+          "True": 4,
+          "False": 9
+        },
+        "test": {
+          "True": 12,
+          "False": 15
+        }
+      },
+      "phone_against_ear": {
+        "dev": {
+          "True": 3,
+          "False": 7
+        },
+        "test": {
+          "True": 17,
+          "False": 13
+        }
+      },
+      "seated_or_reclining": {
+        "dev": {
+          "True": 10,
+          "False": 7
+        },
+        "test": {
+          "True": 10,
+          "False": 13
+        }
+      },
+      "vessel_at_mouth": {
+        "dev": {
+          "True": 4,
+          "False": 7
+        },
+        "test": {
+          "True": 16,
+          "False": 13
+        }
+      }
+    },
+    "manifest_sha256": "f01cfbaa232d8abe0b5b4055e625ff1206129a3eeb5e9e3972076dba598314d3",
+    "core_manifest_sha256": "647c0888018ec7806750df65a987d497172c794196cae56a5b3989dbb7abf683",
+    "warnings": [
+      "Hand-above-head has16 positive/24 negative after direct predicate-specific QA; do not equate generic raised/outstretched arm with hand above head.",
+      "Independent source grouping retained; repeated predicates/frames do not inflate source n.",
+      "Dev fine-class counts are small; report uncertainty and do not claim stable clinical or safety reliability."
+    ]
+  },
+  "visual_qa_at": "2026-11-09T02:05:10.270239+00:00",
+  "model_answers_consulted": false,
+  "core_frozen_modified": false,
+  "proof_artifacts": {
+    "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/predicate_review/seated_positive_proof_00.jpg": "eec1916136c76ebc5c468ae3c4c01d41926ccfbe5a43fb6377abe761498b3b04",
+    "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/predicate_review/seated_positive_proof_01.jpg": "3be31a15c6f3b06b1c5e1574c0b8d905b8994ad27db1699add7cdf31d4fa834e",
+    "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/predicate_review/overhead_positive_proof.jpg": "06e79a1f75c1f35f6e960fa1c34e372258f43a08c3d597aa703d3f545a4eb08e",
+    "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/predicate_review/negative_proof_00.jpg": "7d82410fd048f3f3866de2dd70c628c1d23f8715e43daf6b94e04a1659284428",
+    "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/predicate_review/negative_proof_01.jpg": "17a9da9e015be60f8ff41f74ef253de18471fc895cd2fad270f27518c0caf175"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "status": "frozen",
+  "at": 1794207455.2830684,
+  "manifest_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/cue_ablation.questions.jsonl",
+  "manifest_sha256": "60bd6e83390426f1a58515185e476804ec341333715c2bf9de2ce488adcbff8b",
+  "ontology_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/frozen/boundary.ontology.json",
+  "ontology_sha256": "3f21391acd8c602d2f298febc2fa69be786a9eb1bb9987c9b5b9037efb35261d",
+  "validation": {
+    "ok": true,
+    "n_questions": 320,
+    "n_unique_scenes": 80,
+    "n_source_groups": 80,
+    "core_dev_scenes": 0,
+    "core_test_scenes": 0,
+    "audit_counts": {
+      "visual_verified": 320
+    },
+    "errors": [],
+    "warnings": []
+  },
+  "source_boundary_manifest_sha256": "bad1d7eae21b9bf425a3abfd3897c0d16d2065003843beb04f77208526e6e1f2",
+  "n_source_scenes": 80,
+  "n_dev_sources": 16,
+  "n_test_sources": 64,
+  "conditions": [
+    "cue_marked",
+    "cue_unmarked"
+  ],
+  "probe_modes": [
+    "global",
+    "grounded"
+  ],
+  "max_tokens_by_probe": {
+    "global_action_phrases": 48,
+    "grounded_person_json": 192
+  },
+  "pixel_checks_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/cue_ablation.pixel_checks.json",
+  "pixel_checks_sha256": "03d6388bfefa1bfd6f04cfcc6e473aa48b6de18357c0e36ede47016a67f80463",
+  "generator_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/cue_ablation.py",
+  "generator_sha256": "0198766353b32902e3b8fe6e0cb7f5fd6d62f16d1cd2b6876605147b041068e4",
+  "user_authorization": "对于红框题目，应该也做一下取消红框的对比，看看没有红框模型还能不能认出来。",
+  "scheduled": "Before temporal main suite, under the same serial heavy.lock; no active worker restart",
+  "caveats": [
+    "80 paired sources, not320 independent images; same people/dev-test split as prior freeze",
+    "Global action mention cannot establish which person performed it",
+    "Grounded JSON separates schema compliance, selected-target IoU hit and action recall",
+    "Only selected known target is scored; no exhaustive all-person precision claim",
+    "Up to5 output people/192-token cap is a separate diagnostic, not the48-token main table",
+    "Model-free pixels/labels frozen before any supplement inference; prior freezes and results unchanged"
+  ]
+}

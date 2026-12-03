@@ -1,0 +1,355 @@
+{
+  "_id": "65e60cda4b2e0f45e49dc03d",
+  "id": "vikhyatk/moondream2",
+  "private": false,
+  "pipeline_tag": "image-text-to-text",
+  "library_name": "transformers",
+  "tags": [
+    "transformers",
+    "safetensors",
+    "gguf",
+    "moondream1",
+    "text-generation",
+    "image-text-to-text",
+    "custom_code",
+    "doi:10.57967/hf/6762",
+    "license:apache-2.0",
+    "eval-results",
+    "endpoints_compatible",
+    "region:us"
+  ],
+  "downloads": 2375191,
+  "likes": 1450,
+  "modelId": "vikhyatk/moondream2",
+  "author": "vikhyatk",
+  "sha": "797e1e4728e49ce676920e72e42cd0cb3948f504",
+  "lastModified": "2025-04-14T05:42:35.000Z",
+  "gated": false,
+  "disabled": false,
+  "widgetData": [
+    {
+      "text": "Hi, what can you help me with?"
+    },
+    {
+      "text": "What is 84 * 3 / 2?"
+    },
+    {
+      "text": "Tell me an interesting fact about the universe!"
+    },
+    {
+      "text": "Explain quantum computing in simple terms."
+    }
+  ],
+  "model-index": null,
+  "config": {
+    "architectures": [
+      "HfMoondream"
+    ],
+    "auto_map": {
+      "AutoConfig": "hf_moondream.HfConfig",
+      "AutoModelForCausalLM": "hf_moondream.HfMoondream"
+    },
+    "model_type": "moondream1",
+    "tokenizer_config": {
+      "bos_token": "<|endoftext|>",
+      "eos_token": "<|endoftext|>",
+      "unk_token": "<|endoftext|>"
+    }
+  },
+  "cardData": {
+    "license": "apache-2.0",
+    "pipeline_tag": "image-text-to-text"
+  },
+  "transformersInfo": {
+    "auto_model": "AutoModelForCausalLM",
+    "custom_class": "hf_moondream.HfMoondream",
+    "pipeline_tag": "text-generation"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "e007792f9bd0ac4e989fcbbce7de419c6001d0e6",
+      "size": 1649
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "6555b447716e5cb00ba08b55c49e002d4c0356c1",
+      "size": 2192
+    },
+    {
+      "rfilename": "added_tokens.json",
+      "blobId": "7debb4784a7d53328d4d021fc46314bec4af3833",
+      "size": 1080
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "e70e6f505def150af1ba48d1578dccadad8b2cf5",
+      "size": 276
+    },
+    {
+      "rfilename": "config.py",
+      "blobId": "fa4ae05c7d48f4c2361b5e6afdc0bfceedcd9cc0",
+      "size": 2484
+    },
+    {
+      "rfilename": "configuration_moondream.py",
+      "blobId": "4b1f9051605c296344c271b6d21c1e2e412a99e8",
+      "size": 3343
+    },
+    {
+      "rfilename": "fourier_features.py",
+      "blobId": "b93162eb8252d2d937a69f17971c76b8be87aedd",
+      "size": 558
+    },
+    {
+      "rfilename": "generation_config.json",
+      "blobId": "529f4671aff0ac82e201a14349eb86a1f75048e0",
+      "size": 69
+    },
+    {
+      "rfilename": "handler.py",
+      "blobId": "c8d1fb92080a3c9031dbd04e084eda50a1e0fbc5",
+      "size": 2101
+    },
+    {
+      "rfilename": "hf_moondream.py",
+      "blobId": "3732f8fdcddb4a29f0076c41f6dd429054fa93a6",
+      "size": 3963
+    },
+    {
+      "rfilename": "image_crops.py",
+      "blobId": "a095d52eb9b580fabbe685cb8019ce20199c7a7b",
+      "size": 7532
+    },
+    {
+      "rfilename": "layers.py",
+      "blobId": "4140c18fcaaa2468e437e7974eaa46100c221409",
+      "size": 1355
+    },
+    {
+      "rfilename": "merges.txt",
+      "blobId": "226b0752cac7789c48f0cb3ec53eda48b7be36cc",
+      "size": 456318
+    },
+    {
+      "rfilename": "model.safetensors",
+      "blobId": "a65993a9eb0ee396ca4d3e2628e29965f4114896",
+      "size": 3854538376,
+      "lfs": {
+        "sha256": "96dce588e4a319fde7af3c70fbf27e726f4850e22522d0fdc4b165d5e6003ad5",
+        "size": 3854538376,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "modeling_phi.py",
+      "blobId": "a4878a2253d32f2dcd950cde16ebedffb9644ae6",
+      "size": 63126
+    },
+    {
+      "rfilename": "moondream.py",
+      "blobId": "06660784c23a7314bea6b81cb85aad4e68e1f036",
+      "size": 26403
+    },
+    {
+      "rfilename": "moondream2-mmproj-f16.gguf",
+      "blobId": "499dcb4cf871ee615a69dbb57f8d785261ce3c76",
+      "size": 909777984,
+      "lfs": {
+        "sha256": "4cc1cb3660d87ff56432ebeb7884ad35d67c48c7b9f6b2856f305e39c38eed8f",
+        "size": 909777984,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "moondream2-text-model-f16.gguf",
+      "blobId": "4838e8d231ffe3c4470ba44ef15f77c96ce169cd",
+      "size": 2839534976,
+      "lfs": {
+        "sha256": "4e17e9107fb8781629b3c8ce177de57ffeae90fe14adcf7b99f0eef025889696",
+        "size": 2839534976,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "region.py",
+      "blobId": "f96ec84615625fc4e790d2f4bfe77b8b556f68c8",
+      "size": 3075
+    },
+    {
+      "rfilename": "region_model.py",
+      "blobId": "6ac7b4364eba1fdd1d3981e4669aed01a2b0cec4",
+      "size": 1331
+    },
+    {
+      "rfilename": "requirements.txt",
+      "blobId": "ed78945ccd526abc22bae8959164529e1827cf0c",
+      "size": 42
+    },
+    {
+      "rfilename": "rope.py",
+      "blobId": "737fa0805b07524adc8abf8b52ce529c48222947",
+      "size": 1573
+    },
+    {
+      "rfilename": "special_tokens_map.json",
+      "blobId": "0204ed10c186a4c7c68f55dff8f26087a45898d6",
+      "size": 99
+    },
+    {
+      "rfilename": "text.py",
+      "blobId": "de75fb5830089165ae6d9566879587dec2e9c0cf",
+      "size": 6199
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "blobId": "c1148447551675ea739c440ee3e247df9f354d8f",
+      "size": 2114924
+    },
+    {
+      "rfilename": "tokenizer_config.json",
+      "blobId": "5145e0895f2fe7f1ccb3eb9da69ec74ec9c680db",
+      "size": 7339
+    },
+    {
+      "rfilename": "utils.py",
+      "blobId": "a4627a1eb94097bbb1349cf7daf1852a481c46d8",
+      "size": 1415
+    },
+    {
+      "rfilename": "versions.txt",
+      "blobId": "e28ab2cc00fd19ae302e0782021c5f63793afe7c",
+      "size": 121
+    },
+    {
+      "rfilename": "vision.py",
+      "blobId": "1ae039e74dca49d6a91a34aa643d95a27d963f15",
+      "size": 5102
+    },
+    {
+      "rfilename": "vision_encoder.py",
+      "blobId": "98dd65a59581dac66a3601da9aadd1534f019006",
+      "size": 10214
+    },
+    {
+      "rfilename": "vocab.json",
+      "blobId": "84ef7fb594b5c0979e48bdeddb60a0adef33df0b",
+      "size": 798156
+    },
+    {
+      "rfilename": "weights.py",
+      "blobId": "79a615cb016070e8f7e13857c702cce94b18d1bc",
+      "size": 9709
+    }
+  ],
+  "spaces": [
+    "AlekseyCalvin/SLM_Bistro",
+    "vikhyatk/moondream1",
+    "sergiopaniego/vlm_object_understanding",
+    "fffiloni/soft-video-understanding",
+    "reach-vb/2025-ai-timeline",
+    "vikhyatk/contemplative-moondream",
+    "radames/Candle-Moondream-2",
+    "moondream/video-redaction",
+    "fffiloni/music-to-outfit",
+    "Csplk/moondream2-batch-processing",
+    "suayptalha/QwQ-32B-Preview-Vision",
+    "dwb2023/omniscience",
+    "BoltzmannEntropy/vlms",
+    "moondream/content-moderation",
+    "fffiloni/Image-to-Fragrance",
+    "build-small-hackathon/open-to-work-musical",
+    "emanforhelp/model-pulse",
+    "andito/moondream-05",
+    "ModularityAI/AskMoondream",
+    "neonwatty/meme_search",
+    "MrOvkill/moondream-2-multi-interrogation",
+    "dwb2023/model_explorer2",
+    "ItzRoBeerT/pigeon-avatar",
+    "akshit-g/SeeForMe-Live",
+    "makululinux/censor",
+    "ManishThota/Build",
+    "PeepDaSlan9/B2BMGMT_Candle-Moondream-2",
+    "dwb2023/model_explorer4",
+    "Ahmed007/Modarb-AI",
+    "yeshavyas27/moondream-finetuned-demo",
+    "John6666/moondream2-cpu",
+    "ParsaKhaz/promptable-content-moderation",
+    "amogneandualem/amogne-vlm-LLM",
+    "dhwaneet2319/oculus-vision-ai",
+    "kshitijthakkar/daggr-content-pipeline",
+    "kshitijthakkar/daggr-multimodal-pipeline",
+    "kshitijthakkar/daggr-ecommerce-pipeline",
+    "MariyaM552/Pine",
+    "akashsinghal/video-frames-to-text-llm",
+    "amfamf/Yemen-Medical-AI",
+    "ProfessorCEO/Kora-AI",
+    "build-small-hackathon/InsureChat",
+    "jkorstad/forge-visuals",
+    "build-small-hackathon/Indian-Banking-Email-Intelligence",
+    "mmrech/vlm_object_understanding",
+    "jkorstad/daggr-studio",
+    "Omnibus/moondream2",
+    "Kartik2503/ImageToText",
+    "fcole/moondream",
+    "Greatmonkey/image_to_text",
+    "stdgy/mdrm2",
+    "ChrisMofus/BestStoryTeller",
+    "dwb2023/moondream2",
+    "Ivana123/Bakalarska_Praca",
+    "d-delaurier/myAssistant_moondream_v2",
+    "emilios/moondream2",
+    "awacke1/Image-Text-to-Text-with-Moondream2",
+    "rdezwart/FoodIdentifier",
+    "muhtasham/agent",
+    "jbilcke-hf/ai-tube-model-moondream2",
+    "AkashMnd/moondream2",
+    "hypno-ai/moondream2",
+    "Ahmed007/modarb_API",
+    "Yakshaving/moondream2",
+    "jo2456654545/segment",
+    "jo2456654545/detection",
+    "lucy1118/storytelling-backup",
+    "AWeirdDev/moondream-inference",
+    "LukeJacob2023/moondream-webui",
+    "sajid1085/image-text-conv-first",
+    "0xmrmasry/Modarb-AI",
+    "pllara/vikhyatk-moondream2",
+    "Ledenav/vikhyatk-moondream2",
+    "Aleko514/vikhyatk-moondream2",
+    "mvgr/medadviser",
+    "volumetrader/Iris",
+    "akshit-g/SeeForMe-Life",
+    "akshit-g/SeeForMe-Video",
+    "akshit-g/SeeForMe-Image",
+    "eybro/Iris",
+    "lord-reso/scene-understanding",
+    "ParsaKhaz/redact-video-demo",
+    "MrCool552/Icicle",
+    "techdrizzdev/ui_model_eval",
+    "Jamari/promptable-content-moderation",
+    "munnae/moondreambc220",
+    "GF-John/moondream-pointer",
+    "Agents-MCP-Hackathon/moondream-pointer",
+    "nomri/Tadashi-TDS-TA",
+    "ObiJuanCodenobi/vlm_Object_tracking",
+    "sayantan47/Image-Captioner-using-Moondream-2",
+    "AU2003USD2024/ai-street-crossing-assistant",
+    "chalrie987/vision-moondream",
+    "ilyas02828/Object_Detection",
+    "Csplk/lanumba",
+    "jo2004/moondream",
+    "Prosper324/voltron-qwen-1",
+    "KarthiEz/gemmasign",
+    "gabotoxf/analizador-xiro",
+    "evanpetersen919/cv-location-classifier"
+  ],
+  "createdAt": "2024-03-04T18:03:06.000Z",
+  "safetensors": {
+    "parameters": {
+      "BF16": 1927237104
+    },
+    "total": 1927237104
+  },
+  "usedStorage": 129574926217
+}

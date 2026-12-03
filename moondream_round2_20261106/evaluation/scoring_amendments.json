@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-09T10:15:35.803088+08:00",
+  "model_outputs_consulted_for_rules": false,
+  "motivation": "Evaluator independently identified that a verified broad dress label should receive ancestor credit for put_on_jacket, without certifying jacket details. Root completed tests after agent usage limit.",
+  "version": "round2-evaluation-v2-hierarchy",
+  "raw_answers_or_frozen_inputs_modified": false,
+  "v1_code": "experiments/moondream_round2_20261106/evaluation/score.v1_before_hierarchy.py",
+  "v1_outputs": "experiments/moondream_round2_20261106/results/score_versions/v1",
+  "v2_code_sha256": "891144d3409b978d287374c9ae4323261730935076624b9ac0fe81b86f6a03a4",
+  "changes": [
+    "Only declared child-to-parent hierarchy expansion; never parent-to-child. Direct and implied labels plus unverified fine claims remain visible.",
+    "Binary task includes frozen expected/predicate metadata, enabling independent known-positive/negative metrics; runtime failures/abstentions never count as true negatives.",
+    "Independent core.errata.json sensitivity shown separately; immutable core primary unchanged."
+  ],
+  "validation": "35 tests passed, including geometry category derivation without changing the frozen manifest.",
+  "diagnostics_added_after_initial_output_review": "Unparsed non-abstention binary counts are reported separately after observing format deviations. No yes/no decision boundary or raw/frozen data was changed.",
+  "measurement_amendment": {
+    "frozen_inputs_changed": false,
+    "reason": "Boundary numeric transformed height/box were correct, but copied source categorical bins could place a12px shrunk person into the source24px bin. Derived analysis now recomputes bins from frozen numeric geometry and preserves original source bins.",
+    "model_answer_dependent": false
+  }
+}

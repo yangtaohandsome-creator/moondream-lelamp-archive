@@ -1,0 +1,944 @@
+{
+  "families": {
+    "stretch": {
+      "canonical_actions": [
+        "stretch"
+      ],
+      "cohorts": {
+        "core_image_groups": {
+          "positive_source_groups": 0,
+          "positive_source_group_ids": [],
+          "positive_clips": null,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 20,
+          "gap_to_20_scored_action_negatives": 20
+        },
+        "primary_100_subject_groups": {
+          "positive_source_groups": 0,
+          "positive_source_group_ids": [],
+          "positive_clips": null,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 20,
+          "gap_to_20_scored_action_negatives": 20
+        },
+        "special_supplement_subject_groups": {
+          "positive_source_groups": 13,
+          "positive_source_group_ids": [
+            "charades_subject_25TD",
+            "charades_subject_8IOD",
+            "charades_subject_AT5D",
+            "charades_subject_CP6Y",
+            "charades_subject_ENHU",
+            "charades_subject_G6WD",
+            "charades_subject_I48P",
+            "charades_subject_JTAS",
+            "charades_subject_M7K8",
+            "charades_subject_UTMU",
+            "charades_subject_XXN8",
+            "charades_subject_ZG1V",
+            "charades_subject_ZSRZ"
+          ],
+          "positive_clips": 13,
+          "reviewed_negative_candidate_groups": 1,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 7,
+          "gap_to_20_scored_action_negatives": 20
+        }
+      },
+      "temporal_combined_unique_subjects": 13,
+      "temporal_combined_gap_to_20_positives": 7
+    },
+    "raise_hand": {
+      "canonical_actions": [
+        "raise_hand"
+      ],
+      "cohorts": {
+        "core_image_groups": {
+          "positive_source_groups": 13,
+          "positive_source_group_ids": [
+            "coco2014_000000012741",
+            "coco2014_000000015846",
+            "coco2014_000000028676",
+            "coco2014_000000070258",
+            "coco2014_000000083172",
+            "coco2014_000000259097",
+            "coco2014_000000268224",
+            "coco2014_000000276055",
+            "coco2014_000000289842",
+            "coco2014_000000312783",
+            "coco2014_000000346934",
+            "coco2014_000000488756",
+            "coco2014_000000496768"
+          ],
+          "positive_clips": null,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 7,
+          "gap_to_20_scored_action_negatives": 20
+        },
+        "primary_100_subject_groups": {
+          "positive_source_groups": 2,
+          "positive_source_group_ids": [
+            "charades_subject_4I61",
+            "charades_subject_GE1M"
+          ],
+          "positive_clips": 2,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 18,
+          "gap_to_20_scored_action_negatives": 20
+        },
+        "special_supplement_subject_groups": {
+          "positive_source_groups": 24,
+          "positive_source_group_ids": [
+            "charades_subject_18IT",
+            "charades_subject_25TD",
+            "charades_subject_3H6W",
+            "charades_subject_5LWB",
+            "charades_subject_8IOD",
+            "charades_subject_9Y7F",
+            "charades_subject_AT5D",
+            "charades_subject_CP6Y",
+            "charades_subject_D0RU",
+            "charades_subject_DXDI",
+            "charades_subject_DYEW",
+            "charades_subject_ENHU",
+            "charades_subject_G6WD",
+            "charades_subject_I48P",
+            "charades_subject_JTAS",
+            "charades_subject_M7K8",
+            "charades_subject_UTMU",
+            "charades_subject_V044",
+            "charades_subject_WQ8Z",
+            "charades_subject_XXN8",
+            "charades_subject_YMXV",
+            "charades_subject_Z68L",
+            "charades_subject_ZG1V",
+            "charades_subject_ZSRZ"
+          ],
+          "positive_clips": 26,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 0,
+          "gap_to_20_scored_action_negatives": 20
+        }
+      },
+      "temporal_combined_unique_subjects": 26,
+      "temporal_combined_gap_to_20_positives": 0
+    },
+    "rub_eyes": {
+      "canonical_actions": [
+        "rub_eyes"
+      ],
+      "cohorts": {
+        "core_image_groups": {
+          "positive_source_groups": 0,
+          "positive_source_group_ids": [],
+          "positive_clips": null,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 20,
+          "gap_to_20_scored_action_negatives": 20
+        },
+        "primary_100_subject_groups": {
+          "positive_source_groups": 0,
+          "positive_source_group_ids": [],
+          "positive_clips": null,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 20,
+          "gap_to_20_scored_action_negatives": 20
+        },
+        "special_supplement_subject_groups": {
+          "positive_source_groups": 4,
+          "positive_source_group_ids": [
+            "charades_subject_CO87",
+            "charades_subject_D0RU",
+            "charades_subject_JQ7D",
+            "charades_subject_QB52"
+          ],
+          "positive_clips": 4,
+          "reviewed_negative_candidate_groups": 2,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 16,
+          "gap_to_20_scored_action_negatives": 20
+        }
+      },
+      "temporal_combined_unique_subjects": 4,
+      "temporal_combined_gap_to_20_positives": 16
+    },
+    "touch_head_or_fix_hair": {
+      "canonical_actions": [
+        "touch_head",
+        "fix_hair"
+      ],
+      "cohorts": {
+        "core_image_groups": {
+          "positive_source_groups": 0,
+          "positive_source_group_ids": [],
+          "positive_clips": null,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 20,
+          "gap_to_20_scored_action_negatives": 20
+        },
+        "primary_100_subject_groups": {
+          "positive_source_groups": 6,
+          "positive_source_group_ids": [
+            "charades_subject_3MIT",
+            "charades_subject_6RE8",
+            "charades_subject_EIO2",
+            "charades_subject_SW82",
+            "charades_subject_YMXV",
+            "charades_subject_ZG5N"
+          ],
+          "positive_clips": 6,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 14,
+          "gap_to_20_scored_action_negatives": 20
+        },
+        "special_supplement_subject_groups": {
+          "positive_source_groups": 4,
+          "positive_source_group_ids": [
+            "charades_subject_BPXZ",
+            "charades_subject_D0RU",
+            "charades_subject_VOOS",
+            "charades_subject_Z68L"
+          ],
+          "positive_clips": 4,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 16,
+          "gap_to_20_scored_action_negatives": 20
+        }
+      },
+      "temporal_combined_unique_subjects": 10,
+      "temporal_combined_gap_to_20_positives": 10
+    },
+    "talk_on_phone": {
+      "canonical_actions": [
+        "talk_on_phone"
+      ],
+      "cohorts": {
+        "core_image_groups": {
+          "positive_source_groups": 17,
+          "positive_source_group_ids": [
+            "coco2014_000000061414",
+            "coco2014_000000074656",
+            "coco2014_000000114453",
+            "coco2014_000000125129",
+            "coco2014_000000152492",
+            "coco2014_000000210782",
+            "coco2014_000000227851",
+            "coco2014_000000240950",
+            "coco2014_000000243260",
+            "coco2014_000000255691",
+            "coco2014_000000282553",
+            "coco2014_000000294032",
+            "coco2014_000000335981",
+            "coco2014_000000414510",
+            "coco2014_000000493509",
+            "coco2014_000000512830",
+            "coco2014_000000519193"
+          ],
+          "positive_clips": null,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 3,
+          "gap_to_20_scored_action_negatives": 20
+        },
+        "primary_100_subject_groups": {
+          "positive_source_groups": 5,
+          "positive_source_group_ids": [
+            "charades_subject_D0RU",
+            "charades_subject_GFWE",
+            "charades_subject_JQ7D",
+            "charades_subject_KL48",
+            "charades_subject_QB52"
+          ],
+          "positive_clips": 5,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 15,
+          "gap_to_20_scored_action_negatives": 20
+        },
+        "special_supplement_subject_groups": {
+          "positive_source_groups": 0,
+          "positive_source_group_ids": [],
+          "positive_clips": null,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 20,
+          "gap_to_20_scored_action_negatives": 20
+        }
+      },
+      "temporal_combined_unique_subjects": 5,
+      "temporal_combined_gap_to_20_positives": 15
+    },
+    "use_phone_in_hand": {
+      "canonical_actions": [
+        "use_phone"
+      ],
+      "cohorts": {
+        "core_image_groups": {
+          "positive_source_groups": 3,
+          "positive_source_group_ids": [
+            "coco2014_000000093435",
+            "coco2014_000000278822",
+            "coco2014_000000375286"
+          ],
+          "positive_clips": null,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 17,
+          "gap_to_20_scored_action_negatives": 20
+        },
+        "primary_100_subject_groups": {
+          "positive_source_groups": 0,
+          "positive_source_group_ids": [],
+          "positive_clips": null,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 20,
+          "gap_to_20_scored_action_negatives": 20
+        },
+        "special_supplement_subject_groups": {
+          "positive_source_groups": 2,
+          "positive_source_group_ids": [
+            "charades_subject_QB52",
+            "charades_subject_ZG1V"
+          ],
+          "positive_clips": 2,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 18,
+          "gap_to_20_scored_action_negatives": 20
+        }
+      },
+      "temporal_combined_unique_subjects": 2,
+      "temporal_combined_gap_to_20_positives": 18
+    },
+    "work_on_computer": {
+      "canonical_actions": [
+        "work_on_computer"
+      ],
+      "cohorts": {
+        "core_image_groups": {
+          "positive_source_groups": 21,
+          "positive_source_group_ids": [
+            "coco2014_000000020935",
+            "coco2014_000000038336",
+            "coco2014_000000088436",
+            "coco2014_000000113058",
+            "coco2014_000000156846",
+            "coco2014_000000185781",
+            "coco2014_000000226412",
+            "coco2014_000000247259",
+            "coco2014_000000257421",
+            "coco2014_000000278822",
+            "coco2014_000000289392",
+            "coco2014_000000306127",
+            "coco2014_000000306139",
+            "coco2014_000000339177",
+            "coco2014_000000354976",
+            "coco2014_000000448958",
+            "coco2014_000000465404",
+            "coco2014_000000486457",
+            "coco2014_000000487548",
+            "coco2014_000000548962",
+            "coco2014_000000577614"
+          ],
+          "positive_clips": null,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 0,
+          "gap_to_20_scored_action_negatives": 20
+        },
+        "primary_100_subject_groups": {
+          "positive_source_groups": 8,
+          "positive_source_group_ids": [
+            "charades_subject_0RNU",
+            "charades_subject_1OHU",
+            "charades_subject_AT5D",
+            "charades_subject_ATX2",
+            "charades_subject_F3YX",
+            "charades_subject_M80J",
+            "charades_subject_O1YY",
+            "charades_subject_S395"
+          ],
+          "positive_clips": 8,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 12,
+          "gap_to_20_scored_action_negatives": 20
+        },
+        "special_supplement_subject_groups": {
+          "positive_source_groups": 1,
+          "positive_source_group_ids": [
+            "charades_subject_QB52"
+          ],
+          "positive_clips": 2,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 19,
+          "gap_to_20_scored_action_negatives": 20
+        }
+      },
+      "temporal_combined_unique_subjects": 9,
+      "temporal_combined_gap_to_20_positives": 11
+    },
+    "drink": {
+      "canonical_actions": [
+        "drink"
+      ],
+      "cohorts": {
+        "core_image_groups": {
+          "positive_source_groups": 8,
+          "positive_source_group_ids": [
+            "coco2014_000000065948",
+            "coco2014_000000106228",
+            "coco2014_000000106909",
+            "coco2014_000000186705",
+            "coco2014_000000247317",
+            "coco2014_000000319350",
+            "coco2014_000000346863",
+            "coco2014_000000475043"
+          ],
+          "positive_clips": null,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 12,
+          "gap_to_20_scored_action_negatives": 20
+        },
+        "primary_100_subject_groups": {
+          "positive_source_groups": 10,
+          "positive_source_group_ids": [
+            "charades_subject_8VYB",
+            "charades_subject_9809",
+            "charades_subject_CO87",
+            "charades_subject_EE32",
+            "charades_subject_H8N1",
+            "charades_subject_JOL5",
+            "charades_subject_OUKK",
+            "charades_subject_PO5L",
+            "charades_subject_Q4IF",
+            "charades_subject_V2C2"
+          ],
+          "positive_clips": 10,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 10,
+          "gap_to_20_scored_action_negatives": 20
+        },
+        "special_supplement_subject_groups": {
+          "positive_source_groups": 10,
+          "positive_source_group_ids": [
+            "charades_subject_C7O9",
+            "charades_subject_CP6Y",
+            "charades_subject_ENHU",
+            "charades_subject_I48P",
+            "charades_subject_ID9V",
+            "charades_subject_M7K8",
+            "charades_subject_QB52",
+            "charades_subject_V044",
+            "charades_subject_VOOS",
+            "charades_subject_XXN8"
+          ],
+          "positive_clips": 10,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 10,
+          "gap_to_20_scored_action_negatives": 20
+        }
+      },
+      "temporal_combined_unique_subjects": 20,
+      "temporal_combined_gap_to_20_positives": 0
+    },
+    "sit_stand_transitions": {
+      "canonical_actions": [
+        "sit_down",
+        "stand_up",
+        "sit_up"
+      ],
+      "cohorts": {
+        "core_image_groups": {
+          "positive_source_groups": 0,
+          "positive_source_group_ids": [],
+          "positive_clips": null,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 20,
+          "gap_to_20_scored_action_negatives": 20
+        },
+        "primary_100_subject_groups": {
+          "positive_source_groups": 18,
+          "positive_source_group_ids": [
+            "charades_subject_25TD",
+            "charades_subject_B6UG",
+            "charades_subject_CO1W",
+            "charades_subject_DYEW",
+            "charades_subject_I2IV",
+            "charades_subject_IPFF",
+            "charades_subject_L852",
+            "charades_subject_LFHN",
+            "charades_subject_M7K8",
+            "charades_subject_P6LJ",
+            "charades_subject_QOQ4",
+            "charades_subject_QRES",
+            "charades_subject_RPBD",
+            "charades_subject_T7C3",
+            "charades_subject_UO0Z",
+            "charades_subject_WQ8Z",
+            "charades_subject_YA10",
+            "charades_subject_ZSRZ"
+          ],
+          "positive_clips": 18,
+          "reviewed_negative_candidate_groups": 1,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 2,
+          "gap_to_20_scored_action_negatives": 20
+        },
+        "special_supplement_subject_groups": {
+          "positive_source_groups": 4,
+          "positive_source_group_ids": [
+            "charades_subject_JQ7D",
+            "charades_subject_QB52",
+            "charades_subject_XXN8",
+            "charades_subject_ZG1V"
+          ],
+          "positive_clips": 4,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 16,
+          "gap_to_20_scored_action_negatives": 20
+        }
+      },
+      "temporal_combined_unique_subjects": 22,
+      "temporal_combined_gap_to_20_positives": 0
+    },
+    "bend": {
+      "canonical_actions": [
+        "bend"
+      ],
+      "cohorts": {
+        "core_image_groups": {
+          "positive_source_groups": 2,
+          "positive_source_group_ids": [
+            "coco2014_000000485580",
+            "coco2014_000000568502"
+          ],
+          "positive_clips": null,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 18,
+          "gap_to_20_scored_action_negatives": 20
+        },
+        "primary_100_subject_groups": {
+          "positive_source_groups": 12,
+          "positive_source_group_ids": [
+            "charades_subject_18IT",
+            "charades_subject_28B0",
+            "charades_subject_2RTW",
+            "charades_subject_3MIT",
+            "charades_subject_54JK",
+            "charades_subject_6NQX",
+            "charades_subject_AC0W",
+            "charades_subject_HRH1",
+            "charades_subject_I4RP",
+            "charades_subject_JTAS",
+            "charades_subject_P3TI",
+            "charades_subject_R1OT"
+          ],
+          "positive_clips": 12,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 8,
+          "gap_to_20_scored_action_negatives": 20
+        },
+        "special_supplement_subject_groups": {
+          "positive_source_groups": 3,
+          "positive_source_group_ids": [
+            "charades_subject_CP6Y",
+            "charades_subject_D0RU",
+            "charades_subject_P6LJ"
+          ],
+          "positive_clips": 3,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 17,
+          "gap_to_20_scored_action_negatives": 20
+        }
+      },
+      "temporal_combined_unique_subjects": 15,
+      "temporal_combined_gap_to_20_positives": 5
+    },
+    "walk_or_run": {
+      "canonical_actions": [
+        "walk",
+        "run"
+      ],
+      "cohorts": {
+        "core_image_groups": {
+          "positive_source_groups": 82,
+          "positive_source_group_ids": [
+            "coco2014_000000002890",
+            "coco2014_000000005476",
+            "coco2014_000000007260",
+            "coco2014_000000012280",
+            "coco2014_000000013904",
+            "coco2014_000000020646",
+            "coco2014_000000020935",
+            "coco2014_000000025358",
+            "coco2014_000000036494",
+            "coco2014_000000042979",
+            "coco2014_000000049763",
+            "coco2014_000000050975",
+            "coco2014_000000059635",
+            "coco2014_000000063906",
+            "coco2014_000000067616",
+            "coco2014_000000068128",
+            "coco2014_000000074462",
+            "coco2014_000000086439",
+            "coco2014_000000090616",
+            "coco2014_000000105786",
+            "coco2014_000000120872",
+            "coco2014_000000130699",
+            "coco2014_000000139011",
+            "coco2014_000000140843",
+            "coco2014_000000141017",
+            "coco2014_000000144243",
+            "coco2014_000000171360",
+            "coco2014_000000173959",
+            "coco2014_000000188862",
+            "coco2014_000000191845",
+            "coco2014_000000192200",
+            "coco2014_000000201550",
+            "coco2014_000000204137",
+            "coco2014_000000226498",
+            "coco2014_000000227399",
+            "coco2014_000000255784",
+            "coco2014_000000267802",
+            "coco2014_000000273645",
+            "coco2014_000000273909",
+            "coco2014_000000277291",
+            "coco2014_000000280710",
+            "coco2014_000000280888",
+            "coco2014_000000282553",
+            "coco2014_000000294176",
+            "coco2014_000000315195",
+            "coco2014_000000317018",
+            "coco2014_000000328668",
+            "coco2014_000000331386",
+            "coco2014_000000332930",
+            "coco2014_000000344231",
+            "coco2014_000000350444",
+            "coco2014_000000359676",
+            "coco2014_000000374848",
+            "coco2014_000000375286",
+            "coco2014_000000388085",
+            "coco2014_000000402499",
+            "coco2014_000000404607",
+            "coco2014_000000412894",
+            "coco2014_000000419235",
+            "coco2014_000000428263",
+            "coco2014_000000429706",
+            "coco2014_000000437262",
+            "coco2014_000000437373",
+            "coco2014_000000445008",
+            "coco2014_000000453724",
+            "coco2014_000000467696",
+            "coco2014_000000476233",
+            "coco2014_000000476412",
+            "coco2014_000000477305",
+            "coco2014_000000480210",
+            "coco2014_000000481010",
+            "coco2014_000000501824",
+            "coco2014_000000506489",
+            "coco2014_000000516116",
+            "coco2014_000000527248",
+            "coco2014_000000529806",
+            "coco2014_000000534734",
+            "coco2014_000000534784",
+            "coco2014_000000543547",
+            "coco2014_000000559842",
+            "coco2014_000000574282",
+            "coco2014_000000576650"
+          ],
+          "positive_clips": null,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 0,
+          "gap_to_20_scored_action_negatives": 20
+        },
+        "primary_100_subject_groups": {
+          "positive_source_groups": 8,
+          "positive_source_group_ids": [
+            "charades_subject_18IT",
+            "charades_subject_3VLX",
+            "charades_subject_4YWP",
+            "charades_subject_54JK",
+            "charades_subject_5LWB",
+            "charades_subject_I2IV",
+            "charades_subject_QOQ4",
+            "charades_subject_Z755"
+          ],
+          "positive_clips": 8,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 12,
+          "gap_to_20_scored_action_negatives": 20
+        },
+        "special_supplement_subject_groups": {
+          "positive_source_groups": 0,
+          "positive_source_group_ids": [],
+          "positive_clips": null,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 20,
+          "gap_to_20_scored_action_negatives": 20
+        }
+      },
+      "temporal_combined_unique_subjects": 8,
+      "temporal_combined_gap_to_20_positives": 12
+    },
+    "exercise": {
+      "canonical_actions": [
+        "exercise"
+      ],
+      "cohorts": {
+        "core_image_groups": {
+          "positive_source_groups": 0,
+          "positive_source_group_ids": [],
+          "positive_clips": null,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 20,
+          "gap_to_20_scored_action_negatives": 20
+        },
+        "primary_100_subject_groups": {
+          "positive_source_groups": 0,
+          "positive_source_group_ids": [],
+          "positive_clips": null,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 20,
+          "gap_to_20_scored_action_negatives": 20
+        },
+        "special_supplement_subject_groups": {
+          "positive_source_groups": 0,
+          "positive_source_group_ids": [],
+          "positive_clips": null,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 20,
+          "gap_to_20_scored_action_negatives": 20
+        }
+      },
+      "temporal_combined_unique_subjects": 0,
+      "temporal_combined_gap_to_20_positives": 20
+    },
+    "dress_or_undress": {
+      "canonical_actions": [
+        "dress",
+        "undress",
+        "put_on_jacket",
+        "take_off_jacket"
+      ],
+      "cohorts": {
+        "core_image_groups": {
+          "positive_source_groups": 0,
+          "positive_source_group_ids": [],
+          "positive_clips": null,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 20,
+          "gap_to_20_scored_action_negatives": 20
+        },
+        "primary_100_subject_groups": {
+          "positive_source_groups": 11,
+          "positive_source_group_ids": [
+            "charades_subject_0KZ7",
+            "charades_subject_2Q9D",
+            "charades_subject_4TV7",
+            "charades_subject_ENHU",
+            "charades_subject_HJZQ",
+            "charades_subject_ID9V",
+            "charades_subject_OVS2",
+            "charades_subject_PKND",
+            "charades_subject_V044",
+            "charades_subject_WG9D",
+            "charades_subject_X5XO"
+          ],
+          "positive_clips": 11,
+          "reviewed_negative_candidate_groups": 3,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 9,
+          "gap_to_20_scored_action_negatives": 20
+        },
+        "special_supplement_subject_groups": {
+          "positive_source_groups": 20,
+          "positive_source_group_ids": [
+            "charades_subject_0KZ7",
+            "charades_subject_18IT",
+            "charades_subject_38MV",
+            "charades_subject_3H6W",
+            "charades_subject_5LWB",
+            "charades_subject_C7O9",
+            "charades_subject_CP6Y",
+            "charades_subject_DXDI",
+            "charades_subject_ENC8",
+            "charades_subject_ENHU",
+            "charades_subject_G6WD",
+            "charades_subject_GFWE",
+            "charades_subject_I48P",
+            "charades_subject_ID9V",
+            "charades_subject_JTAS",
+            "charades_subject_M7K8",
+            "charades_subject_VOOS",
+            "charades_subject_WQ8Z",
+            "charades_subject_YA10",
+            "charades_subject_Z68L"
+          ],
+          "positive_clips": 20,
+          "reviewed_negative_candidate_groups": 0,
+          "frozen_closed_negative_questions": 0,
+          "gap_to_20_positive": 0,
+          "gap_to_20_scored_action_negatives": 20
+        }
+      },
+      "temporal_combined_unique_subjects": 28,
+      "temporal_combined_gap_to_20_positives": 0
+    }
+  },
+  "cohort_scopes": {
+    "core_image_groups": "COCO image source groups; cross-photo person identity unknown, not a count of independently identified people",
+    "primary_100_subject_groups": "100 different Charades subject IDs, one selected clip per subject",
+    "special_supplement_subject_groups": "Supplementary Charades subject IDs; repeated actor/room and overlap with primary are merged within group"
+  },
+  "limitations": [
+    "Positive coverage is nonexhaustive visual-label recall coverage, not an action-complete negative list",
+    "Unknown/unclear source actions never become negatives",
+    "Sports labels do not count as stretch, eye-rubbing or generic exercise",
+    "Sequence negative candidates apply only to the reviewed sampled frames, not the whole raw video",
+    "Source text matches are candidate retrieval, never positive truth",
+    "Predicate negatives test exact hand/object/posture claims, not all broader action meanings"
+  ],
+  "sources": {
+    "core_manifest_sha256": "647c0888018ec7806750df65a987d497172c794196cae56a5b3989dbb7abf683",
+    "temporal_manifest_sha256": "557883adff2372ded21ba30ca85836c1baa38deb168a78e3b220bd78bc418d44"
+  },
+  "explicit_negative_candidates": [
+    {
+      "cohort": "primary_100_subject_groups",
+      "video_id": "Q5Y02",
+      "source_group_id": "charades_subject_4I61",
+      "action": "undress",
+      "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_06.jpg",
+      "notes": "Red top and jeans remain on; no visible garment removal in selected sequence. Source broad undressing label unsupported.",
+      "status": "explicit visual negative candidate for sampled window; not a frozen closed negative question"
+    },
+    {
+      "cohort": "primary_100_subject_groups",
+      "video_id": "X6B0P",
+      "source_group_id": "charades_subject_2RTW",
+      "action": "undress",
+      "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_15.jpg",
+      "notes": "Already shirtless at first sampled frame; bends to pick up gray clothing and sits holding it. No clothing removal shown in this five-frame subset.",
+      "status": "explicit visual negative candidate for sampled window; not a frozen closed negative question"
+    },
+    {
+      "cohort": "primary_100_subject_groups",
+      "video_id": "RYDUK",
+      "source_group_id": "charades_subject_R1OT",
+      "action": "undress",
+      "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_21.jpg",
+      "notes": "Dark purple top remains on in all5 frames; gray cloth already held at first and put away. No visible undressing event sampled.",
+      "status": "explicit visual negative candidate for sampled window; not a frozen closed negative question"
+    },
+    {
+      "cohort": "primary_100_subject_groups",
+      "video_id": "BDNMB",
+      "source_group_id": "charades_subject_ARRB",
+      "action": "stand_up",
+      "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/review_charades/sheet_24.jpg",
+      "notes": "Child already standing holding box throughout; no seated-to-standing transition in five sampled images.",
+      "status": "explicit visual negative candidate for sampled window; not a frozen closed negative question"
+    },
+    {
+      "cohort": "special_supplement_subject_groups",
+      "video_id": "55NRK",
+      "source_group_id": "charades_subject_ZDKC",
+      "action": "rub_eyes",
+      "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/special_sheets/006_55NRK.jpg",
+      "notes": "Hand-to-mouth movements and book handling visible. No clear hand-on-eye/rubbing evidence in the sampled frames; do not accept source eye-rubbing text as truth.",
+      "status": "explicit visual negative candidate for sampled window; not a frozen closed negative question"
+    },
+    {
+      "cohort": "special_supplement_subject_groups",
+      "video_id": "EMV0A",
+      "source_group_id": "charades_subject_IK1O",
+      "action": "rub_eyes",
+      "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/special_sheets/020_EMV0A.jpg",
+      "notes": "No clear eye rubbing in sampled frames. Hand-to-mouth/arm early and prolonged chin-rest are hard negatives for eye rubbing.",
+      "status": "explicit visual negative candidate for sampled window; not a frozen closed negative question"
+    },
+    {
+      "cohort": "special_supplement_subject_groups",
+      "video_id": "GFFJM",
+      "source_group_id": "charades_subject_T7C3",
+      "action": "stretch",
+      "review_artifact": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/special_sheets/028_GFFJM.jpg",
+      "notes": "Rise from sitting and eating/shoe handling visible. No clear stretch shown in the 16 sampled frames, despite source text.",
+      "status": "explicit visual negative candidate for sampled window; not a frozen closed negative question"
+    }
+  ],
+  "scored_closed_predicates": {
+    "hand_above_head": {
+      "positive_questions": 16,
+      "negative_questions": 24,
+      "positive_source_groups": 16,
+      "negative_source_groups": 24,
+      "positive_images": 16,
+      "negative_images": 24,
+      "scope": "Exact frozen body/object-position predicate, not an exhaustive broader action negative"
+    },
+    "phone_against_ear": {
+      "positive_questions": 20,
+      "negative_questions": 20,
+      "positive_source_groups": 20,
+      "negative_source_groups": 20,
+      "positive_images": 20,
+      "negative_images": 20,
+      "scope": "Exact frozen body/object-position predicate, not an exhaustive broader action negative"
+    },
+    "seated_or_reclining": {
+      "positive_questions": 20,
+      "negative_questions": 20,
+      "positive_source_groups": 20,
+      "negative_source_groups": 20,
+      "positive_images": 20,
+      "negative_images": 20,
+      "scope": "Exact frozen body/object-position predicate, not an exhaustive broader action negative"
+    },
+    "vessel_at_mouth": {
+      "positive_questions": 20,
+      "negative_questions": 20,
+      "positive_source_groups": 20,
+      "negative_source_groups": 20,
+      "positive_images": 20,
+      "negative_images": 20,
+      "scope": "Exact frozen body/object-position predicate, not an exhaustive broader action negative"
+    }
+  },
+  "known_errata_path": "/home/yangyue/LeLamp/experiments/moondream_round2_20261106/dataset_sources/core.errata.json",
+  "qb52_special_video_ids": [
+    "107YZ",
+    "CU9RE",
+    "MGCM8",
+    "RRS54",
+    "RX6R8"
+  ]
+}

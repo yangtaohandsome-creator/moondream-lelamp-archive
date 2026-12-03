@@ -1,0 +1,4 @@
+{"config_id": "md2_apr_qat4_cuda", "phase": "smoke", "exit_code": 0, "at": 1794008520.4204473}
+{"config_id": "md2_apr_ptq4_cuda", "phase": "smoke", "exit_code": 0, "at": 1794008527.6435769}
+{"config_id": "md31_q4_cpu", "phase": "smoke", "exit_code": 0, "at": 1794008557.11642}
+{"config_id": "md31_q6_cpu", "phase": "smoke", "exit_code": 0, "at": 1794008591.1912222}

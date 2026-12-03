@@ -1,0 +1,18 @@
+
+This GDB supports auto-downloading debuginfo from the following URLs:
+  <https://debuginfod.ubuntu.com>
+Enable debuginfod for this session? (y or [n]) [answered N; input not from terminal]
+Debuginfod has been disabled.
+To make this setting permanent, add 'set debuginfod enabled off' to .gdbinit.
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+0x0000717f70b108d7 in __GI___wait4 (pid=266488, stat_loc=0x0, options=0, usage=0x0) at ../sysdeps/unix/sysv/linux/wait4.c:30
+#0  0x0000717f70b108d7 in __GI___wait4 (pid=266488, stat_loc=0x0, options=0, usage=0x0) at ../sysdeps/unix/sysv/linux/wait4.c:30
+30	in ../sysdeps/unix/sysv/linux/wait4.c
+#1  0x0000575e5018f7b3 in ggml_print_backtrace ()
+#2  0x0000575e5018f957 in ggml_abort ()
+#3  0x0000575e501b483d in ggml_backend_cpu_buffer_from_ptr ()
+#4  0x0000575e4fea5d3f in VisionModel::load(char const*, ggml_backend*) ()
+#5  0x0000575e4fe9be13 in (anonymous namespace)::MoondreamModel::load(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, vqa::LoadOptions const&) ()
+#6  0x0000575e4fe103cc in main ()
+[Inferior 1 (process 266487) detached]

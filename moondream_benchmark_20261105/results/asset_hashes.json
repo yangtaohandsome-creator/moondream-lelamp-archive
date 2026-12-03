@@ -1,0 +1,158 @@
+{
+  "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md05/moondream-0_5b-int4.mf.gz": {
+    "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md05/moondream-0_5b-int4.mf.gz",
+    "size": 442376060,
+    "mtime_ns": 1793881017938419200,
+    "sha256": "56cb6c2b5ff43ec065cad89da8007224d37b1b10d053ff6d958f97baa195c129"
+  },
+  "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md05/moondream-0_5b-int8.mf.gz": {
+    "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md05/moondream-0_5b-int8.mf.gz",
+    "size": 621619051,
+    "mtime_ns": 1793881194397767400,
+    "sha256": "355c534d5f71fff8524dfeb41ba65f7d07948f910f754de4df242d0037d8be4a"
+  },
+  "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_apr/model.safetensors": {
+    "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_apr/model.safetensors",
+    "size": 3854538376,
+    "mtime_ns": 1793880727617885600,
+    "sha256": "96dce588e4a319fde7af3c70fbf27e726f4850e22522d0fdc4b165d5e6003ad5"
+  },
+  "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_apr_qat4/model.safetensors": {
+    "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_apr_qat4/model.safetensors",
+    "size": 2032380848,
+    "mtime_ns": 1793881205021711200,
+    "sha256": "b839cdbd6716eef6242536929c05243d58af49929a12c198d3913caa05c7c3ee"
+  },
+  "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_jun/model.safetensors": {
+    "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_jun/model.safetensors",
+    "size": 3854538968,
+    "mtime_ns": 1793881764141027600,
+    "sha256": "70a7d94c0c8349eb58ed2d9e636ef2d0916960f321ecabeac6354b8ba3d7403f"
+  },
+  "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_apr_ptq/md2_apr_ptq4_cuda.pt": {
+    "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_apr_ptq/md2_apr_ptq4_cuda.pt",
+    "size": 908477331,
+    "mtime_ns": 1793883125832233500,
+    "sha256": "6b6d822cf272576510fbf9a841822245eac582e7882385654468f6b855a572a0"
+  },
+  "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_apr_ptq/vision_region_f16.safetensors": {
+    "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_apr_ptq/vision_region_f16.safetensors",
+    "size": 1017970128,
+    "mtime_ns": 1793883958193628400,
+    "sha256": "e7086b76160609533aa3096728c1d2ae3d8341834599b34fa3b730aa5b85cca4"
+  },
+  "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_apr_ptq/md2_apr_ptq8_cuda.pt": {
+    "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_apr_ptq/md2_apr_ptq8_cuda.pt",
+    "size": 1524855379,
+    "mtime_ns": 1793883258131487000,
+    "sha256": "01387eadf73bd5cd4d4dfff95f9f7c061875f0e0cb458cd4e0373c4fb9b2b2b0"
+  },
+  "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_gguf/moondream2-text-model-f16_ct-vicuna.gguf": {
+    "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_gguf/moondream2-text-model-f16_ct-vicuna.gguf",
+    "size": 2839535072,
+    "mtime_ns": 1793882335582567400,
+    "sha256": "925bcb666baf69ed747e26121af287b16ae7764483be9548b1382f29783689a5"
+  },
+  "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_gguf/moondream2-mmproj-f16-20250414.gguf": {
+    "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_gguf/moondream2-mmproj-f16-20250414.gguf",
+    "size": 909777984,
+    "mtime_ns": 1793881946197473400,
+    "sha256": "4cc1cb3660d87ff56432ebeb7884ad35d67c48c7b9f6b2856f305e39c38eed8f"
+  },
+  "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_gguf/moondream2-text-q8_0.gguf": {
+    "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_gguf/moondream2-text-q8_0.gguf",
+    "size": 1510465024,
+    "mtime_ns": 1793882678984260500,
+    "sha256": "aab7cae14bfb01e28fdc840dea0b8ab55285bed045876bf412836e97d4a2bea0"
+  },
+  "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_gguf/moondream2-text-q4_k_m.gguf": {
+    "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_gguf/moondream2-text-q4_k_m.gguf",
+    "size": 919494144,
+    "mtime_ns": 1793882694566370700,
+    "sha256": "6b04b0516b8e2687f1b17e7c26a07c4a7ff2a9707b5dd6b43c7c7bb2c9e0aa9d"
+  },
+  "/media/yangyue/新加卷/moondream31_cpu_20261105/model/model.safetensors": {
+    "path": "/media/yangyue/新加卷/moondream31_cpu_20261105/model/model.safetensors",
+    "size": 10505269576,
+    "mtime_ns": 1793867364286134400,
+    "sha256": "26dde16af961d3a486c7b86b9a34fc8487be7917f7e62324b751400ef4d391b4"
+  },
+  "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md31_gguf/moondream3.1-q8_0.gguf": {
+    "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md31_gguf/moondream3.1-q8_0.gguf",
+    "size": 10074475520,
+    "mtime_ns": 1793880373308540600,
+    "sha256": "1d100a468a457eb26b6a6f63dfd2748386a414f706c247f168226dd9d120edd7"
+  },
+  "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md31_gguf/moondream3.1-vision.gguf": {
+    "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md31_gguf/moondream3.1-vision.gguf",
+    "size": 898671520,
+    "mtime_ns": 1793880401234235900,
+    "sha256": "68c958e028e9c9f25ca4cf227b88a27fd395d813dc74cb9325d90f38517ad706"
+  },
+  "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md31_gguf/moondream3.1-region.gguf": {
+    "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md31_gguf/moondream3.1-region.gguf",
+    "size": 31505856,
+    "mtime_ns": 1793880401466241400,
+    "sha256": "0c89c401be64a945f1bf9b653f33fbc3f5fdf2d29f720be699f47e05dbe02f6c"
+  },
+  "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md31_gguf/moondream3.1-q6k.gguf": {
+    "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md31_gguf/moondream3.1-q6k.gguf",
+    "size": 8124124160,
+    "mtime_ns": 1793880806103280900,
+    "sha256": "75b49e05fec050d61bd77f6f791842bb520fca5e741db9038c4df64f40d10176"
+  },
+  "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md31_gguf/moondream3.1-q4k.gguf": {
+    "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md31_gguf/moondream3.1-q4k.gguf",
+    "size": 6047943680,
+    "mtime_ns": 1793880924733504600,
+    "sha256": "98c21de41c4800e25163201d6b05ff60dc6849c9a04d57041ac1d43e1638651a"
+  },
+  "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_apr_ptq/md2_apr_ptq4_cpu.pt": {
+    "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_apr_ptq/md2_apr_ptq4_cpu.pt",
+    "size": 1160404179,
+    "mtime_ns": 1793882829130174100,
+    "sha256": "1a058df2fab1463f5b2f8e33afaf0798fa622b7dc6c652cf0c998eba5241a9bb"
+  },
+  "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_apr_ptq/md2_apr_ptq8_cpu.pt": {
+    "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_apr_ptq/md2_apr_ptq8_cpu.pt",
+    "size": 1736744723,
+    "mtime_ns": 1793883140314266600,
+    "sha256": "28e01c6174fef53e24ec05e6889d9196bb733f897b0bab2920fe76934d3b4409"
+  },
+  "/media/yangyue/新加卷/moondream31_cpu_20261105/model/tokenizer.json": {
+    "path": "/media/yangyue/新加卷/moondream31_cpu_20261105/model/tokenizer.json",
+    "size": 3694206,
+    "mtime_ns": 1793866217047292200,
+    "sha256": "0512fdcac4a5f9e7746cbefce4a468dc93bf0f93f11e701b84f8b31bff199e9c"
+  },
+  "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_apr_qat4/tokenizer.json": {
+    "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/models/md2_apr_qat4/tokenizer.json",
+    "size": 2114924,
+    "mtime_ns": 1793880846922404700,
+    "sha256": "337da36be7a71a6e88aa9148967a7bc8736f4b47c7de8e19ba92b89e80734cfc"
+  },
+  "/media/yangyue/新加卷/moondream_benchmark_20261105/sources/SkyVision.cpp/build-cpu/vqa-cli": {
+    "path": "/media/yangyue/新加卷/moondream_benchmark_20261105/sources/SkyVision.cpp/build-cpu/vqa-cli",
+    "size": 5561808,
+    "mtime_ns": 1793884175081486700,
+    "sha256": "fd6014f12c311fe01a2809836d08e77fb11eadff4b8bcb6aca823292cce99540"
+  },
+  "/media/yangyue/新加卷/LeLamp-model-lab/d2-gemma-prompt-20261030/cuda/llama-b11756/llama-server": {
+    "path": "/media/yangyue/新加卷/LeLamp-model-lab/d2-gemma-prompt-20261030/cuda/llama-b11756/llama-server",
+    "size": 17888,
+    "mtime_ns": 1792501214000000000,
+    "sha256": "462ea7f6a2e2266ac4e2356dfa367453b2f4632fc382b8180c7a5f41227df5c6"
+  },
+  "/media/yangyue/新加卷/LeLamp-model-lab/d2-gemma-prompt-20261030/cuda/llama-b11756/llama-quantize": {
+    "path": "/media/yangyue/新加卷/LeLamp-model-lab/d2-gemma-prompt-20261030/cuda/llama-b11756/llama-quantize",
+    "size": 17888,
+    "mtime_ns": 1792501211000000000,
+    "sha256": "1ce0c8b6123ee7b55bc265f1f05ebc9482e4e03b0ea743f24d1724d83b0e9f16"
+  },
+  "/media/yangyue/新加卷/LeLamp-model-lab/d2-gemma-prompt-20261030/cuda/llama-b11756/libggml-base.so": {
+    "path": "/media/yangyue/新加卷/LeLamp-model-lab/d2-gemma-prompt-20261030/cuda/llama-b11756/libggml-base.so",
+    "size": 930344,
+    "mtime_ns": 1792501202000000000,
+    "sha256": "e721c7e5b490d115bc73ffee6b7f586a2a058323b1a5d3cbefb69a8bf2b204a0"
+  }
+}

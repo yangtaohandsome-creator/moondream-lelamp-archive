@@ -1,0 +1,41 @@
+{
+  "at": 1794367376.1045375,
+  "reason": "User explicitly narrowed work: finish cue comparison, run small temporal feasibility pilot, then stop awaiting requested analysis. Full temporal, box optimization and automatic report/analysis deferred.",
+  "pilot_sources": [
+    "49QXY",
+    "95HQC",
+    "LU3SU",
+    "EDXBD",
+    "ITJIY"
+  ],
+  "pilot_sources_all_development": true,
+  "n_independent_clips": 5,
+  "questions_per_model": 30,
+  "n_configs": 7,
+  "n_expected_pilot_answers": 210,
+  "conditions": [
+    "forward",
+    "reverse",
+    "repeat_first",
+    "repeat_last",
+    "single_first",
+    "single_last"
+  ],
+  "model_selection": "Four validated fast2B CUDA configurations, original April/June2B CPU,9BQ4CPU reference. No0.5B None-only route, no very slow original9BCPU or redundant9BQ6/Q8 pilot.",
+  "no_five_frame_action_union": true,
+  "no_native_video_claim": true,
+  "no_quality_analysis_or_auto_expansion": true,
+  "controller_pid": 17986,
+  "old_controller_replaced_after_cooperative_pause": true,
+  "fingerprints": {
+    "pipeline.py": "cf368180eb18f0ecd508c80414a228e5f75642def9f68141a54554a18e2355a9",
+    "runner.py": "5fb8b57694349142766ff2955e65dadf25c2d7412d1291bc9bc54aa2dd9f6401",
+    "temporal_pilot.py": "b90fdd145b6d1d9352236b2a304cfa66ad7202c286d1106d1655c660818d543c",
+    "progress_terminal.py": "97712491e08ce06379642faa99379358256fe1d6bbd817daa642b3ed531479da",
+    "box_runtime/benchmark_box.py": "f194b44a699a7052cbef654e38517d17137ad5c82d08be860d508c355e0a1b41",
+    "run_scope.json": "0b1634985c8f44017f822681e435168d8ef7b12a99628fe86f1c4edc8e4fc896",
+    "frozen/temporal_pilot.questions.jsonl": "b833d91684cb9038ce98498610ccbbcf9971aeb5b5c3ab70ca97d77e4d418607",
+    "frozen/temporal_pilot.freeze.json": "cf94225fa9d7187fd9e8e7f642763fc8bea9610bd58fff01227efe864827dc91"
+  },
+  "deferred_box_protocol_note": "Box controller gained explicit user-scope guard; pre-execution protocol hash will need audited refresh if user later reauthorizes box jobs. No box jobs started."
+}

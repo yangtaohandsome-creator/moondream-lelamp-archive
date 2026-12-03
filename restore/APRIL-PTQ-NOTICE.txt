@@ -1,0 +1,5 @@
+April Moondream2 derivative weights
+Upstream model and notices: https://huggingface.co/moondream/moondream-2b-2025-04-14/tree/4cc8251f75e40c392c7a612df374edff4aa6b7de
+Upstream license: Apache-2.0. See APACHE-2.0.txt in this directory.
+Modifications: exported text-only PTQ using torchao, with platform-specific CPU and CUDA packing. Vision and region components are preserved in their separate floating-point export. This is a local benchmark export, not an official Moondream release.
+The manifest and REPRODUCE.txt retain hashes, exact revisions and quantization scope.

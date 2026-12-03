@@ -1,0 +1,118 @@
+diff --git a/src/cli/mcp_server.cpp b/src/cli/mcp_server.cpp
+index 5416c0f..d774eea 100644
+--- a/src/cli/mcp_server.cpp
++++ b/src/cli/mcp_server.cpp
+@@ -245,6 +245,7 @@ vqa::Model * ensure_model(const vqa::ModelEntry & e, const vqa::json::Value & a,
+ std::string run_ask(vqa::Model * m, const vqa::MediaInput & media, const std::string & prompt,
+                     const std::string & mode, const vqa::json::Value & a, std::string & err,
+                     int default_max_tokens = 256) {
++    setenv("MD_BENCH_FRESH", a.flag("bench_fresh", false) ? "1" : "0", 1);
+     vqa::GenParams gp;
+     gp.max_tokens = a.integer("max_tokens", default_max_tokens);
+     if (gp.max_tokens <= 0) gp.max_tokens = default_max_tokens;
+@@ -462,6 +463,7 @@ bool tool_ask_image(const vqa::json::Value & a, std::string & out, std::string &
+     vqa::Model * m = ensure_model(*e, a, err);
+     if (!m) return false;
+     if (!m->caps().image) { err = "backend '" + e->arch + "' does not take image input"; return false; }
++    setenv("MD_BENCH_FRESH", a.flag("bench_fresh", false) ? "1" : "0", 1);
+     out = run_ask(m, media, question, a.str("mode"), a, err);   // mode: "" | ask-think | caption ...
+     return err.empty();
+ }
+diff --git a/src/models/moondream/moondream.cpp b/src/models/moondream/moondream.cpp
+index e36740b..f2b26e0 100644
+--- a/src/models/moondream/moondream.cpp
++++ b/src/models/moondream/moondream.cpp
+@@ -153,7 +153,7 @@ bool Model::load(const char * path, ggml_backend_t backend) {
+             if (t->type == GGML_TYPE_F32 || ggml_nbytes(t) > (8u << 20)) continue;
+             total += ggml_nelements(t) * sizeof(float);
+         }
+-        f32data = malloc(total);
++        f32data = aligned_alloc(64, (total + 63) & ~size_t(63)); // benchmark: ggml CPU buffer alignment
+         f32_total = total;
+         size_t off = 0;
+         for (auto t = ggml_get_first_tensor(wctx); t; t = ggml_get_next_tensor(wctx, t)) {
+diff --git a/src/models/moondream/moondream_skills.inc b/src/models/moondream/moondream_skills.inc
+index 7e2c0d8..bd4f7cc 100644
+--- a/src/models/moondream/moondream_skills.inc
++++ b/src/models/moondream/moondream_skills.inc
+@@ -34,10 +34,12 @@
+ // image → [bos;729] embedding prefix → prefill (bidirectional) → prompt prefill
+ static void md_prefill_image(Engine & e, VisionModel & vm, const uint8_t * rgb, int w, int h,
+                              std::vector<float> & prefix_emb) {
++    auto bench_v0 = std::chrono::steady_clock::now();
+     int th = 0, tw = 0, n_crops = 0;
+     std::vector<float> crops = mdprep::prepare_crops(rgb, w, h, &th, &tw, &n_crops);
+     std::vector<float> enc = vm.encode_crops(crops.data(), n_crops, vm.n_layers, e.backend);
+     std::vector<float> img_emb = vm.project(enc.data(), n_crops, th, tw, e.backend);
++    auto bench_v1 = std::chrono::steady_clock::now();
+     const int D = e.model.n_embd;
+     std::vector<ggml_fp16_t> bos16(D);
+     ggml_backend_tensor_get(e.model.tok_embd, bos16.data(), 0, sizeof(ggml_fp16_t) * D);
+@@ -45,6 +47,9 @@ static void md_prefill_image(Engine & e, VisionModel & vm, const uint8_t * rgb,
+     for (int d = 0; d < D; d++) prefix_emb[d] = ggml_fp16_to_fp32(bos16[d]);
+     memcpy(prefix_emb.data() + D, img_emb.data(), sizeof(float) * (size_t)729 * D);
+     e.step({}, nullptr, prefix_emb.data(), 730, nullptr, true);
++    auto bv2=std::chrono::steady_clock::now();
++    fprintf(stderr,"[BENCH_IMAGE] {\"vision_s\":%.9f,\"image_prefill_s\":%.9f,\"crops\":%d,\"visual_tokens\":729}\n",std::chrono::duration<double>(bench_v1-bench_v0).count(),std::chrono::duration<double>(bv2-bench_v1).count(),n_crops);
++    fflush(stderr);
+ }
+ 
+ // ---- cross-request caches ---------------------------------------------------
+@@ -80,6 +85,7 @@ static void md_ensure_img_prefill(Engine & e, VisionModel & vm, const uint8_t *
+     // per request, and reusing the first image's prefix made every answer
+     // describe the old picture
+     uint64_t key = md_img_key(rgb, w, h);
++    if (getenv("MD_BENCH_FRESH") && getenv("MD_BENCH_FRESH")[0] == '1') { md_cache = MdReqCache(); setenv("MD_BENCH_FRESH", "0", 1); }
+     if (md_cache.img_key == key && md_cache.kv_valid) { e.n_past = 730; return; }   // rewind: reuse KV prefix
+     if (md_cache.img_key == key && !md_cache.prefix.empty()) {
+         e.step({}, nullptr, md_cache.prefix.data(), 730, nullptr, true);   // engine was reset, prefix hot
+diff --git a/src/models/moondream/moondream_vision.cpp b/src/models/moondream/moondream_vision.cpp
+index 9c44146..3cbca7c 100644
+--- a/src/models/moondream/moondream_vision.cpp
++++ b/src/models/moondream/moondream_vision.cpp
+@@ -130,7 +130,7 @@ bool VisionModel::load(const char * path, ggml_backend_t backend) {
+             if (!is_bias_like) continue;
+             total += ggml_nelements(t) * sizeof(float);
+         }
+-        void * f32data = malloc(total ? total : 1);
++        void * f32data = aligned_alloc(64, ((total ? total : 1) + 63) & ~size_t(63)); // benchmark ggml alignment
+         size_t off = 0;
+         for (auto t = ggml_get_first_tensor(W.wctx); t; t = ggml_get_next_tensor(W.wctx, t)) {
+             if (t->type != GGML_TYPE_F16) continue;
+diff --git a/src/models/moondream/moondream_vqa_adapter.inc b/src/models/moondream/moondream_vqa_adapter.inc
+index fb1b143..a258a8b 100644
+--- a/src/models/moondream/moondream_vqa_adapter.inc
++++ b/src/models/moondream/moondream_vqa_adapter.inc
+@@ -65,11 +65,13 @@ struct MoondreamModel : vqa::Model {
+         const bool have_image = !media.empty();
+         const uint8_t * rgb = have_image ? media.frames[0].rgb.data() : nullptr;
+         const int iw = media.width, ih = media.height;
++        auto bench0=std::chrono::steady_clock::now();
+         if (have_image) {
+             if ((int)media.frames[0].rgb.size() != (size_t)iw * ih * 3) { out_text = "bad image frame"; return false; }
+             md_ensure_img_prefill(e, vm, rgb, iw, ih);
+         }
+ 
++        auto bench1=std::chrono::steady_clock::now();
+         if (mode == "detect") {
+             if (!have_image || !rm_ok) { out_text = "detect needs an image + region model"; return false; }
+             auto boxes = md_detect(e, vm, rm, rgb, iw, ih, prompt);
+@@ -182,6 +184,7 @@ struct MoondreamModel : vqa::Model {
+         // md_ensure_img_prefill left n_past at 730 (or 0 without an image)
+         std::vector<int> out;
+         int cur = e.step(toks, nullptr);
++        auto bench2=std::chrono::steady_clock::now();
+         out.push_back(cur);
+         if (gp.on_token) gp.on_token(e.tok.decode({ cur }).c_str(), gp.on_token_ud);
+         for (int i = 1; i < gp.max_tokens; i++) {
+@@ -190,6 +193,10 @@ struct MoondreamModel : vqa::Model {
+             out.push_back(cur);
+             if (gp.on_token) gp.on_token(e.tok.decode({ cur }).c_str(), gp.on_token_ud);
+         }
++        auto bench3=std::chrono::steady_clock::now();
++        fprintf(stderr,"[BENCH_QUERY] {\"encode_s\":%.9f,\"prefill_s\":%.9f,\"decode_s\":%.9f,\"n_tokens\":%zu,\"eos\":%s,\"token_ids\":[",std::chrono::duration<double>(bench1-bench0).count(),std::chrono::duration<double>(bench2-bench1).count(),std::chrono::duration<double>(bench3-bench2).count(),out.size(),cur==0?"true":"false");
++        for (size_t i=0;i<out.size();++i) fprintf(stderr,"%s%d",i?",":"",out[i]);
++        fprintf(stderr,"]}\n"); fflush(stderr);
+         out_text = e.tok.decode(out);
+         return true;
+     }

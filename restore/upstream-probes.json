@@ -1,0 +1,72 @@
+[
+  {
+    "url": "https://huggingface.co/vikhyatk/moondream2/resolve/9dddae84d54db4ac56fe37817aeaeb502ed083e2/moondream-0_5b-int4.mf.gz",
+    "expected_sha256": "56cb6c2b5ff43ec065cad89da8007224d37b1b10d053ff6d958f97baa195c129",
+    "expected_size": 442376060,
+    "range_probe": true,
+    "full_download_verified": false,
+    "linked_sha256": "56cb6c2b5ff43ec065cad89da8007224d37b1b10d053ff6d958f97baa195c129",
+    "linked_size": "442376060",
+    "source_metadata_matches": true
+  },
+  {
+    "url": "https://huggingface.co/vikhyatk/moondream2/resolve/9dddae84d54db4ac56fe37817aeaeb502ed083e2/moondream-0_5b-int8.mf.gz",
+    "expected_sha256": "355c534d5f71fff8524dfeb41ba65f7d07948f910f754de4df242d0037d8be4a",
+    "expected_size": 621619051,
+    "range_probe": true,
+    "full_download_verified": false,
+    "linked_sha256": "355c534d5f71fff8524dfeb41ba65f7d07948f910f754de4df242d0037d8be4a",
+    "linked_size": "621619051",
+    "source_metadata_matches": true
+  },
+  {
+    "url": "https://huggingface.co/moondream/moondream-2b-2025-04-14/resolve/4cc8251f75e40c392c7a612df374edff4aa6b7de/model.safetensors",
+    "expected_sha256": "96dce588e4a319fde7af3c70fbf27e726f4850e22522d0fdc4b165d5e6003ad5",
+    "expected_size": 3854538376,
+    "range_probe": true,
+    "full_download_verified": false,
+    "linked_sha256": "96dce588e4a319fde7af3c70fbf27e726f4850e22522d0fdc4b165d5e6003ad5",
+    "linked_size": "3854538376",
+    "source_metadata_matches": true
+  },
+  {
+    "url": "https://huggingface.co/moondream/moondream-2b-2025-04-14-4bit/resolve/a89c59223ef8b5bb7826780728eeec172727ca84/model.safetensors",
+    "expected_sha256": "b839cdbd6716eef6242536929c05243d58af49929a12c198d3913caa05c7c3ee",
+    "expected_size": 2032380848,
+    "range_probe": true,
+    "full_download_verified": false,
+    "linked_sha256": "b839cdbd6716eef6242536929c05243d58af49929a12c198d3913caa05c7c3ee",
+    "linked_size": "2032380848",
+    "source_metadata_matches": true
+  },
+  {
+    "url": "https://huggingface.co/vikhyatk/moondream2/resolve/9a7d4024050840e001defacec2b00727e89149e6/model.safetensors",
+    "expected_sha256": "70a7d94c0c8349eb58ed2d9e636ef2d0916960f321ecabeac6354b8ba3d7403f",
+    "expected_size": 3854538968,
+    "range_probe": true,
+    "full_download_verified": false,
+    "linked_sha256": "70a7d94c0c8349eb58ed2d9e636ef2d0916960f321ecabeac6354b8ba3d7403f",
+    "linked_size": "3854538968",
+    "source_metadata_matches": true
+  },
+  {
+    "url": "https://huggingface.co/ggml-org/moondream2-20250414-GGUF/resolve/97d0efa4667189aea70998d0b1ee36a7a3214fcb/moondream2-mmproj-f16-20250414.gguf",
+    "expected_sha256": "4cc1cb3660d87ff56432ebeb7884ad35d67c48c7b9f6b2856f305e39c38eed8f",
+    "expected_size": 909777984,
+    "range_probe": true,
+    "full_download_verified": false,
+    "linked_sha256": "4cc1cb3660d87ff56432ebeb7884ad35d67c48c7b9f6b2856f305e39c38eed8f",
+    "linked_size": "909777984",
+    "source_metadata_matches": true
+  },
+  {
+    "url": "https://huggingface.co/moondream/moondream3.1-9B-A2B/resolve/1da27e6c2d2f9118de14560df456881dc62d91f3/model.safetensors",
+    "expected_sha256": "26dde16af961d3a486c7b86b9a34fc8487be7917f7e62324b751400ef4d391b4",
+    "expected_size": 10505269576,
+    "range_probe": true,
+    "full_download_verified": false,
+    "linked_sha256": "26dde16af961d3a486c7b86b9a34fc8487be7917f7e62324b751400ef4d391b4",
+    "linked_size": "10505269576",
+    "source_metadata_matches": true
+  }
+]

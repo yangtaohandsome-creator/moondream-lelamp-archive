@@ -1,0 +1,3542 @@
+{
+  "scope": "Independently downloaded source media, exact SHA-256. Recover files from original datasets subject to their terms; no media are embedded.",
+  "total": 555,
+  "by_dataset": {
+    "coco": 400,
+    "charades": 155
+  },
+  "sources": [
+    {
+      "path": "images/coco2014/COCO_val2014_000000000294.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000000294.jpg",
+      "sha256": "b92e3be3906b865498c8fdbcc139d3c04e90c6d889197434e4ed79c70b0eb17f",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000001176.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000001176.jpg",
+      "sha256": "0b5ae73cb718a897db43cc2e2f8f53039bd7941d515e0b191ed714943e5fb0fa",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000001180.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000001180.jpg",
+      "sha256": "7a7b28515405f7001776ef1d982d0eb01ce9819789167b79ac416ef44d5c64dd",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000002890.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000002890.jpg",
+      "sha256": "32cb46d54d230c65da3152adbf274a9db331d2fd20f7cfe80f9826d1d323672c",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000005476.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000005476.jpg",
+      "sha256": "94fe409c5de506e1d91c8ffe2ea74ddc7ef5be7a08c394da41a328da57b1efe8",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000007260.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000007260.jpg",
+      "sha256": "0b1d07936c0574a5b2ffe406f9b9ab908e6ecdcb2c7d18e77f094519d3e9c5f8",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000010216.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000010216.jpg",
+      "sha256": "4214b024ce8da67a230bc95968bb129620d916ca27e8ec26e096986fdc6c0883",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000010705.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000010705.jpg",
+      "sha256": "9cd87d2659356e6a377f12c368289b73a25c9941704b445bd43e5e0a8dfd2f4c",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000012280.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000012280.jpg",
+      "sha256": "158ef0b15ff392039468263fa18735f81b39de9e8a7753e1e1aba7037262da56",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000012670.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000012670.jpg",
+      "sha256": "00c989b165bdde8eb54cbe7d1fcfb0ae7b2ac7f5f23d83baea723e7d2acf7099",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000012741.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000012741.jpg",
+      "sha256": "a66308b6efad186c36531602c985f0f8290ce753555eb8576cc172c5f693db59",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000013904.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000013904.jpg",
+      "sha256": "140b36e6cdfd96d572a166c508b389a95f5a60a3c0256938548e66a7f5a227ea",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000015846.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000015846.jpg",
+      "sha256": "8cb4640da0d358c926109c9c5a1dc52e15e2808727c3d537f4e39fdc7b293d46",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000020646.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000020646.jpg",
+      "sha256": "83ab2123040425d6c29c2474ae59858941123181baf719399a15921e21bc187a",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000020935.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000020935.jpg",
+      "sha256": "3d088174ee824505608335a6f72708802fc6633cdabb41e94d27d9c6e44a8973",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000025358.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000025358.jpg",
+      "sha256": "352a5e9e96c23fa70b2df523766cd8d6c96acd55cb95bb37458b126ab91cc654",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000025603.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000025603.jpg",
+      "sha256": "f75a5898681ea62ef547b8c002e8e0eec00c50aa6b995334ab967798cff6e6dc",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000028676.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000028676.jpg",
+      "sha256": "6a160505e2d61c163ee75bb6b81e813bb0c15410fc0bdf516efb33d99c36a5d4",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000028719.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000028719.jpg",
+      "sha256": "d2db41f62b289fe99de2436966df0a3386bb3f033f39733c394e73ee06c38aed",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000029709.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000029709.jpg",
+      "sha256": "0ad69bd9cd14dcb65289a96ac938da8ed1e2822869504925cf6d695961ed5ad1",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000031296.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000031296.jpg",
+      "sha256": "e44caeefa73a14822ea5d47f5c84023ef7883bc064bcc089ca2f368a8945e2ac",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000036494.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000036494.jpg",
+      "sha256": "08defd539aa6aaea4f85c03b650b6b3d4ceb5d47e65a29d9aa17d18915daf9b8",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000037689.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000037689.jpg",
+      "sha256": "c8abab45d17f644945876d409ba6eada408fd2f4121739abf6fa9379920cbf09",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000038336.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000038336.jpg",
+      "sha256": "30f1ee630c296d9e388ab7c200b16cac26d5ac242237e8970fda4553657e198d",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000039211.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000039211.jpg",
+      "sha256": "abfa4861df73bd1a55ea09b122eafad3950ad4e2fd5572c666971683750b9199",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000041550.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000041550.jpg",
+      "sha256": "b6f02c96eb1364d26bb5e7b9df4c30fba36bbd2bd5e80a2927fdc4f161adb749",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000042979.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000042979.jpg",
+      "sha256": "4565851433377b4e2096c5863d7692ccd276034d64d9be054711d817e13a7201",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000043657.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000043657.jpg",
+      "sha256": "9e8cdd7006c141cc172261d0b4c9615dffa74ec02f2b6fda6111c57a179e78f2",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000046882.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000046882.jpg",
+      "sha256": "dd477c082cd2c2bdfaf217bc8dae0bc326fad4ff587352281e95fde863c90144",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000048332.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000048332.jpg",
+      "sha256": "4ef423830a2fa8efe8c4370fc0c9ac043303b2c38d9236fc372b9995e9eab540",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000049763.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000049763.jpg",
+      "sha256": "49d7db97e76b0a6859da61b26a1408587f10bc709f6963df73bff750c1f8faba",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000050975.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000050975.jpg",
+      "sha256": "05de1e9d39a4cf8abb6f4707752ab30efecfa42b57942248cf4d6065175fc58c",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000052996.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000052996.jpg",
+      "sha256": "0be041c42db05b3e7a7074e5fc857a7b5d616697504048f751ea5025e856f406",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000054628.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000054628.jpg",
+      "sha256": "59a36063d39f73283c1825712303d6ebc5e208dd4708eaf98f974f7acf48b00a",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000059635.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000059635.jpg",
+      "sha256": "8d5bb0880f202267b97c5da77409f541acad3943ecfe8647c7d612d6f6bb27b8",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000061414.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000061414.jpg",
+      "sha256": "a18fe0282d21d47325796edc54c6566f4a01835edcb986f0c029be046d3fa4fd",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000063906.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000063906.jpg",
+      "sha256": "5861e8b31c9f8222d19aa91a209a11acd57461cce25f7812db0065bff86aadda",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000065655.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000065655.jpg",
+      "sha256": "5d87ed53b5010977c880bee78ad9f1617c96adc5bc7134250ca5ed7c0bba8151",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000065948.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000065948.jpg",
+      "sha256": "2521bb23cc59c62cd6beb950b225100a2c56debc457d690297f6bc6e508dbd3a",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000066172.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000066172.jpg",
+      "sha256": "ecbf0a9e4dfc51b933ec085d16832543c5ba1017d40957e02508c771b050bc36",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000067553.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000067553.jpg",
+      "sha256": "9829f4acefe5628feeaff9496c827198b88e85c28937843a1f7601563c30af55",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000067616.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000067616.jpg",
+      "sha256": "824b722f5251918066fa4e2689167145918aa77cb8094a9fb2f2d70fd85d1ca1",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000068128.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000068128.jpg",
+      "sha256": "8a8234d3c4f088bb26090aefb7f2a63719b68f342c8752107cf66729a0d8a867",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000070258.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000070258.jpg",
+      "sha256": "9379ce23e4311109a5a4b87141aea4ac4a7661e3f64a51a4c3a0af4cbfd9bc85",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000070744.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000070744.jpg",
+      "sha256": "9884bf6573059aa5412fa554868b3c6f13a86b854dde8bdf8091487d269619ad",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000072764.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000072764.jpg",
+      "sha256": "fc4d039a99b772faf3cd3f42adbb2797009197be88f3817321a9610a491478de",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000073239.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000073239.jpg",
+      "sha256": "dc7ca7e43898c505965b5f61efff93a5bd2be6417635862d688a89d991144ba3",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000074462.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000074462.jpg",
+      "sha256": "104dadd21a2fbfbbe0e3578c59c9f09e811e2ce641bc9c5dce90bc6d34a6a6be",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000074656.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000074656.jpg",
+      "sha256": "a4e2eb60124b70ef828fa25f69bbe0b8fbdb09ca03a97a5bb6c41166c50f334d",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000081274.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000081274.jpg",
+      "sha256": "72992cff1f320f41550606f78cfd262ba4103b0e980806e34fed5b1e9c92224e",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000082986.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000082986.jpg",
+      "sha256": "e7f137f0d3721b27156871278f6f1b9309541444d2dc8095f109e46cf013e8aa",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000083172.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000083172.jpg",
+      "sha256": "1dd4184fea36118ad4cfae383fe057efa4c76acae104e18f9018b9a533351dad",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000086439.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000086439.jpg",
+      "sha256": "76c42caf88eeb04e1981dea28c6982401a3487f7f08de663721c67d15839dfae",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000088436.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000088436.jpg",
+      "sha256": "caff1b4da02a6874d466ee300f200b0fe9e65dde7fbc3e00c0b5f3be337b997b",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000089648.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000089648.jpg",
+      "sha256": "4fca67aaad67e1d0edbe7ccf837c019c774c7bf43204d7fe54abc1c28af4b953",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000090616.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000090616.jpg",
+      "sha256": "bf8e9d7f90e2df46f664af6f4298c605cb2c21a8e8bd7054d9500d05d9557220",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000092939.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000092939.jpg",
+      "sha256": "c3803447f505acb9bb85664d24194d838b5edd59ca910bcad40794ff87164724",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000093435.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000093435.jpg",
+      "sha256": "9497fb0944025d1a7034d99824773def954d15d78424ac35b831df7f716cf8f0",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000094033.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000094033.jpg",
+      "sha256": "c4a70556ec1071f34ecb6af56d07f607572dd10fa508cafcef011cdbbc59c894",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000097048.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000097048.jpg",
+      "sha256": "9b0c1d36650ec38bd721ce8edd2847fe0fe3c00c63fa2706520a0783942042ae",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000100203.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000100203.jpg",
+      "sha256": "d8dce64a0ae4f5d5ce8fad2013c8775fb1cdad71de68b6686e471332e03d59c5",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000102947.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000102947.jpg",
+      "sha256": "1bf6e47e7d837c82e3584280cd60969f6268df73db18b91a306d88edf301b9c0",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000103035.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000103035.jpg",
+      "sha256": "0a03db92fe402efe0f20582ef161534c96252133a2a9b3201a6a7bb605ca3505",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000105786.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000105786.jpg",
+      "sha256": "0e77fb5eac378e579f178529a57453bf2b3f1c8df5ec82a18d8b64eec138a0e4",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000106113.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000106113.jpg",
+      "sha256": "402f2c01bb85df90d20a941f6767bdce94e1e00bdca3cc4e2e2a9afeb552f39f",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000106228.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000106228.jpg",
+      "sha256": "edd76110d90fe4a22d93a227d0b9f74e5772f3218cb4022d31d60bdcd2ca95ef",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000106909.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000106909.jpg",
+      "sha256": "58f4291419c4dd16dbdf53aa0ea8b09b13c4ec22bb5e589407b5e0c0020eb8ec",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000113058.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000113058.jpg",
+      "sha256": "6bd900b74225bf4e09a7b1554c83e3a4867e6e82226c58909bdb574ca3758ca7",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000113757.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000113757.jpg",
+      "sha256": "d1a91406fd988a05f665bcba7afa35a427e9307fea402851feccfae68966c557",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000114453.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000114453.jpg",
+      "sha256": "52891759613319b0d6474d30a7f96096b049b7a13f88d4adfc9d0c3524a13cab",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000115796.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000115796.jpg",
+      "sha256": "48095f5753af2e292aad42d90a74439ae45d515ef0bb8d38a95de2f841bdb53a",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000115870.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000115870.jpg",
+      "sha256": "90f6159249ae28750ae0c191397bf03b9dfe5a34e7cccbef730ab066ff468b5d",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000116132.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000116132.jpg",
+      "sha256": "782b8c15e2f503a33f0236424b23eafac496506ddab558065e1dd49c0ef630a1",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000117089.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000117089.jpg",
+      "sha256": "fc0328f9175b0b3d9e528f48f7fe09c5e0743fffe01247996b4912c4e8ad19be",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000120872.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000120872.jpg",
+      "sha256": "588145c174b9116839c7d313646959dcf1ade84aee30e0a7990ab9d8ad6584c1",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000124004.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000124004.jpg",
+      "sha256": "ddea3950c99b2823896938a8e44109fd73f93fd81e53caa45434d061b89012b3",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000125129.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000125129.jpg",
+      "sha256": "24882233a60e42aa0f1b31cf3382af6dc8e0143e608040655773070a9d32f11e",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000125909.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000125909.jpg",
+      "sha256": "f089380e76bb0c030718fc590e0dd1eb64c2cc234938a42981d51b1508b4a9ab",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000130699.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000130699.jpg",
+      "sha256": "d03e2319292a5fbaca1008059647103325ead81a3088dafabf4665cf9e79c48d",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000133386.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000133386.jpg",
+      "sha256": "a42d590e4f5492a3710413657f59bb1c1045d1043ad559a15d72e005e29b4e23",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000134459.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000134459.jpg",
+      "sha256": "e36f635b32740e233064b85489854ce796c22567966f218d0ed0958b3ebcb79a",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000139011.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000139011.jpg",
+      "sha256": "02b1cb499a9eca250326a84d8832635f60dfcb5eff4a10a0788577862b914b58",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000139749.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000139749.jpg",
+      "sha256": "3333bf6f5230f0a954e4f0ce9c9eed64fab6315c97dad27caab48a0372d4f419",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000140843.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000140843.jpg",
+      "sha256": "fe99fc7f8d81f8ce0f862d6783e1c08640cd42c6ded0035b14b8aa1eefc9c045",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000141017.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000141017.jpg",
+      "sha256": "12b5dc1e8b8359bd98f425d858f612e1b38c273e53111eca059628745c93a22d",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000144243.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000144243.jpg",
+      "sha256": "0f7b5a8a90f3bc6c7229727a1126e3478618404d1469ecff3b48e41cb8efe086",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000146397.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000146397.jpg",
+      "sha256": "3fb31041d8bb7c1a0dad2437069d43ecccf5de13590c2f5800bef2d95b177e78",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000150508.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000150508.jpg",
+      "sha256": "9174861e0a7ceb5281bfa32dd7c9a1f35ce9dc9bbfd269d22038691df83d3f2e",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000152202.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000152202.jpg",
+      "sha256": "5a9e1fd70000530aa4b8ca9737096425c1f0b07724dea41439b0610e4228e455",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000152492.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000152492.jpg",
+      "sha256": "b07a9a4c1b3c89dcd195870d4e175eea9bbeb279b418053ee24aaf83dc28bada",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000154358.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000154358.jpg",
+      "sha256": "b3b9728c30e1ca572b359f75c0937f05682e4d4bed9d69bd93ccfbac014493d3",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000156846.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000156846.jpg",
+      "sha256": "2ec230196d1f34c0b0cb2f4ade3095bf8d880fd6a1898468b441cef5324c19ef",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000159269.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000159269.jpg",
+      "sha256": "56b2316d6b7a01f81af4f861f031ba986924423a3fc6b50048e56f10ddd094a1",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000160933.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000160933.jpg",
+      "sha256": "50497bd2e806782cf2092d77a848a79071ada0ce1c7c3262f7fccaa66ac63289",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000162829.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000162829.jpg",
+      "sha256": "d59d864b9c95205f2bdf7dd25ff16d7df2449372e3f02a298624268737f8deeb",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000163412.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000163412.jpg",
+      "sha256": "173d8f64a79d20abeb21c722999600656b6d2f3765447fac8dd7fbc834979ab1",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000165225.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000165225.jpg",
+      "sha256": "730b718d49a2b13be65047fd73bfd1ec13aaef972592feef284168988b30d27c",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000169996.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000169996.jpg",
+      "sha256": "611bac47a27ce814dffb589dd2ed663f447b22aed5365b95fce142dbc6ddcc08",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000171181.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000171181.jpg",
+      "sha256": "276354e3b14bb6ea146ecca7ac38d23500445fb56a1ba873ad1fb21aded41253",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000171360.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000171360.jpg",
+      "sha256": "e1974b6a4a2ee2836bd592781e8a1acc890198d1917cde89312a18e2bddd451d",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000173959.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000173959.jpg",
+      "sha256": "9e2b8dea23d2f382cad8ed4baf35f7460edd3a5606a06052c25aeedd6fafec5a",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000179584.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000179584.jpg",
+      "sha256": "6402dd1f5e4ea9b07d3959c6d3b22d36f85daaf3bc96bb2d4e216fe54c900353",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000181499.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000181499.jpg",
+      "sha256": "81c0c82b9532e32aa55cc9d8b8bc28d07c8cd83e44221fc85facb020f7d39423",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000182314.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000182314.jpg",
+      "sha256": "4393518e17d63ff55ab7f1472e2831b714f5a40d9d39f5ed7259c81e0eda2294",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000184994.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000184994.jpg",
+      "sha256": "8a6f1504a1d63430570c111c46f42c81433420218d008b071c28c2cad60e3cf4",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000185781.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000185781.jpg",
+      "sha256": "0e6db9ce2ed4d815aaeda22e9ddae32ae144d845522818a366dcf82c93dbd18c",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000186705.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000186705.jpg",
+      "sha256": "5bc685c06587f659a0d5f560d317fc16ad2673cfd491d5449eb397e92a4e6b69",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000188311.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000188311.jpg",
+      "sha256": "a7a993232afb752209d97423ccc4884cfc47e7da1a5bcb05b8baf7631a36e3cf",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000188862.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000188862.jpg",
+      "sha256": "a7f0ce69cc6369902ea256d4c920406796200d37a36ba05174449b5d99196835",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000191270.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000191270.jpg",
+      "sha256": "a0222d14534b8489adf0f8fb77c9a19fc24ca340e1ce91db6b1c5ababd151130",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000191845.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000191845.jpg",
+      "sha256": "2b3697e31367d0698f6edb4bbed5b7fb25db0831bda2406ea7e65c327f3fe4d5",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000192200.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000192200.jpg",
+      "sha256": "c0d11f804a7378d9cba88a2af70993cc56a480724251af2d5fb96966d9d686dd",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000194063.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000194063.jpg",
+      "sha256": "7a02033c896297276650f73646db80ce6e7148e45bec9a76effef16870f5dc5f",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000195281.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000195281.jpg",
+      "sha256": "38477ab68a29453a60059781e6d9bb65f71b46bcf81bc21c6ebe24b063ab3b94",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000195750.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000195750.jpg",
+      "sha256": "2edc4d5827d1d859ebc40b6a6fd5e6e348777751bf579db7f1c249cc8698db18",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000195974.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000195974.jpg",
+      "sha256": "ba44faadc0bf75ad448c1792d8469a6210a6d29201976f67e7d4d0605e971afe",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000198415.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000198415.jpg",
+      "sha256": "0f8a7fac77c7ba4c53336bd797d8730625ac5ed1e27f24477b8dd6f43e67ec44",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000199688.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000199688.jpg",
+      "sha256": "3f964edc09d069b398d1045b42f251da93e0f6dd91179040fdea69e64bfc78d5",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000201550.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000201550.jpg",
+      "sha256": "1e9a1a28e38928a0250d71b7e2a27779beaec64973a099cbc5020bfa7f245c2d",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000204137.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000204137.jpg",
+      "sha256": "3da031d8ad53ceac17b064eed982f11bbf0b29641b292f200de4a958f80c3615",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000205344.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000205344.jpg",
+      "sha256": "63cc34536f9b817b02c6e6b9c922aadfe4222cfe5c431ffddfcb76897938d72b",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000207041.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000207041.jpg",
+      "sha256": "3c97b24658e5e0c0e360c80fd6e41908a58eb837a6fb46a13058e9e688860cac",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000207844.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000207844.jpg",
+      "sha256": "2bed1ff1a283312893ad8c2918b04e6c80a3fdfaacd873124e9479469c53edb8",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000210782.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000210782.jpg",
+      "sha256": "c0067a30d45102b4556bfabe05905c0601fa72190667d4dbc62b8ea468f3fb9b",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000220607.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000220607.jpg",
+      "sha256": "7f0563b320fe087aef54941d132ce70eb6f5a44ac69988b9dc81e11312e6a2f8",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000221609.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000221609.jpg",
+      "sha256": "0354daa79ebf96530bb3583d3cf06eb689626aeb7fbbe4c42fb3a08310a26363",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000222468.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000222468.jpg",
+      "sha256": "cb7939fa871559b9cf7bdbc038c24e5908d873d38063133995c51b700bc4a81a",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000226412.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000226412.jpg",
+      "sha256": "6ee7735528138410cb84f15d6dc0c2ab42ff965925d66e4ee864dd6c31e7d96a",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000226498.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000226498.jpg",
+      "sha256": "b5a7308e6619a1423e0a5e9a51623e8be5a233882220d4bee8fe3cefdfede906",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000227399.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000227399.jpg",
+      "sha256": "8215d52085a5c93de3aeb09ee0a8be74c2b7af3c49f3c8068d72edd745809773",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000227851.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000227851.jpg",
+      "sha256": "b08bf3455086b780b2ac1c49677788e81315375317fa271b8add3d8488966960",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000228350.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000228350.jpg",
+      "sha256": "eeffcfb04900d9be59947306e756d80c2e51742434ef9a5a8172aef7025b3f6d",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000229267.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000229267.jpg",
+      "sha256": "11394c715093911d0008ed6ec9adfb0607a1c808928798fba1d9fc8d4f4e4960",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000232931.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000232931.jpg",
+      "sha256": "faea1a664cdce2c80b5ac25a3ea3e7a5d964a3d4998d3625d7caa2dd349765e1",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000235278.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000235278.jpg",
+      "sha256": "d23a4b9126dd50262627c9962282895f6721bbc764777c22b25aceea81e6c00d",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000236023.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000236023.jpg",
+      "sha256": "7aadda96a55b082f063b60ecd1230cdbf2bbe83577adc2dc09de45fb1f8037a9",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000239857.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000239857.jpg",
+      "sha256": "320ed8332ef28f2b53f85d01e509ec684da2765d6b79685a774509f3ca088f48",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000240950.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000240950.jpg",
+      "sha256": "76c4a8fa5f5ec77b22018c0fdcf4ff302f3e3f039f592cb946a10d6d0c19307b",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000242427.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000242427.jpg",
+      "sha256": "dd34685359a9da4f75b5a5000984a0effa07401419787aa56e0b7ce2107e221a",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000243260.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000243260.jpg",
+      "sha256": "46b9302b56f9a0b231531d513f432026016bbc9dce6b57f632606a4a4f39bb76",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000246001.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000246001.jpg",
+      "sha256": "94fbb41ebeb1975614bf76bd02008f7783f27bba2bfa9c2b3b83de74381e205a",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000247259.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000247259.jpg",
+      "sha256": "9e82550f395c63f89fd143c3a3f57d8acf3e8f6707f8a5a26b8d5ad05331ee87",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000247317.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000247317.jpg",
+      "sha256": "af67d54631a2097d747880d682c4151a818a72319993bc8f4a61bdccc200cbfa",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000247839.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000247839.jpg",
+      "sha256": "08c47e93a655bfa8e842c25222c61b842392adc58582e8e5ef01223d8e384ed9",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000250164.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000250164.jpg",
+      "sha256": "de3a59e4dde2767a001ef18f545ff4c50379df04ab1c4eb3e82a15016ab62390",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000253964.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000253964.jpg",
+      "sha256": "02b64a71b4aae277fffb7c8bddf351bdf6b1b95cdb9f75317dde5d199600ec36",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000255691.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000255691.jpg",
+      "sha256": "d6d78bc4bda44c9a4a5dbe7c71c706b61d8e9b3089344751393ecc66ee93b2c7",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000255784.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000255784.jpg",
+      "sha256": "c3ed2c8530d559c527bd12c3b422fa515bd741256522b63ddb0ac3a6e28208ce",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000256630.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000256630.jpg",
+      "sha256": "a49f8c21e76316876f193b613443dce84ba5ee73ffd77ac80f1c98d13ed24533",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000257421.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000257421.jpg",
+      "sha256": "da7ab470c551e08f48f2c76a1ec5e7f5b8315e17cf32471ac7aede00655a19fd",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000257992.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000257992.jpg",
+      "sha256": "eec1c1e0f0213eca9a3bdd4b9459a638781a38fd5b6699d7b6ce9c18b18232a6",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000259097.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000259097.jpg",
+      "sha256": "23acc13dba72469607a7e61b6c2fd6e0e2c73dfa33fff340424bd6c805ac8cfc",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000261487.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000261487.jpg",
+      "sha256": "a47c1aa8df98efa857d91c156c5c22833ea718e09c935970c21c19df707a87e4",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000262353.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000262353.jpg",
+      "sha256": "e1698490209787b5b21fbe888434a1a767b6c3d2f5bd6eade2c199222126b070",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000262404.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000262404.jpg",
+      "sha256": "7126b938923d05a07d520d7f1b8f8b8aa3dc0715b279757bac45d8f1fb14383a",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000262686.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000262686.jpg",
+      "sha256": "7718035a4dbd11d67d955d79c4c18fa40c252a92a80692b94496b01f5a749ade",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000264382.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000264382.jpg",
+      "sha256": "ca1ae0cc8dc6477fb229f7ffd6d70f333b262c36900714eb4d7d77892a7f745f",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000266601.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000266601.jpg",
+      "sha256": "ea5ffb1c1fba455b999bc8d68f4c9be9ee686ec44eba33bb32af38f891caa3c5",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000267123.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000267123.jpg",
+      "sha256": "028d4080300fffa6779560fcba834b2c657af48026c9ea38e8f360164c298d6d",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000267802.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000267802.jpg",
+      "sha256": "b0e6fa7f34ba3939fb53360faead4f94170b192b0652913b3ef7733bc49028be",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000268224.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000268224.jpg",
+      "sha256": "bf99b5f5de81a2f67d13075e8cb3f9ff962e2c8513117e86b44588cc3b1624ea",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000270515.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000270515.jpg",
+      "sha256": "d0dd4881d5a5a0eb63cb5544058c59fcac0724d430cf4774432cc109c416779b",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000272242.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000272242.jpg",
+      "sha256": "38650f670a7d752632d84050a03a721fcaab6eb2f294f503cfde8ca8edfb43fa",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000273645.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000273645.jpg",
+      "sha256": "a787103fe1e736cf76192985f2791308b332a429ffbb03522f83e5af53fcd530",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000273909.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000273909.jpg",
+      "sha256": "ca41ce8dfec844a585387d2cf713b8f1f2fc8c0eeb693a2259fb9e52af51b6fd",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000275749.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000275749.jpg",
+      "sha256": "44dbace72db40e09fa0ecb0f39b6da26ff4dd8648cf7ed85d70b0ff65f4afb45",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000276055.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000276055.jpg",
+      "sha256": "e5ccfb9ce6af7dcdb972a85127b646f066a84de1a8d17f1bc3d24a63b1c18f1a",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000277239.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000277239.jpg",
+      "sha256": "948f0dd8b09688a4bbdfce14c4558061a0d29322f0259e0ecb2d5a2a17660075",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000277291.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000277291.jpg",
+      "sha256": "e3f0e8c7d2fd2e3afebfef670f876604b9d856f52df4eff0ba1b48e43253e10f",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000278352.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000278352.jpg",
+      "sha256": "1d59e7d7baf42d460ae7615521ae8d64bafc2fb2ec63539223b6f4321182f9c8",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000278822.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000278822.jpg",
+      "sha256": "d28dda8cf3e8696d623c4c7e1a5f693b330e5227d4324cbccb8647fb2c31aea9",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000280710.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000280710.jpg",
+      "sha256": "1a76947fe2c8d39ae21d346118c413bfe06817dda5424e3451ef870db487fe49",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000280888.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000280888.jpg",
+      "sha256": "465c631ec46048396cec8256c8112cb139308bb2e38ec64ebd7da28de892010d",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000281601.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000281601.jpg",
+      "sha256": "5576beec4da5df3254f1f68dd656a74e23e5f1d4bb0290803b29aae249f09c66",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000282553.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000282553.jpg",
+      "sha256": "8165d14a63134579175d84508ae470e26f31eaf6f8fb0729d1beb0cde2da1607",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000282847.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000282847.jpg",
+      "sha256": "b15f2e7afc89e94a303ae067d5f082d81b7db399837d5d1ad6a16757e886e560",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000287402.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000287402.jpg",
+      "sha256": "8892dd4fa01ddd65d2aded7248b338963d1ec3b75b2965fdf8f2a4f4ceb6b6b1",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000289392.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000289392.jpg",
+      "sha256": "cef91a31c7d1fb3c6c081fc62ae2bf3a1ced609ffab136191325170ed7a70413",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000289842.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000289842.jpg",
+      "sha256": "e83e6ca66f9028ade8a0d5d126d48aff36662114da554357a408ca7578542f15",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000290248.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000290248.jpg",
+      "sha256": "41f023e930039ac0be9173952f0942cf96be532cc5500f53a8bec2e9ef86bcd8",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000293811.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000293811.jpg",
+      "sha256": "060baf6eb54cf041fd4412c7420cd7d0968e23502daeb2c58fd5e469dbe44493",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000294032.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000294032.jpg",
+      "sha256": "d4bf5b753173aa09b0d3c02a4384253cc11ec00e21da2b8a6d2e5f4ff70110d9",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000294176.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000294176.jpg",
+      "sha256": "c5bf48a6bde4361b77e7566c938c2e66884363facb1e7b28ee14c809bfed869c",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000295194.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000295194.jpg",
+      "sha256": "360e0c8b4e19b2e72b0b027704ca07af03b43a56ba070e006e5c14f3a821660e",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000301305.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000301305.jpg",
+      "sha256": "58cd9561bcdf6b7adc04f76f426dc54d86141d4acb74c4293ac3b7c58a97d156",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000306127.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000306127.jpg",
+      "sha256": "ee904f7e7367e47e60d966aafd75ede5c6673fb5a3c44c99fdc370c75497c833",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000306139.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000306139.jpg",
+      "sha256": "42a07a3348e24d370e2b1191eb52126de536b726051ff03a508b79c4d4e90308",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000308487.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000308487.jpg",
+      "sha256": "1ed8c58cbcd002efaf5bc3afbe5745b76cd9b28ff5e89e27fa1695f5411241c2",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000309692.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000309692.jpg",
+      "sha256": "67301f41da1953930567e98a2f605be988aa7141b97c7b3bb55d0ab472e9f094",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000310538.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000310538.jpg",
+      "sha256": "9f1388d93dde5a67a67d08e2b552d2362d98ea4dcd1a2b9073ea353de2621a72",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000312783.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000312783.jpg",
+      "sha256": "5aeb841cb9a46892f6c63c7e1e301360970a9ba8b694daec8be21a1e2cff95f1",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000315195.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000315195.jpg",
+      "sha256": "b37e5154ab6409066719cc1a8f3aae9dfda82cf154c2babe3537993c8318e1e8",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000316882.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000316882.jpg",
+      "sha256": "40f28004ac55e9033a921d106c045c5803ab10576e861f4a89b96317fa08eb99",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000317018.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000317018.jpg",
+      "sha256": "10ab58c3ce0416ca94148003915a68de6c36c1b269b9be3e8c6375321a00628f",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000319350.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000319350.jpg",
+      "sha256": "d4a286290e27c491eeead67f42df184dd15f26c6a3e33a546b1fe3b152d0a026",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000320524.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000320524.jpg",
+      "sha256": "8c584791c5c32def5da7ac6da7f2aa78da49a032a1feeabee5d46262440eb67a",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000321968.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000321968.jpg",
+      "sha256": "cde34912a510368fceac742b202240eb66c3b1372550478cb2c9af1d9ceefac5",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000322629.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000322629.jpg",
+      "sha256": "ed314792f2f716eacd95c81ad4cde06b7fbd7b6b0349263fbd308b17ffc8894b",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000327532.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000327532.jpg",
+      "sha256": "1de73942811bee6103d35f77795074a439e1a92a608e8d8fdd369d8e6bf33a76",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000328668.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000328668.jpg",
+      "sha256": "4a1df599794aa34b171b68694bb18a269178caa2f2e80cf0a0d424ccb2942b60",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000331162.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000331162.jpg",
+      "sha256": "c07246a9d3cc33bf0ebd26b872f9227343b5793f6988f306bcd6841719b8c220",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000331386.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000331386.jpg",
+      "sha256": "dfeb74a982a9d78ce9d8613b4a4051700d06002fe510748220bbb6a0aef0de22",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000332930.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000332930.jpg",
+      "sha256": "982643cb994e2ab8d9fc6bb95325b3f508fe193e49c759ac30ba63c5ae643b99",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000335981.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000335981.jpg",
+      "sha256": "94703b47b8d05af8e3754bcdef8536c64394c15b6fc65c4deba57442295fb98c",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000336645.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000336645.jpg",
+      "sha256": "0527ab07a0e5396a484878a155e0cb3ba698f8d788cadb86dc25ae8118f504d0",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000336718.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000336718.jpg",
+      "sha256": "aa2a08b96d6ebe579dc2a23d4b43ccb66971c42b4e8b721cf54e6c83a3f73057",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000336937.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000336937.jpg",
+      "sha256": "a482573fdae14a70027d08f661d3352566d0c10daea34619015949ca1a1bf795",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000338905.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000338905.jpg",
+      "sha256": "1f4f6bc809345702ccb92602a87cdd83421d8686c70294d5fb1da77bfc9978d3",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000339177.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000339177.jpg",
+      "sha256": "111bce7053ada018bed79b83762864cf516a53f2c48890e67d994e83c8c0ba0b",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000340508.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000340508.jpg",
+      "sha256": "6366877011d902651a964cbe5efbb599032edefe3662109d9ef2d7dc2262f160",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000344231.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000344231.jpg",
+      "sha256": "d6dea29af21cddc57bbcd87d48d07d776271dd02e662dc7aab3dba8501520503",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000344878.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000344878.jpg",
+      "sha256": "68d8810a1b539834d1ce8d10f3607b85bfe246c44ccc630b680b426a4b79c493",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000345211.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000345211.jpg",
+      "sha256": "196d9e8583d11172d7e158063049b12372c3b0202806fd4b3c19fb2ee449f649",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000346863.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000346863.jpg",
+      "sha256": "443f43f0ca3acd396b79ed7f7e9eafca0b7c5a58adff6468770d80295f8dfa8a",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000346934.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000346934.jpg",
+      "sha256": "7716062124186cb7294d73d4ea0c0aa3280fb2d3b6eb354f07bfe256a58873c1",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000347390.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000347390.jpg",
+      "sha256": "9439c70a96a4178a431cdb0c16655e0cd89ccbfe4b263d71d220aaa51f3d490c",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000350132.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000350132.jpg",
+      "sha256": "635f87cb00f65264ea1614aec689753980e8ddbd7ee77d219546aec7f7d12d4c",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000350171.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000350171.jpg",
+      "sha256": "e6bdc6b6b56f8b2f88fad5842052c30aa003add0bcda08bbe596b3bb6428a67b",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000350267.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000350267.jpg",
+      "sha256": "39078dc33648ddbd9d99dc8780b6ea5976546b18334501c428bfe12f1c1d3f13",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000350444.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000350444.jpg",
+      "sha256": "6cd88e9bbce3eccbee3ffb6a9472b02455db76872f33d9959140439c91ca99ba",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000354976.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000354976.jpg",
+      "sha256": "e84aee3a69993d612808cac364fe5f04c759696306baa974f381b0ab9029edbd",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000355304.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000355304.jpg",
+      "sha256": "4913a2eaf58a549368fc03865ecbf3cad85cf02f5be4f7a212eb1a1a1d602643",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000356280.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000356280.jpg",
+      "sha256": "0b71bda1c9bdb37dc2db3180d43f229e3862a0ba80874c52cf461bf4d5d52d41",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000356358.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000356358.jpg",
+      "sha256": "1202b5ee6dc5ca7aa92a0a338eb82d508ed5da36f201355c1ae34f2caaad6372",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000357109.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000357109.jpg",
+      "sha256": "7cd9e361e4e05d284feee98694dfb83b7cd0c0c5ec2d018c82486228e1a4d86c",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000358293.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000358293.jpg",
+      "sha256": "7eb0244fe18f0bc9deb5b6544c18f83a92d1cdc8b2ed90a47b918ed9b4473cce",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000359676.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000359676.jpg",
+      "sha256": "5ab014b3315847815cfe23f5fe18527547d103c6675e95140adf1a654398c2e8",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000360170.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000360170.jpg",
+      "sha256": "d064f9e56fb02e5484cfde46939807b1a2f90c70652965b5d6f05b41afff8c2c",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000360494.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000360494.jpg",
+      "sha256": "ffd47ea1c4bdcf00826ea12e2fbd91cb7899f8d60aad4c0a4c5a1344165094e4",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000361140.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000361140.jpg",
+      "sha256": "d41ab4c34f3f79f4deb7279a6c95286a99ff096ebdbdeaefe710d36977b3e075",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000362005.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000362005.jpg",
+      "sha256": "f76e4d7d0253570f02af674255f36ae1c9cd82a86774a3cfe55bdee56b4d63db",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000363100.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000363100.jpg",
+      "sha256": "546110558969d874ad40d8b5fc0d8e35fd917f3ccf2b3a87a7ad752093095f39",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000363666.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000363666.jpg",
+      "sha256": "a9fddd22efc52bc382cfb88adc507134ce80d1ba09bff7d24debbaa1b26e6d78",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000363986.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000363986.jpg",
+      "sha256": "f2bd223dc873c00760df89cd733b7640a59440b846fc4dd6863a845c2064280f",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000365220.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000365220.jpg",
+      "sha256": "376ac82bd6d80b5e6e8850dc9806b9c9912bf810d2d3c54df7fad828bb8ef0d1",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000370591.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000370591.jpg",
+      "sha256": "17e51ca6d438af9143b1144871e545cf7e3fa7a2a2acd44b1020d44785340e18",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000372654.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000372654.jpg",
+      "sha256": "526645259aad7df4d057180716126f02c892a7017a928defdae3c204878dc9cb",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000373060.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000373060.jpg",
+      "sha256": "4a0ee2892b6efdf31f9f778c6560f54042d41012f255728db917f2e431a70568",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000374848.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000374848.jpg",
+      "sha256": "59dcd077c6f91de7550a7cecc2aa170310f5817f1f4708f965936f548057a518",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000375286.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000375286.jpg",
+      "sha256": "04649846a65d78ecf6e5389a3df976b8d399663f623445068c35e09c6d49e8f7",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000376322.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000376322.jpg",
+      "sha256": "a793439d7b18f3d7925ae17b2e455e24e8abe19085c81a3f289662a5780ad45e",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000379314.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000379314.jpg",
+      "sha256": "876cf1c48d8b19000274c12cb793c7321cc974a1c05224e0b542ea1a114f19ac",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000379476.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000379476.jpg",
+      "sha256": "3db245a5ee0b45adfd3e1a8a514d6dbf287a9cadd52a9be7a2a18dd09bbfb325",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000380348.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000380348.jpg",
+      "sha256": "b09d2e93f9f26a09ff8254821ed38ec4cde3aa070e7e3a71582b6be2bbae266e",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000380734.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000380734.jpg",
+      "sha256": "86f68790decea0826f3bdc7c8538f343f30f57982c8c650ea45f90578630508e",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000382125.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000382125.jpg",
+      "sha256": "d83f8b6bbbef41c27da7cc759e139b983c5025bc30da9f23f6c9402d29cfb22f",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000388085.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000388085.jpg",
+      "sha256": "90c817427ee33799ecc69a878648f72df969bede994fd23cca552f67a9c82b9d",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000388486.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000388486.jpg",
+      "sha256": "7d9e1f1630d2be563e5673a23cf9dec14472ac4e17d3ffe1ae1e298b7928f67a",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000389256.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000389256.jpg",
+      "sha256": "1f04669eff9ccca9505386e724a87b204b9a7238febeef7dd299b136099ca10c",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000391179.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000391179.jpg",
+      "sha256": "71670be1ba555eb39df3ce1b138c424a05e65ce4e7cf948e752519ef1861cac5",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000393054.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000393054.jpg",
+      "sha256": "d82cef0873c989b97b29b80273546b8d2c4f4aa5b0ddedd90f96480ef46f4c20",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000393271.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000393271.jpg",
+      "sha256": "ab59a9566edaf90ff58f44de0a779ff4f908892519687cc9e8b16790c69cbbd8",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000395621.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000395621.jpg",
+      "sha256": "aed7a5bebc4849ccfd486b67119ebaa2a529e27ff5b07a4256b109c608187575",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000396385.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000396385.jpg",
+      "sha256": "f4d3482ee4a3ddc36b00a0bdb03f4fae7249f4e72c2cd5ea98d5ddb0e1b383b3",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000398076.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000398076.jpg",
+      "sha256": "6681c62b551adac7e80ea63f4a8c47b62c909408a1a78d6058f2093c3efcbcdb",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000398803.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000398803.jpg",
+      "sha256": "aab608d0f18047397f93a687bc4dad0f0d8d42eb3db9826275389fe15864d1c5",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000399570.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000399570.jpg",
+      "sha256": "0880fe76d6eb77ff6ef09d4a1ed995f232670ea5d3ee9edb540ebafc89792d51",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000400538.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000400538.jpg",
+      "sha256": "5c1d009679edbedcb326d0bebaa84d1cee98339154d8c1ddcd6639c57ed3115e",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000402499.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000402499.jpg",
+      "sha256": "e80397b7f3ed1e2bffb8508c5c4158ae6c5820c39c30058100c805d58fb621d9",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000404607.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000404607.jpg",
+      "sha256": "606e218d4cd3a170411a241be445e166723be8cb4a4d8f0d605273987f754860",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000408049.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000408049.jpg",
+      "sha256": "ce312bb6fbecb9a7142eb89c8da050949c606073375f8e8db7990a8385bc06b3",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000410614.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000410614.jpg",
+      "sha256": "f44da94e0fde8b34a70d7601ef4170aefbfa0747f4081f3903da87ef6e1ab1a5",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000412894.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000412894.jpg",
+      "sha256": "8e1b28f0733588b23def605e03860e6b34328f2b231970e7fd59912f4b3e7005",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000413126.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000413126.jpg",
+      "sha256": "0cb74413ed1ed6b9041449c2088f36e4a3282b74b54ef5b7cc67cd19f19a6b3f",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000414510.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000414510.jpg",
+      "sha256": "f6f2620707df79c606e0c1cfab462860ece49bee7768f0fb2dbdfac7bdf8346e",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000416991.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000416991.jpg",
+      "sha256": "939f11f245c93ee8d06b8f09c5d5029b076b81147e03e062f9982ac6ed57dc44",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000417547.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000417547.jpg",
+      "sha256": "1281ed8b57f63893ecbd048fcd34a1005e39d5d538de2d93685d40cf982082f9",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000418692.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000418692.jpg",
+      "sha256": "5006098d6cba04621c2d232efee2380ed765d00961e9dc84973c0065da7989bf",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000419216.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000419216.jpg",
+      "sha256": "dcd0727a0aebd5ea6f7fce2dbd0f5a8f61b640d73aee66e8a1da24bf5cd66f98",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000419235.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000419235.jpg",
+      "sha256": "6342ed039079188fdbf5cb32ddb129b14b738424812eb8dfbe2356d99358cead",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000419974.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000419974.jpg",
+      "sha256": "eff82e4b2a14a39e1f76d1ef1f4dc986866d985f679367e45c8c071a1f4078cf",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000421955.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000421955.jpg",
+      "sha256": "0e38be14f9dcdfd7e8896ab0a36f0fdcfef620f6ce310e0361576b9bbfd1e6ad",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000424247.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000424247.jpg",
+      "sha256": "41335962833f77df020f7eeb0a8d141ef1f677480a0ed9acb275f5be2d52727d",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000425906.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000425906.jpg",
+      "sha256": "265dbd0519c54710a66ad16130a235b529e539c56a11dcdfac8f15b98124f62a",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000427901.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000427901.jpg",
+      "sha256": "bd7fe4e67c71e478f7187af4529ef9ee06029e11e5422fa2c47e43b9702e74fa",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000428218.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000428218.jpg",
+      "sha256": "b53032a3f28959b625d5bf40339468edfe7cfaea28e5ceb61d5b99db04f89c03",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000428263.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000428263.jpg",
+      "sha256": "fdaad164fadb6e5a30253f8a275dca059c5ff6899958d2160ab45d0480b22446",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000429706.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000429706.jpg",
+      "sha256": "6128153c392ba5d0d176d893cba8dcb63a5e6cf5229d4fda397d8083161355e3",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000429913.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000429913.jpg",
+      "sha256": "dfbabec886ac57c9eeee49eff823fa9750357d36804aa961d443516a5f97c1a2",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000432657.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000432657.jpg",
+      "sha256": "b985f23a11baa3c02dfa621be0ff3042fbede11c84c5677b123faba37621368b",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000434746.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000434746.jpg",
+      "sha256": "96dd3ba7e85ed7d93de880a7333dffda3d239bbd6a9a75f8e72d170b77162539",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000434900.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000434900.jpg",
+      "sha256": "5d1face2542a619e1fe1d0c59356bbd0b0a115ca7906037cbc3158a2b486e4ab",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000436992.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000436992.jpg",
+      "sha256": "4209e80174dcf635045e2f04189ea78122b6aff90a7b12f79bf6db21a586948f",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000437262.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000437262.jpg",
+      "sha256": "575d5204f3e633aa427c00ae7f18530702e6f6dd2185f71315ba43df854a72ab",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000437373.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000437373.jpg",
+      "sha256": "af479a10a845229c4243040b8f29ee1fb71f376b9266732c5d9165ab91ddf682",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000439854.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000439854.jpg",
+      "sha256": "d6e7d64034450928727ac679856ac954dd617129144f713e29beb0cf619b5e16",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000441293.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000441293.jpg",
+      "sha256": "835ba07ebd7b0717a15db0b0c183a9c531ca6b98a319d9ad3c741733ae50f1ce",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000442746.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000442746.jpg",
+      "sha256": "a94c822ddd934183bc868b4a03c61c809a87bb1cb0bb90ccf1c5c06531bf94fc",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000443784.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000443784.jpg",
+      "sha256": "e99db1d71dfe66657c9ad7e59f06cd1f75f0ba4462013a1722b0cb72be39cd07",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000444817.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000444817.jpg",
+      "sha256": "eda94f738353784f90a169ab45f63b103be577510813c0c40a61d9ee84a85b7f",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000445008.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000445008.jpg",
+      "sha256": "b2dd2093fa86f6f74ff229caa659f226afa569241321e1250258f8369cb3cb05",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000448958.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000448958.jpg",
+      "sha256": "5b84156355f9f03133be581f3f741d574bf53c0ca1433ad52a5c4db98315e233",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000449432.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000449432.jpg",
+      "sha256": "8f9aded677bac57da1d4b55e370dbc97456b332ccfb5620d4cd20917843aa830",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000449963.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000449963.jpg",
+      "sha256": "753eddcb62abd53916c14ae36319e844872ef3a4135bbed439f7834e685565b7",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000450359.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000450359.jpg",
+      "sha256": "e0d1869862a72b647d7639a34c6e4ac1c6de5a4f10d4eea1c6ed590b6df3dd66",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000453724.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000453724.jpg",
+      "sha256": "d9b769e834fefe1ce6064ef0fe304d2f89a6aa9550cf7fca02c90f2979b88b4f",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000454478.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000454478.jpg",
+      "sha256": "6787d41100cb8cb92819b684f029c86433f84fb234759e00ee1ea0c6aa9204a6",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000456730.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000456730.jpg",
+      "sha256": "ded6ce253984bca903b64c330e58b596e5fab447bd5cf6f26061eada256043b2",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000456969.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000456969.jpg",
+      "sha256": "50a590b0d80116e4a0d671e735cafedc8c5f162a49309cc6b5d08d58baca812a",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000457400.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000457400.jpg",
+      "sha256": "2c2e694ae5e99c3768a9e3b98af7a5a1a4e514ae61d603c8d899216b51fc3e7a",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000457718.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000457718.jpg",
+      "sha256": "9cec93343a78167bf7024ae52cd40d5f90329165e64f6c0413ff4ae5350900f5",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000458137.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000458137.jpg",
+      "sha256": "b53c2f8c435b41a05369ec481eed8984bb6660e5ba383e6e64ee2059e33703ce",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000462466.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000462466.jpg",
+      "sha256": "9aa9d4f47b356908e8f606e72d2232f2cf201140a9dd375f1383742aa2621b47",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000462904.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000462904.jpg",
+      "sha256": "66bf2d89c61ed4b4d550a86e18856b54e2358b4df3a42dbd3062370842754d4a",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000463290.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000463290.jpg",
+      "sha256": "816ecbb4466fdedf4ea20cbcdc7502e7a212d778c48adb6589f06eba6b3d3fd1",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000464831.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000464831.jpg",
+      "sha256": "e24e3e720dc2d95d6db25c48b2fe72a0af76dc102b23f79106dcb24860ede6d1",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000465404.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000465404.jpg",
+      "sha256": "f164cca50a082e9cb437fc91005f63285f54c7ec610d8cb31b98e413ba93d852",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000465556.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000465556.jpg",
+      "sha256": "6fdf65b8d11d0df8e3215fbf89732918bc88b06f3bffa609e901c5f235ca85fa",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000466766.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000466766.jpg",
+      "sha256": "ccb3693be2c1494ae7d17260bed566221d340116b5453cfdaef63c1d88ef3247",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000466840.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000466840.jpg",
+      "sha256": "6e8dbd9b9c0d5741006c799d93b95350eac69d913e73e8c40f59d8daf7d154b5",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000467696.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000467696.jpg",
+      "sha256": "f9e190ece15a54f63b0f40fe71d98c05f5ab83b33459801b7b8634eda1446db4",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000468603.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000468603.jpg",
+      "sha256": "2497bcd0689d9c4a9ccb85395f27f50f48089e7fa3df282ad0face7d0051e16e",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000469859.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000469859.jpg",
+      "sha256": "45b1d6bff4dd0ff75fa361aaf5f94a1b18b2bd2aafaac090bf4367ff4dadbec2",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000470746.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000470746.jpg",
+      "sha256": "d4daf387799e5416fda21213ec9119a9f515050712b9f7e6586257b0882790f2",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000470924.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000470924.jpg",
+      "sha256": "47ba4dc69534e8710521807833e8ef4cada28af46ee4d985455ba20483d93650",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000472904.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000472904.jpg",
+      "sha256": "1e4d18a553d1e6cab96efbf972b9d7be669f4bb16a760db4303aae90177e789f",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000473219.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000473219.jpg",
+      "sha256": "83ace86ece500600f603633e60a76711270ffee6a7c6ab36bc68f1ea12cfb8d9",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000475043.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000475043.jpg",
+      "sha256": "1ec6d31056c028d689f61ac2aaca551b14bf91283c8ecbe828a879ada33d3577",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000476233.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000476233.jpg",
+      "sha256": "42a28a0200409f3841972b415642568fcbd7404c79f399c5cb30c3c53fd0763c",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000476412.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000476412.jpg",
+      "sha256": "d7c25fee6468b5c11b90eaa5e4444cd49230f69f58ed76aaec4ffd152ad3cc62",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000477305.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000477305.jpg",
+      "sha256": "b05aade9bba52508e39549ac0281fbdb888c19dc30a6555a61a846f3db7fc687",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000479466.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000479466.jpg",
+      "sha256": "7600062ed0209c9514c0240e4c9f1b931c77844f6c93e61e95f8386d69c5a54e",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000479950.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000479950.jpg",
+      "sha256": "bafbfe0849d19f0ee795abc3bf987b142603e9d81162ffded6eb6497e20cfc1a",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000480210.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000480210.jpg",
+      "sha256": "c69bb96e4ad1577ad7899263e0cdf86a3953baf79729e61d631f74b0ed7850d0",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000480624.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000480624.jpg",
+      "sha256": "f74c621b79be50a67e60b16068245b20892baf3dddf812743b06a5743e24b4ad",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000481010.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000481010.jpg",
+      "sha256": "09fa35948050d07d5bc1a3a254650862fe7d2510a60b3fa91e1fc6f73dd47f93",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000482808.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000482808.jpg",
+      "sha256": "7f20a10f5c269eddf0c6c4ac0c0c902d1c1986eb632ab34b41917fcd10e72794",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000484351.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000484351.jpg",
+      "sha256": "1c1890dbb87c386fdf3cce1b47701aff184c1d995b1a9cec232b5394903fde0c",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000485483.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000485483.jpg",
+      "sha256": "3b3be76008815a5375091f6673f0a804efe0889dfe41d03b92232bca3e7156bd",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000485580.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000485580.jpg",
+      "sha256": "8bfcb96e1e67c0e2f7f585e2659fc446e96561e24e07d778a6e25f55621456cd",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000485673.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000485673.jpg",
+      "sha256": "686dd772c98ba121fae4f9dca775902b42f70bc6a5b6e0a99d76f6af1cb1253a",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000485994.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000485994.jpg",
+      "sha256": "5a376be6b2b2eaa5f690cfb6db0a677dec733732b71a4482a05d4f3af1e0b2d5",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000486457.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000486457.jpg",
+      "sha256": "b2e056a161dce829402db43dc4da93beac129cd5a36b26a5291c893d7f5cbd57",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000486846.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000486846.jpg",
+      "sha256": "ef771d1631c788e039bc6a45047d6f61bf93bc66a2a4cd5828d6c289fe355e52",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000487548.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000487548.jpg",
+      "sha256": "45d4b64011bcdf22e50a94c6e5537be362a7586b00e98ceea5133c33ebb6746f",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000488756.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000488756.jpg",
+      "sha256": "62f70fd51f8c66e7e5c34efd196b3fb492f4aebb7da1d427f0837b9fe655518d",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000489944.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000489944.jpg",
+      "sha256": "03dc41e4ff8b7c5e3fbb312b9f50f2370b618c9c4f59f65dc3334ad7fb5ddaef",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000490280.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000490280.jpg",
+      "sha256": "36ef63c5cb5a83e8aad34a019a41658a32cba8cda92ff6965ff5dd1cf3707b72",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000491008.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000491008.jpg",
+      "sha256": "adba5d9ca186c6ad18cee3fe6a87b482167d2a39ac37178a9752aa3536d4bc8c",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000493509.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000493509.jpg",
+      "sha256": "86bf1441983b8bd62656b98f48daca294d5689bafe9fe1297c3b836bc5b146ac",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000496768.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000496768.jpg",
+      "sha256": "330c72003d259356a01d18a751f50fa979a26ac527697f7a09098a09be6c533a",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000497009.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000497009.jpg",
+      "sha256": "dc6528eb30087476f7b2042c5071b8ce4cf40ad2a8abc671e7bf1e9d393d21d9",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000497599.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000497599.jpg",
+      "sha256": "4bde154898740c69f124650678a4476fdcd29a6095cdb8d467c614c49d40407c",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000498940.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000498940.jpg",
+      "sha256": "7dbbbe577b261df99377d7f3734f45a068dd170ee0f22d91a739c7e92f7c3850",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000500833.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000500833.jpg",
+      "sha256": "132e2484633ba57398486f672ad9bfa24c3eebc486d1fb011ffe6a2bb185b926",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000501824.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000501824.jpg",
+      "sha256": "cd794df28ffbc7f6b6ec836f90a68e302ccc1674c36faa4fcd6ee3d83d750f2c",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000501982.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000501982.jpg",
+      "sha256": "164c7cbf6d831d92fd48fdd0c1aff70cc9ef3cf6195a3afcf5e6a20124f98dbf",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000502240.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000502240.jpg",
+      "sha256": "3dd42ef6524aae5ec7e8651a7437e1d77005256ce76365125a7470cac81ffee2",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000506489.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000506489.jpg",
+      "sha256": "9d87715b8b975dea8a3657d829410ee608ae23f9ee1a044d53f2bd22229ba324",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000509811.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000509811.jpg",
+      "sha256": "30198e4809952a9c52fe3fe8d6671eabed9f6191d302a2ca9a4818848e79f8db",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000512830.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000512830.jpg",
+      "sha256": "8edadaf8e81f11d7b17b223a143f64eb133286c949180775786ccd3ff9f76437",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000516116.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000516116.jpg",
+      "sha256": "abbf71c5969f2a346d2286113b095ff170e47b130dea443f37d32342b91fe746",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000519193.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000519193.jpg",
+      "sha256": "8f804d1deb2224d329f972e2b99774a1ff59ae448556d7f5881b37ff0639f145",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000521819.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000521819.jpg",
+      "sha256": "537c9dc8eae4ce15fca1aad1cd2e9707aa35c4ec7dbca1e403634347260a0171",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000521863.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000521863.jpg",
+      "sha256": "c11e1e3500a029b89c32d5a16fc142933f10fd7ec45e573da0a19c247e4c570c",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000524333.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000524333.jpg",
+      "sha256": "541e3b81fd421d24d810a1e03eab2de779f5c6c1a49e2c8d3de27d867cff5f0c",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000525682.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000525682.jpg",
+      "sha256": "50cea168591a741a03389feba47f219b343cf22082b99b3dc218a917ba141adf",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000526257.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000526257.jpg",
+      "sha256": "5af38029089275d321a6f9e7d9f330a0c09eb160466a9e9912ac016b14125554",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000527248.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000527248.jpg",
+      "sha256": "8327f66a001447883b436d163f62b1ac9d59e75375b0e11b73d3af01b24bf4b2",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000528714.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000528714.jpg",
+      "sha256": "a1aef06b9ec661fe390d69882876072026481a138588d388fcb825e2b9a7ad5d",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000529806.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000529806.jpg",
+      "sha256": "51369b502fa63123b858021c9e9ae1059acc1e4ecaabe3b0a20433a242defeb4",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000532216.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000532216.jpg",
+      "sha256": "62721296be59009bfe97f798cf571169082e46b8a05f9030807236d230256c79",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000534734.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000534734.jpg",
+      "sha256": "c90b8e9ae45fe46278082e5a8128a8bd023a946f004c42c5fef58aaad21b0be4",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000534784.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000534784.jpg",
+      "sha256": "97c10b57678e37193d9640a117ef55f254d91c775f9aa230b96014b045d9034b",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000538163.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000538163.jpg",
+      "sha256": "28eb6f647e751c1835f4a1313cfd829d1363c4b27944638f0df0f7bb87dc1256",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000540253.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000540253.jpg",
+      "sha256": "e27f9c130e130ee09efef13009f4e5a9ba6011e9d3d3dcbdd768dba5765ed3a6",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000541123.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000541123.jpg",
+      "sha256": "1806e9f95eab844099d6f07e24958c3411a8085969d3f1297bf5e29e10a2a7e8",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000542127.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000542127.jpg",
+      "sha256": "5a0086f9f1cf9ba806022f5c766e3991ba07cbd816b65f64fa5ad8a7a3734abc",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000543547.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000543547.jpg",
+      "sha256": "e67209bb6dd8ab93385fa9d76feb88f20fce273c8d048858460f7b2853f61333",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000544322.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000544322.jpg",
+      "sha256": "e675c3499b5938237590e92b6ba75ee09a87681bb5d632627de4546f8c038691",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000545289.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000545289.jpg",
+      "sha256": "830c85e2cb55c8b37f93449cc406f16dd864d5c565bbc9f4417464380690aa35",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000546091.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000546091.jpg",
+      "sha256": "8b963e0ff5e41a7fc5c9bd07766d4468b5e077eacacad5c9dddd7881abb59cd6",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000548962.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000548962.jpg",
+      "sha256": "e7a373eb2147e4d5a63bd6795eed47f7d3956e744db18d939d81f0ee3874242c",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000550552.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000550552.jpg",
+      "sha256": "7706302d1ae217a6a6b50453cc67de1dbd340ce3dcc0f4efd3c40c1cc6b5c2df",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000552273.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000552273.jpg",
+      "sha256": "d8a9ae63ea1f5a7ed6c0e9305e6800df88039ffd8bfcba3042b1bf24af0bf80c",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000555461.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000555461.jpg",
+      "sha256": "cc0abff9aa77326bd6c10d4a39bb1e3707b9d7ae3725c708d6f8ec8efbb06f2d",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000557709.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000557709.jpg",
+      "sha256": "0a0949a314f8f0c5db03031ce74c5f79ebfa47125535ca9fe8ee1bc098c8bafa",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000559773.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000559773.jpg",
+      "sha256": "faa67cc32245eac8faaefb3df1c41720a4d4ff91a686fab91c2f9a680697c47f",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000559842.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000559842.jpg",
+      "sha256": "3508dca3aae80f0658068368fd674fef7871ee48d56263b64be2ca868c769832",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000561314.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000561314.jpg",
+      "sha256": "28e826ac92e568247c2325c25972003f3f480f5c5b984bc5be25b29978a036e7",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000562622.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000562622.jpg",
+      "sha256": "b41a279a155e62f54b135b96f8967c6955b8ee11f65083735cf0ba78b4b44c0a",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000563648.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000563648.jpg",
+      "sha256": "451a5b8c8c229bcede3609b2bb77464ea038cebd987c628c7bec4b89481180d2",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000563909.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000563909.jpg",
+      "sha256": "8161819465feae6daa70d5723c7250dc58780cc484af40b40a1944d392cc28a4",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000564336.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000564336.jpg",
+      "sha256": "259fb73d152522fb39114a5f861e97a8bebae0c0c4811f37efa233dd276b4d4f",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000564352.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000564352.jpg",
+      "sha256": "dfa71db667071b64a9119ee7fec26d1b1523b464526905e8190363674edd0c4a",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000566651.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000566651.jpg",
+      "sha256": "1ab449e83cb0b00977a742f2f31640a73f9396210d9b0397151a55d659364a04",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000567304.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000567304.jpg",
+      "sha256": "daeed44cefee13b60ca184e60cbb57162ac7b43ad910967b14c8e7d0a0a59eec",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000567877.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000567877.jpg",
+      "sha256": "9527231e06e979bbd2cb21b203498b34f84f979a993eb2079160bdaba5f0b9e4",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000568148.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000568148.jpg",
+      "sha256": "28e276a0e7f11114617a7349ecd7ef82969634837913c95fce76155f54df9c6f",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000568502.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000568502.jpg",
+      "sha256": "2af258c6d65540517d37858813dbe1c5306bf180acda8b1cd9d6f394a9cce63a",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000571718.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000571718.jpg",
+      "sha256": "dce1a732ac3d4a47f05c5013d25124d576d1f8b2127e75b143023f296f79c83f",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000572081.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000572081.jpg",
+      "sha256": "5874c218293b6c786b872abcd9fcbdd9e95dfff6bc29a756b6cd1a02a903f3a3",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000573647.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000573647.jpg",
+      "sha256": "19a661d599fe1c98b300ee5315f214fc58fd7d18c7a161c73142c02e170ff420",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000574282.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000574282.jpg",
+      "sha256": "5d972f5585eef506c73f3f6f45ec1476b81d2a1513321354388f2df59b7a195b",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000575901.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000575901.jpg",
+      "sha256": "e65ee72148cebbd88f199f80672d3e89944e280e837c9ea07faecb27f2f17a17",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000576385.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000576385.jpg",
+      "sha256": "7a51e8deb3dac060995ad970ac55737679a808bed686edc9dddf94ed1103b91e",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000576650.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000576650.jpg",
+      "sha256": "6d1fcba6cb62482a0088d45464f2b0048c064fdeb9d10e9f2d1f8c03f0c32484",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000577614.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000577614.jpg",
+      "sha256": "e0cf1c9dab4ed05887eb46bcba1405f92f1d42d76f1d225cd7ed3bbfdc26226b",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000578330.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000578330.jpg",
+      "sha256": "ad30ac250a8698db7894ba966e046c92bf08bf9e3c47b4f2d4974ebbf99bd845",
+      "dataset": "coco"
+    },
+    {
+      "path": "images/coco2014/COCO_val2014_000000580542.jpg",
+      "source": "http://images.cocodataset.org/val2014/COCO_val2014_000000580542.jpg",
+      "sha256": "e86c3dac73064ba387c8e0307604d0d82eab25ee6d4c68a40fed46681e5b7265",
+      "dataset": "coco"
+    },
+    {
+      "path": "videos/charades/07TCM.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "e71e91593af2100563acafd8e9f9773f07b42aa7386d5fb2bfa3e33fdb330984",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/0MK2C.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "e6beda16c0578cc6589383752f506478fd60e5a823260ea2af1c4917b992f974",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/0R4UI.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "d75821c8f603b706dc456f517541a3e16eed91c11471a0dcceaa9362d2d90015",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/0TM53.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "af0b76d986a2ae3d3de786da2d16ace2277bbbe1406eb096989469d9417b0d9b",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/107YZ.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "15d4a540a5e066b2eb4a6b678c48397da643b981073d0d51ec1e68516228f8e8",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/1HZGH.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "1b65a56c8740c8d71c18407c0de1c694c68e268adb7e06a2ed58cf0fb92d176e",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/1KFLX.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "f0dce22e136e46cfdc83569b59dfaaa5684196eb8a735dd51ae489d8c6e7899c",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/1TAMK.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "57460c6fe220996ae029a0728df14f005db1036154781c141662923f7a1f44bf",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/1WWJZ.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "06a54bdf0edb42ea78c12660d35f2f70a37143b9ca1f92fc6dd2fa64a09dfef1",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/1ZWPP.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "90405395b41c9ed12083de9c4c1e5aa984e8142ca0442b38778e498861a01366",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/2CJC9.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "a57bfc0657c77ce3d75c8916322d3463bf529025fdf858aae12c9b1f80adafb5",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/2KMGY.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "5aef1765c9d6de0b5a273f9a37712bf60c013e6def281177b4e1a66cc921be99",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/2SSGN.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "0c2b3709409ce9320db28596661295ec613fecd5d42196d1fb5d63b71f5ade63",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/3KDI5.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "5b14c2629f5eb771041b56016c2af13f7ce505315763fb8522039aadf824343a",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/49QXY.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "8f84063ebc9595b496642162d2ff7d1fee714d214eb526c9c02093a77d08ae21",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/4Y8FU.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "0a3e27186a276c0632e65e590a8183b11a449ebeaac5b15ede4fb23bf1bfd5c7",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/541JP.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "8381f751670ab24ef1e614d204a62f0d8d767e02c705a8dfefc422a5613d281e",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/55NRK.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "e55a54536f0926fece5a5e58944d5c5082054d9afb373c2251e68ff00f7c4687",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/6ALEL.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "ed0cf30e9f866057cd97675e7c1036269db40a6b00ce72134da638f0f061b7ab",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/6BXG4.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "9bae07ef1a341fc846b1577ab1e76ca39b18ad778d7f342532e3a8a0fd8fc0c0",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/6HHCU.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "24199a125b1915d86ccf0fe6931af7a6e58c9d0cf1e3a5acbf0c69c6931cafb1",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/6MJGP.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "eaa65b5063ccd8e5e64c988a7edf89913307b4d6f73b39e8e9e7124be0c63725",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/6N4BD.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "4ae9caa31971ff334e48ff240d7dfb2724f9e6f0423900e8cbd5201871f0a0e5",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/6YGBD.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "9d1e08badc57e448f2628070ee287507dc67ecbdc043bfae5307f7c6a3a02b05",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/75HWR.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "234851c38ae39305f87b117117589bbe928d6c4c7558d4dd36c5484a2e2da276",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/77KWE.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "68a88ac8dfc8dda657255de66513cc6d0a356e5bef009073edeeda36c7478502",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/7XNAI.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "e28078c45ba8c7d3a652c4fd86c886deb66756db405d13611f13f7055e25d98c",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/80E3X.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "9de98e617efa0c70d65639ff96fe4bbc59e757d6eebbd74b739c809e8151126b",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/8YFD1.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "277bdd25d74af1634e52c448884ab9c91d925dc4431c0f1e0c8ff2c1b9362612",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/95HQC.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "cd7887b1b4afa2ad918f5276644ea56c6bfc73154d97ef149a5bec1c96a63490",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/974TA.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "704c1bbdca9f5aaafa3c374a15a84d87a13f96974b4e5b42c43d61bf14ebd694",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/99596.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "5566df52fc1bd1bd5025c8f14570061b048bbb441c7f36762b7cf10dc30b1f74",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/9GKCA.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "01c6fbe3924500907463900cfe6fa816939ae56aa74d13a3ff9098240e69e49d",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/9X208.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "136f115d78f1b559d4ef2be30098107aba9781c02a308f6014477db409c92f81",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/AHLZY.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "47fcfa7318af497fb280bf1014a81376a56289f205beae87beae32b9ac241bf1",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/B4GM6.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "1b7f98c12199c19eaf43dd76e569b383a1133b0ecaa6a0dc130dc8fafed44a13",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/BDNMB.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "3a3e08b84e5fc53773a3758fcc6c91826bf2a2fe1c22174ff793e4697b3e7b44",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/BRQBD.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "754025d9f5de40be90c9402bf11005a49d10bf0ae8b91e4f834cfee2c3c74b64",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/C4HHB.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "90eddcaef4164f4cd615788ef7aca008bb5c45dc1c6c7bd3f64b3fc21da1965a",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/C9HLB.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "b98056f4c2e3866f0c9ed539cff5cb009fb9feab2f0e4731aaa7a3e37613b1b7",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/CH0PM.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "974b7ab8fefff20571ac9c1ee9e15d222dfb1b90488607b97409fc39ca041fec",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/CNVZX.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "2f03856fcf51377340987d7bdc4d96814f4ae1e5a5b331d6e41629e9d85528ca",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/CU9RE.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "dd9486587aaf159ba4d4692b1a3ecef10d4518f1bd235c77dcd93ec557abe84b",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/D2VU8.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "f32e7ad8229a61dcb7a10b664f456e76e6a8077029414a8540e78be05ab2013d",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/DJMZC.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "032064db43a410e90796ed69504a1eb27e1652fc9d57f848538ec6bf8bc0ab3e",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/DPBID.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "f69b20eaefe6659a8846be4a1074bd7bacd642a81b1c060a7ec4e44f13dcfb06",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/DRT60.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "b3a1da90baf950dee0042d0434a72a52c8eb22a2978f9bb140d68719f2049f90",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/DTNFC.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "3757cdc01462104327da58311847072816e8270f69ab4bb3b3cd6e99c0fbc3d2",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/DUZDL.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "48abcb5a6d1be899072856df955e84316d2ce87f65c02213763c9604e27ecf72",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/E51QT.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "48ae6023f7921d0b2b9a9b34cfd63ffc18cf8f3940c457f9f9077bd725dce742",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/EBOJG.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "84222eafbb986f8f5d15712088e4b717fdcd95f437549ed3f314378ab7aaddbf",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/EDXBD.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "bcde2775a4c060d47956b190c40d0df2a4f596d356ef6f2b2de6e088f588b59a",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/EG0VZ.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "b713b1982f8e10266ed9f7b80e8a54f701b953191433708ef4b8d1f47faef29c",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/EMV0A.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "63282e22d938602d0b9d802101182b162e9d6b13be3d9c5077389cd9eedddf52",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/EYZXC.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "972daf38ecdf091df6f5f6e53ec34473ad82e27eb61e6ee9a62d2621c8bc52d3",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/F1VEE.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "e98c90f80da9624b22e0683a48affce8522cb818f29e0feef25cba39c7b71415",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/FBOF0.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "b68f651ecf4ef57ad78b03acc65a38a652bcb4c28864a4f6bc9a9664fcc776d8",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/FL7X4.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "18475528713ba85ee7590607ca067c8c36ebed8d11c7ca11ed0e524ad527c9f8",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/FO035.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "6fe379a011db1ee57c72a2e0746547200e0f8197eecddea44d3d8b415b181ac8",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/FPQRX.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "71926e2cf79c54881d2368f4f0436b13b1eddc144f982043285bfb9558295596",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/FQ6OB.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "847fe44076b9692b07a620807c167de6a386bce13b7e396120b078bc031481dd",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/FSWT4.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "29725e45816c4cc2503064abb37018dac2b83fdf61bd811781c8504ff8cb926d",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/G8E71.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "5f05df992870bf9e77b967ee5aab25ab596c12d8f4b9cf55d5a3b713b87a030f",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/G8V6N.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "2da4a1398a2d779c5045bf39ec81934de2354b09d8f5a5a208b64aacb1300178",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/GFFJM.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "e3ec7a71751e45f38e311f7dacfe959c291c7af80d1172931092235e70fa4a40",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/GOPZI.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "b610d309ca91681c86fa2688b7f2055cce78007226913a5c5964ffa8209640eb",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/GT43R.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "39bfc5405d1f3374a940a33d2aa4d597619d6a33ba71b3f41822d37f4b45187f",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/H0L5S.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "10b59536a95d4df38acf187d53b10c9bae054a557b225e0e8ec61a42d39332a1",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/HBPZJ.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "ab8c99ef0f77fe38ad1d9c41693ee0ab350e8bb17f00cae53e4dd2f4d2aaf4e2",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/HC5JH.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "0e6039ef974f9fcc93fcc37cc0abf34327f4a044c7dff2dc9f3e7448c40ed2d2",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/HZSDD.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "955588e978bda5e80f100087229b18e3a488826b99184df1c794c21e6463dea6",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/I6NJ6.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "6b85003e18d4a4dd947d44cfd9b1a6cbe382b053bf5debcbf1423a6bd74f0eaa",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/IJZI1.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "adfef270614ec2f8fecbd9f8f0edea6b07552850603b37d48ca5ae9c266a1925",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/INQNU.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "0066791a0247e0713587060cee31f9ff0682143aabfd1591b88b368aabe051ed",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/ITJIY.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "812fe89c40dec37a5f969738b30d79c1baad89e39277798a44a0b85198004ab7",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/IWCXM.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "faa8d63844308ae5c8bd3a04c8350332083a80332b545a9968d41545a8de14ab",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/J6JNK.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "3c5b4bf1a271ba2fdc32124d61034768091da834fb0374f81bf074fa74094193",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/J84TZ.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "8a53090ba085817490dcbf12add80afa9f48b06b52e9fbbb04d893dcf303b320",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/JI705.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "336086657dedf51161362fd0213d81b086ee8e10197a56f0be02e82fdfb19caf",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/K801K.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "6777c15fa95701a96fac7d931dbfb221bd20b1c6cdcae0e8c947eb2ca84c656f",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/KKONU.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "fef8a1119263e96bf38421bf3a44fb07a9809cfe86788e393bb9f141c63f97a6",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/LFDQF.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "75cf2cbd3f244f7d56a91c985b00532e266b81c31d32d243c48729b4c7ba5fd3",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/LLQBB.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "5385bba04dbdfc3d7b369af0eb51cd7be116c2ece860dcdb119f24269fae887b",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/LU3SU.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "3d4a9e34cd727b227e23c866d06d5143d7cf32dd42092422001bd1857c346509",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/M3EAQ.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "e4217a0eb035263d4fc2624016c184c82512f63e3d15957d27c9777058e1f5e0",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/MGCM8.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "f79b64b4d418d841f3698c02e2d8a1dc90bfd1ae8e6d1c977937deb158de576f",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/MQZKO.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "0c9fd6fd8be57e2ed776a361093e91f7342431fd7bbe23c1b875700079bf81d7",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/MSCYV.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "b0020a48dd7f7cce2ce3b254ced1aa517f645e76810bd9536c95cf4cea614419",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/MUAR4.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "3939fa02ecba3729fcbf6f2d893ee6c6164db51038ebe2eaf103a905b27d4f65",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/N1DAP.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "0bae45a1a643fa9e2da5d9aef320d085f163e589bb94bf08ff9638c0aabc1233",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/N2WXN.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "0ca1477eefccc7d8b6cf32017e9f1f8f597e736fe453371585df08fd4acbbcfa",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/N30A9.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "d9cfaac2ad78177c0338d4c9cec75a85e17ee1bb2e8b103da4227559de284ebe",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/NMC3H.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "89f1a9fd763e6d800f14a413039a90666b869987f2c0168cd6b75ab5bc376558",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/NY0IW.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "eed866f84230b0c166a07fa2fd360a07fa20219f02a42ab079c50c56411da0f9",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/O5D7S.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "a78428cbf12e56adf24a1742fa7e449bc583f377413a1a1609caf7fc94448c4e",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/O5V8D.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "da9ec5ce4b4852725f08fc77092c661078541e64e5b8810f9f71f134acb3b8c3",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/ODM20.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "07584f8629ca3233220342667182bca16f0c2089e07f80162b0ebb58f29740ea",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/ORD96.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "161efa8b66ad8a5266225f52720c39b35e47871b44d1145ea099f8b5c66fdcbe",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/PHN7Z.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "f24b8bc8d5bcc5c7d5f5632ad2718adf3d3b2aa7b5eb15e7acff229f31e747c8",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/PPCWE.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "06008798617adbc21a40ca1af754ea31b7d8961f683bdfca2e012480729021ae",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/PUA7P.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "3622fc958015613ab1301d137180d90d81a06593613817f355ac0024b110710d",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/Q5Y02.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "ccea793cf5263a9732d4c14f593f0aa59075a290586e848d5a3684e93b4c3133",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/Q7RK6.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "65cc72fac9c65d7851459aa645b59fbe83735cc852cc918e47905e0d1c4e9ab8",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/QFVMA.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "36e4cd612b19b8bd14ab4bd8c148d93823e2af8ddc771fcf9cfd2812462cc7a4",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/QO0UU.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "ca6dc18a4e3eeb031e0edc2a3831b5d5de9dff7e91141d7f8e3d034f7e4ef79f",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/QOYH2.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "1df61c4f792b6dd8f147201a68bbd16b1eaba679c306e07abffb96e5e0a29f34",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/QX89T.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "9b49d311fd651ef0a901959893f14d681682572ddd5d5f984b1a4b100f11ff98",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/QXEWB.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "dbaac9c2fca502aa482da8b2187537af05c2b6e0460503a9e44efccd83258096",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/R4BTI.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "b358e2deeb1068abe075355b76bee5b7f019201f3b852a750de43ce9aa41f559",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/R55C1.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "1389e0d14a1a3e8452186eb9a81bae812cbeb8b3e2b657b9631b52dae7845e83",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/RCA3E.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "89107d3d2ce56606302b209bedb71132681c6428928e72c31e0d543b41304164",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/RF4OI.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "bfec693403ce6dfe2a67ae4798696528a1f42c27c3958b7e1a3c7e82b447d512",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/RIE30.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "de30e4814892e7576797cfb5affc4caf6d0243b3c38f53a9ca35bf1ffcdd21cc",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/RRS54.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "130a6d9f250e4a260c802edb8b10a9f357c1fe1db847af55d0205329cd726c6d",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/RVZ7X.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "25c8c3f72c6d9764bb131c1e81f03f7e1e4897aa1e7f37c7ea65f5e038f45b53",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/RX6R8.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "44fe157c1d71f6e9305ffab833b3704baee06a14fb9f820cd1c75d4f68686133",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/RXCQR.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "af279de9d3c0216cf0c4c7f0565f0d406afd315fb5ecf9a54b0c6ff71362478e",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/RXELU.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "eb219959bc5dd5a33f70abd9b33a0ccee7b79c165aa17f2ea5ed3ce962cbdcc6",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/RYDUK.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "65d14dcf5ed4776e28fbd31f8b0f44112d4e2a7af2427e547842d3940e0dc4b9",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/S3FY2.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "1f92a87c8303786977ea99fdbccad311aef663c8b3fca1f22eaabb80b2cedd48",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/S591U.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "3639826a54b91c485d478ab4cbf733f5ce462660910accede28f1c8b0d8321c3",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/SM0HI.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "27d3178ccd192205e672577c82dc6f5d3372f46968fe522d7ca923bf9a61c640",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/SN85M.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "a4c886ecb9c0032280d2daed4c3ce48a1dd428305bb64187915570e2cc49a26f",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/SR8IK.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "53d871338685c621954ff14e58460ad010e87c44f217a24bb329b98cc678628b",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/STYTN.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "689194f725be14b7a7b6c18bdfe1d7f51e943cd8d75147205335fcca0de48b1e",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/SVO89.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "978c2aa5ac1303e91c4f9dd03b092f20684bbf855c10ef9b8858f15d864a7270",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/TAZGF.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "3a65fb8cff8e60984053a9fdfe2a8a9f54c05efc9da70da301180f7e830ad41d",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/TWZA4.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "7040b7d55028e78a0420696c7ccd2d4665e1930b9dac7a1dc9c9120184d1f1b4",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/U08M9.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "1d2bd31de139ac993fd57ba27700fe6c3fc8a5395d4807c4d3242354b15c5f81",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/U5CDS.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "9e578c3d1bc11a5a0249d77e15d369ca31a57c7cfb3779523fbad6b9fa682445",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/U6KQ7.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "c35644a7d2237a2ae2ad839a1ec5d18fec354ec41d53e5246ede3309a007785c",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/V5XKZ.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "1691afe7d3f982164f1f70e9e0003508ac158419feada403b8ac005c19879e40",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/V6IIE.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "a07f801cbc0ca44f8c577dce098bb0e6d1689586e3099d71e6412e495c95c56c",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/V6RRM.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "851e6d7a5b351ca18fe480f01eb7467b013feb59969c460467f1888cd5cef15f",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/VDK6L.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "8725fea16c9e9a5c8aa95adc476b1c1f102dff52978d6210fa8a93bbc851661e",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/VFTRG.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "e6dfa2a9d8a0c89312b2dcdf453527f14d91f03e564d95014d531fcd5447df6d",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/VIKQG.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "68b98fd58f6dc15b9158e227db34710e12b05abface68893feb0811409941a1d",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/VRXQX.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "978a58093c798ce02a7e295cd11a76aa73f41c3bf09b954d9b278854bd585bac",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/VS2RI.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "9beae19ef3b20951143eb96d134627650ade7d6cf4accadbdf77796bbd371b70",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/VWFJA.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "8cd90a0255a0af2ed023625531ca0e8f485fff876176e2165dc42a7dab61a574",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/W292V.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "d2483448a2254cb97d252eb62409b19caf16a26fdc9af84eac70f70b6391027e",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/WN2N7.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "cfaa926408f383623fbe14076793ee5d9863fa4413e2f32d7b6d90db9ff45bfd",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/WX8N8.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "2b7cddb2f1d5dfe24553cc108e1769d1a2aceacbe6476e4a3e9b16442c0db054",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/WYHPH.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "a7cec1d51d01b73f9190b81776d1f3d963bb0586ab884e3d753e7bf0f5dff2b1",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/WZDXS.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "ea617f59111acf51ee115b9d5bbb1317c30363b13af361375520832f70da54b8",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/X6B0P.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "4bea5e80921a56f20958e358b8e78ec4d6326d3a63b08eacdf6f7fa7e28d0806",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/XDVAY.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "aa64f54be96581320a9b09cf455c0482beadd8658cf1abd70da04a5a2c01fa75",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/XW1LX.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "f72758346f743f871f461c332e2690e5089bbcf26b0ebd8f5f474362872fb6dd",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/Y1HOV.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "6e084c40f49db295176c643f30356adc5fd5a978906608df2680d95928fe5809",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/YHFKO.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "9145c8df5324cf5268082cd950b6738451447c08a4e22b1fc66902b0dd6da47d",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/YJQO3.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "251e150c1f55a2f6eb14069545f68225cf8526e4dbaecb12f54276ee2e8faeaa",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/YK49T.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "486a4914cd7e2b2c623bb28d28e531ed915029a8e12b5acc8079f2d2feacfb78",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/YQ2M5.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "d9f152b2a20e7ba8dc1a016ddc10bd6bdf8475847604c6e73db65f096a8c1b4f",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/ZG1EM.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "8ddb7bf903c8fad7dfde0a80e029f173108b88e52477a1e93f70b5f4952ccb43",
+      "dataset": "charades"
+    },
+    {
+      "path": "videos/charades/ZNH10.mp4",
+      "source": "https://ai2-public-datasets.s3.amazonaws.com/charades/Charades_v1_480.zip",
+      "sha256": "69d51f4ccaed7b3e42c4fc4be40fe0ecdc9da666fcff1c1310b8840b902dea55",
+      "dataset": "charades"
+    }
+  ],
+  "temporal_pilot_frame_check": [
+    {
+      "video": "EDXBD",
+      "group": "temporal.timevalidated",
+      "frame": 0,
+      "expected": "b6e1a2faf897d8d16fbb27a3cd377bedf41ef541fccccd4fc5d3677ac3ebfe11",
+      "actual": "b6e1a2faf897d8d16fbb27a3cd377bedf41ef541fccccd4fc5d3677ac3ebfe11",
+      "match": true
+    },
+    {
+      "video": "EDXBD",
+      "group": "temporal.timevalidated",
+      "frame": 1,
+      "expected": "7e53b4a3ee05252fcbaae09d02b2d919a8ceba955a4b92cc1d789ebe006b8ad2",
+      "actual": "7e53b4a3ee05252fcbaae09d02b2d919a8ceba955a4b92cc1d789ebe006b8ad2",
+      "match": true
+    },
+    {
+      "video": "EDXBD",
+      "group": "temporal.timevalidated",
+      "frame": 2,
+      "expected": "5baef2557bff98121cc897239bedc7cb2ece3d284cf41e3667b080eed10c9c7a",
+      "actual": "5baef2557bff98121cc897239bedc7cb2ece3d284cf41e3667b080eed10c9c7a",
+      "match": true
+    },
+    {
+      "video": "EDXBD",
+      "group": "temporal.timevalidated",
+      "frame": 3,
+      "expected": "5bae29e229b95a2f33f833f17131fdcfe49da725891be5aeff2a0499556cb955",
+      "actual": "5bae29e229b95a2f33f833f17131fdcfe49da725891be5aeff2a0499556cb955",
+      "match": true
+    },
+    {
+      "video": "EDXBD",
+      "group": "temporal.timevalidated",
+      "frame": 4,
+      "expected": "ea7df69eac483358cc2b2a9c29e05940f6bb261d841aa2af682474a641b4ee4a",
+      "actual": "ea7df69eac483358cc2b2a9c29e05940f6bb261d841aa2af682474a641b4ee4a",
+      "match": true
+    },
+    {
+      "video": "ITJIY",
+      "group": "temporal.timevalidated",
+      "frame": 0,
+      "expected": "aee16aa2744e75e5db55dc89197622940b95e1202ca6a470dc9d3abeaef9750c",
+      "actual": "aee16aa2744e75e5db55dc89197622940b95e1202ca6a470dc9d3abeaef9750c",
+      "match": true
+    },
+    {
+      "video": "ITJIY",
+      "group": "temporal.timevalidated",
+      "frame": 1,
+      "expected": "7a2fe08da53e40900b947d5455b9893ed94dd417632143985e60e28cb305aae1",
+      "actual": "7a2fe08da53e40900b947d5455b9893ed94dd417632143985e60e28cb305aae1",
+      "match": true
+    },
+    {
+      "video": "ITJIY",
+      "group": "temporal.timevalidated",
+      "frame": 2,
+      "expected": "ba1d73fef6f164475c75b0db5c3a63ff2020b949e50c4f371ac19a7bb2e804a0",
+      "actual": "ba1d73fef6f164475c75b0db5c3a63ff2020b949e50c4f371ac19a7bb2e804a0",
+      "match": true
+    },
+    {
+      "video": "ITJIY",
+      "group": "temporal.timevalidated",
+      "frame": 3,
+      "expected": "047858c7b351e249eca2be98b91fff912f9d70eb56ce00020cb768c4bd6934f7",
+      "actual": "047858c7b351e249eca2be98b91fff912f9d70eb56ce00020cb768c4bd6934f7",
+      "match": true
+    },
+    {
+      "video": "ITJIY",
+      "group": "temporal.timevalidated",
+      "frame": 4,
+      "expected": "e8e8fa60d4b0e37a5538e61e3618e48b5eabe7ef83f0c113c0c7f6ce5b0cc383",
+      "actual": "e8e8fa60d4b0e37a5538e61e3618e48b5eabe7ef83f0c113c0c7f6ce5b0cc383",
+      "match": true
+    },
+    {
+      "video": "49QXY",
+      "group": "temporal.timevalidated",
+      "frame": 0,
+      "expected": "7cde633a044befe774a52eb076537f7585fed95ed0c160abe2fec079735f9e0b",
+      "actual": "7cde633a044befe774a52eb076537f7585fed95ed0c160abe2fec079735f9e0b",
+      "match": true
+    },
+    {
+      "video": "49QXY",
+      "group": "temporal.timevalidated",
+      "frame": 1,
+      "expected": "1671c463df1ab92b57a04bc51bc239ee66391036c5c6319183832efd23528a90",
+      "actual": "1671c463df1ab92b57a04bc51bc239ee66391036c5c6319183832efd23528a90",
+      "match": true
+    },
+    {
+      "video": "49QXY",
+      "group": "temporal.timevalidated",
+      "frame": 2,
+      "expected": "3af28b21a8d0af04982b34a2a975e2c8919e69e7007982dca35808bbdff43f57",
+      "actual": "3af28b21a8d0af04982b34a2a975e2c8919e69e7007982dca35808bbdff43f57",
+      "match": true
+    },
+    {
+      "video": "49QXY",
+      "group": "temporal.timevalidated",
+      "frame": 3,
+      "expected": "96b52c77c2cd56fd67afd9177d60108e0e94970a65421d35a28140a3fafef4be",
+      "actual": "96b52c77c2cd56fd67afd9177d60108e0e94970a65421d35a28140a3fafef4be",
+      "match": true
+    },
+    {
+      "video": "49QXY",
+      "group": "temporal.timevalidated",
+      "frame": 4,
+      "expected": "c07eb2cc2d223d7621c13a6e78f1674c7be973a87b4861167b1b79a6e25381b5",
+      "actual": "c07eb2cc2d223d7621c13a6e78f1674c7be973a87b4861167b1b79a6e25381b5",
+      "match": true
+    },
+    {
+      "video": "LU3SU",
+      "group": "temporal.timevalidated",
+      "frame": 0,
+      "expected": "1265591dded26423d51cd33a5b76c09966d5d03d376094425098d327a1a589f1",
+      "actual": "1265591dded26423d51cd33a5b76c09966d5d03d376094425098d327a1a589f1",
+      "match": true
+    },
+    {
+      "video": "LU3SU",
+      "group": "temporal.timevalidated",
+      "frame": 1,
+      "expected": "035341288a9793d22da4099116b6e93e25f6da8fe8d08aa415dd00099f2b6211",
+      "actual": "035341288a9793d22da4099116b6e93e25f6da8fe8d08aa415dd00099f2b6211",
+      "match": true
+    },
+    {
+      "video": "LU3SU",
+      "group": "temporal.timevalidated",
+      "frame": 2,
+      "expected": "5b5524654155011bee1ac57d95a3217dcafb4ef857894773f3754415b0118db2",
+      "actual": "5b5524654155011bee1ac57d95a3217dcafb4ef857894773f3754415b0118db2",
+      "match": true
+    },
+    {
+      "video": "LU3SU",
+      "group": "temporal.timevalidated",
+      "frame": 3,
+      "expected": "5f2ffcb81638e93693450a094a1cecfb5af79f7d2d00d3e3141530b8479049f1",
+      "actual": "5f2ffcb81638e93693450a094a1cecfb5af79f7d2d00d3e3141530b8479049f1",
+      "match": true
+    },
+    {
+      "video": "LU3SU",
+      "group": "temporal.timevalidated",
+      "frame": 4,
+      "expected": "6e7a2305a92f9531c0556c98624398242b33a785cc83cd91cba4fe8167cb3b0a",
+      "actual": "6e7a2305a92f9531c0556c98624398242b33a785cc83cd91cba4fe8167cb3b0a",
+      "match": true
+    },
+    {
+      "video": "95HQC",
+      "group": "temporal.timevalidated",
+      "frame": 0,
+      "expected": "c44633b2b0571b8c83e386be030b87e5cf14d98da6df8dc58704004501b26833",
+      "actual": "c44633b2b0571b8c83e386be030b87e5cf14d98da6df8dc58704004501b26833",
+      "match": true
+    },
+    {
+      "video": "95HQC",
+      "group": "temporal.timevalidated",
+      "frame": 1,
+      "expected": "abfc19cc6730c2c575b2dd31630e27b5f7969123ed4a7f16c56afe8322241fec",
+      "actual": "abfc19cc6730c2c575b2dd31630e27b5f7969123ed4a7f16c56afe8322241fec",
+      "match": true
+    },
+    {
+      "video": "95HQC",
+      "group": "temporal.timevalidated",
+      "frame": 2,
+      "expected": "5f9ababc130a61fc2d74299eea82416aaf24ef768d25e6548fc6055892287436",
+      "actual": "5f9ababc130a61fc2d74299eea82416aaf24ef768d25e6548fc6055892287436",
+      "match": true
+    },
+    {
+      "video": "95HQC",
+      "group": "temporal.timevalidated",
+      "frame": 3,
+      "expected": "4989435c391c68f1cfc63a5f70db2f99c821f638180426a9c4d2f3cfcf9140b4",
+      "actual": "4989435c391c68f1cfc63a5f70db2f99c821f638180426a9c4d2f3cfcf9140b4",
+      "match": true
+    },
+    {
+      "video": "95HQC",
+      "group": "temporal.timevalidated",
+      "frame": 4,
+      "expected": "a1bd9ec7145c967e1642ab25a348aef01e5e7e5f562161a6846f6b4b766170ab",
+      "actual": "a1bd9ec7145c967e1642ab25a348aef01e5e7e5f562161a6846f6b4b766170ab",
+      "match": true
+    }
+  ]
+}
